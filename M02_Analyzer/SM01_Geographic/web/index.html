@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SM01_Geographic — 글로벌 국가·기업 지리적 산업분석 워크벤치</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge">SM01</span>
+        <div>
+          <h1>SM01_Geographic</h1>
+          <p class="subtitle">M02_Analyzer · 지리적 국가-기업 하이어라키 & 산업분석</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="control-group">
+          <label for="metric-select">지도 지표 렌즈</label>
+          <select id="metric-select">
+            <option value="gdp">경제규모 (GDP, $T)</option>
+            <option value="tech">과학기술 수준 (0-100)</option>
+            <option value="stability">정치 안정성 (0-100)</option>
+            <option value="companies">등록 기업 수</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label class="toggle-label">
+            <input type="checkbox" id="toggle-arcs" checked />
+            <span>지정학 관계선</span>
+          </label>
+        </div>
+
+        <button id="btn-add-country" class="btn btn-secondary">+ 국가 추가</button>
+        <button id="btn-add-company" class="btn btn-primary">+ 기업 추가</button>
+        <button id="btn-export-json" class="btn btn-ghost" title="현재 JSON 다운로드">JSON 내보내기</button>
+        <span id="save-status" class="save-status">동기화됨</span>
+      </div>
+    </header>
+
+    <!-- Main 3-Pane Workspace -->
+    <main class="workspace">
+      <!-- Left Sidebar: Hierarchy Tree -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <input id="search-input" type="search" placeholder="국가, 기업, 티커, 산업 검색..." />
+          <div id="summary-pills" class="summary-pills"></div>
+        </div>
+        <div id="hierarchy-tree" class="hierarchy-tree"></div>
+      </aside>
+
+      <!-- Center: Interactive World Map -->
+      <section class="map-stage">
+        <div id="map-container" class="map-container">
+          <svg id="world-svg"></svg>
+          <div id="map-tooltip" class="map-tooltip hidden"></div>
+        </div>
+        <div class="map-hud">
+          <div id="map-legend" class="map-legend"></div>
+          <div class="map-zoom-controls">
+            <button id="btn-zoom-in" class="btn-icon" title="확대">+</button>
+            <button id="btn-zoom-out" class="btn-icon" title="축소">−</button>
+            <button id="btn-zoom-reset" class="btn-icon" title="초기화">⟲</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Panel: Country / Company Inspector -->
+      <aside id="inspector" class="inspector">
+        <div class="inspector-empty">
+          <h3>국가 또는 기업을 선택하세요</h3>
+          <p>지도 위의 국가 마커 또는 좌측 하이어라키 트리에서 항목을 선택하면 상세 정보와 검증된 산업분석 노하우(경제적 해자, Porter's 5 Forces, 밸류체인, 거시 민감도)를 확인할 수 있습니다.</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Modal for Visual Editing / Adding -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modal-title">편집</h2>
+        <button id="modal-close" class="btn-icon">✕</button>
+      </div>
+      <form id="modal-form" class="modal-body"></form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

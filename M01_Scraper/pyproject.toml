@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m01-scraper"
+version = "0.1.0"
+description = "Global & Korean market, macro, trade, and news scrapers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "wbgapi>=1.0.12",
+    "fredapi>=0.5.0",
+    "feedparser>=6.0.10",
+    "gdeltdoc>=1.10.0",
+    "ccxt>=4.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+m01-global = "scrapers.global_market_scraper:main"
+m01-us-screener = "scrapers.tradingview_us_screener:main"
+m01-lib = "scrapers.lib_market_scraper:main"
+m01-ecos = "scrapers.ecos_scraper:main"
+m01-opendart = "scrapers.opendart_scraper:main"
+m01-krx = "scrapers.datago_krx_scraper:main"
+m01-customs = "scrapers.customs_trade_scraper:main"
+m01-kosis = "scrapers.kosis_scraper:main"
+m01-comtrade = "scrapers.un_comtrade_scraper:main"
+m01-fred = "scrapers.fred_scraper:main"
+m01-wboecd = "scrapers.worldbank_oecd_scraper:main"
+m01-naver-news = "scrapers.naver_news_scraper:main"
+m01-gnews-rss = "scrapers.google_news_rss_scraper:main"
+m01-gdelt = "scrapers.gdelt_news_scraper:main"
+m01-global-news = "scrapers.global_news_api_scraper:main"
+m01-13f = "scrapers.sec_edgar_13f_scraper:main"
+
+[tool.setuptools]
+packages = ["scrapers"]

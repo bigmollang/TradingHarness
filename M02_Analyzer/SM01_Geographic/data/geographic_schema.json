@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SM01_Geographic World & Corporate Hierarchy Schema",
+  "description": "Agent-optimized hierarchical schema mapping countries, macro/geopolitical profiles, major companies, and proven industry analysis frameworks for stock price prediction.",
+  "type": "object",
+  "required": ["version", "updated_at", "countries"],
+  "properties": {
+    "version": { "type": "string" },
+    "updated_at": { "type": "string" },
+    "countries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/Country" }
+    }
+  },
+  "$defs": {
+    "Country": {
+      "type": "object",
+      "required": [
+        "iso_a2", "iso_a3", "name_ko", "name_en", "region", "coordinates",
+        "economy", "science_tech", "demographics", "politics", "geopolitics",
+        "industry_trade", "analysis_knowhow", "companies"
+      ],
+      "properties": {
+        "iso_a2": { "type": "string" },
+        "iso_a3": { "type": "string" },
+        "name_ko": { "type": "string" },
+        "name_en": { "type": "string" },
+        "region": { "type": "string" },
+        "coordinates": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "economy": {
+          "type": "object",
+          "properties": {
+            "gdp_usd_trillion": { "type": "number" },
+            "gdp_per_capita_usd": { "type": "number" },
+            "gdp_growth_pct": { "type": "number" },
+            "currency": { "type": "string" },
+            "market_index": { "type": "string" },
+            "economic_tier": { "type": "string" }
+          }
+        },
+        "science_tech": {
+          "type": "object",
+          "properties": {
+            "tech_level_score": { "type": "number", "minimum": 0, "maximum": 100 },
+            "rd_pct_of_gdp": { "type": "number" },
+            "key_tech_domains": { "type": "array", "items": { "type": "string" } },
+            "innovation_summary": { "type": "string" }
+          }
+        },
+        "demographics": {
+          "type": "object",
+          "properties": {
+            "population_million": { "type": "number" },
+            "median_age": { "type": "number" },
+            "labor_trend": { "type": "string" }
+          }
+        },
+        "politics": {
+          "type": "object",
+          "properties": {
+            "leader_name": { "type": "string" },
+            "leader_title": { "type": "string" },
+            "leader_inclination": { "type": "string" },
+            "political_stability_score": { "type": "number", "minimum": 0, "maximum": 100 },
+            "policy_summary": { "type": "string" }
+          }
+        },
+        "geopolitics": {
+          "type": "object",
+          "properties": {
+            "neighbors": { "type": "array", "items": { "type": "string" } },
+            "relations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "target_iso": { "type": "string" },
+                  "type": { "type": "string", "enum": ["ally", "partner", "rival", "tense", "neutral"] },
+                  "summary": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "industry_trade": {
+          "type": "object",
+          "properties": {
+            "major_industries": { "type": "array", "items": { "type": "string" } },
+            "major_exports": { "type": "array", "items": { "type": "string" } },
+            "major_imports": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "analysis_knowhow": {
+          "type": "object",
+          "properties": {
+            "value_chain_role": { "type": "string" },
+            "macro_sensitivity": {
+              "type": "object",
+              "properties": {
+                "interest_rate": { "type": "string" },
+                "fx_usd": { "type": "string" },
+                "energy_commodity": { "type": "string" },
+                "geopolitical_tariff": { "type": "string" }
+              }
+            },
+            "structural_tailwinds": { "type": "array", "items": { "type": "string" } },
+            "key_risks": { "type": "array", "items": { "type": "string" } },
+            "m01_scraper_refs": { "type": "object" }
+          }
+        },
+        "companies": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Company" }
+        }
+      }
+    },
+    "Company": {
+      "type": "object",
+      "required": ["id", "name_ko", "name_en", "ticker", "sector", "products", "services", "analysis_knowhow"],
+      "properties": {
+        "id": { "type": "string" },
+        "name_ko": { "type": "string" },
+        "name_en": { "type": "string" },
+        "ticker": { "type": "string" },
+        "tv_ticker": { "type": "string" },
+        "sector": { "type": "string" },
+        "sub_industry": { "type": "string" },
+        "sector_rank_global": { "type": "string" },
+        "sector_rank_domestic": { "type": "string" },
+        "competitors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "country_iso": { "type": "string" },
+              "company_id": { "type": "string" },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "products": { "type": "array", "items": { "type": "string" } },
+        "services": { "type": "array", "items": { "type": "string" } },
+        "analysis_knowhow": {
+          "type": "object",
+          "properties": {
+            "moat": {
+              "type": "object",
+              "properties": {
+                "rating": { "type": "string", "enum": ["Wide", "Narrow", "None"] },
+                "sources": { "type": "array", "items": { "type": "string" } },
+                "summary": { "type": "string" }
+              }
+            },
+            "porter_5_forces": {
+              "type": "object",
+              "properties": {
+                "rivalry": { "type": "integer", "minimum": 1, "maximum": 5 },
+                "supplier_power": { "type": "integer", "minimum": 1, "maximum": 5 },
+                "buyer_power": { "type": "integer", "minimum": 1, "maximum": 5 },
+                "new_entrants": { "type": "integer", "minimum": 1, "maximum": 5 },
+                "substitutes": { "type": "integer", "minimum": 1, "maximum": 5 },
+                "note": { "type": "string" }
+              }
+            },
+            "value_chain": {
+              "type": "object",
+              "properties": {
+                "position": { "type": "string" },
+                "key_suppliers": { "type": "array", "items": { "type": "string" } },
+                "key_customers": { "type": "array", "items": { "type": "string" } },
+                "export_dependency_pct": { "type": "number" }
+              }
+            },
+            "financial_profile": {
+              "type": "object",
+              "properties": {
+                "market_cap_tier": { "type": "string" },
+                "revenue_driver": { "type": "string" },
+                "margin_structure": { "type": "string" },
+                "pricing_power": { "type": "string" }
+              }
+            },
+            "macro_sensitivity": {
+              "type": "object",
+              "properties": {
+                "rate_sensitivity": { "type": "string" },
+                "fx_sensitivity": { "type": "string" },
+                "commodity_sensitivity": { "type": "string" },
+                "tariff_geopolitics_sensitivity": { "type": "string" }
+              }
+            },
+            "catalysts_and_risks": {
+              "type": "object",
+              "properties": {
+                "bull_catalysts": { "type": "array", "items": { "type": "string" } },
+                "bear_risks": { "type": "array", "items": { "type": "string" } }
+              }
+            },
+            "m01_scraper_refs": { "type": "object" }
+          }
+        }
+      }
+    }
+  }
+}

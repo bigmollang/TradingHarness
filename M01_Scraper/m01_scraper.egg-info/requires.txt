@@ -1,0 +1,6 @@
+wbgapi>=1.0.12
+fredapi>=0.5.0
+feedparser>=6.0.10
+gdeltdoc>=1.10.0
+ccxt>=4.0.0
+python-dotenv>=1.0.0

@@ -1,0 +1,5956 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-21T22:35:00+09:00",
+  "countries": [
+    {
+      "iso_a2": "KR",
+      "iso_a3": "KOR",
+      "name_ko": "대한민국",
+      "name_en": "South Korea",
+      "region": "East Asia",
+      "coordinates": [
+        36.5,
+        127.8
+      ],
+      "economy": {
+        "gdp_usd_trillion": 1.87,
+        "gdp_per_capita_usd": 36100,
+        "gdp_growth_pct": 2.1,
+        "currency": "KRW",
+        "market_index": "KOSPI / KOSDAQ",
+        "economic_tier": "Advanced Export-Driven"
+      },
+      "science_tech": {
+        "tech_level_score": 92,
+        "rd_pct_of_gdp": 4.96,
+        "key_tech_domains": [
+          "메모리 반도체(HBM/DRAM)",
+          "디스플레이",
+          "이차전지",
+          "조선·방산",
+          "원자력"
+        ],
+        "innovation_summary": "GDP 대비 R&D 투자 세계 최상위권. 메모리 반도체·차세대 배터리·방산 제조 역량이 핵심 경쟁력."
+      },
+      "demographics": {
+        "population_million": 51.7,
+        "median_age": 46.1,
+        "labor_trend": "고령화 및 저출산 심화로 생산가능인구 감소, 자동화·AI 도입 가속"
+      },
+      "politics": {
+        "leader_name": "대통령제 (행정부)",
+        "leader_title": "President",
+        "leader_inclination": "수출·첨단산업 지원, 한미동맹 중시, 기업 밸류업 및 자본시장 선진화 추진",
+        "political_stability_score": 72,
+        "policy_summary": "반도체·원전·방산 전략산업 육성 및 세제 지원. 다만 지정학적 리스크와 내수/가계부채 관리가 주요 변수."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "CN",
+          "JP",
+          "KP"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "ally",
+            "summary": "핵심 안보 동맹 및 첨단기술(반도체·배터리) 공급망 파트너",
+            "major": true
+          },
+          {
+            "target_iso": "CN",
+            "type": "partner",
+            "summary": "최대 교역국 중 하나이나 첨단기술 규제 및 경쟁 심화",
+            "major": false
+          },
+          {
+            "target_iso": "JP",
+            "type": "partner",
+            "summary": "소부장(소재·부품·장비) 협력 및 역내 안보 공조",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "반도체",
+          "자동차",
+          "조선",
+          "이차전지",
+          "석유화학",
+          "방위산업"
+        ],
+        "major_exports": [
+          "반도체",
+          "자동차",
+          "선박",
+          "석유제품",
+          "무선통신기기",
+          "방산장비"
+        ],
+        "major_imports": [
+          "원유·천연가스",
+          "반도체 제조장비",
+          "정밀화학원료",
+          "철광석·곡물"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Midstream Manufacturing & Core Components (글로벌 하이테크 제조·부품 허브)",
+        "macro_sensitivity": {
+          "interest_rate": "medium - 가계부채 부담으로 내수 민감도 높음",
+          "fx_usd": "high - 원/달러 환율 상승 시 수출 대형주 채산성 개선, 수입 원가 상승",
+          "energy_commodity": "high - 에너지·원자재 90% 이상 수입 의존",
+          "geopolitical_tariff": "high - 미·중 갈등 및 미국 관세 정책에 직접 노출"
+        },
+        "structural_tailwinds": [
+          "글로벌 AI 인프라 증설에 따른 HBM/고부가 메모리 수요",
+          "글로벌 방산·전력기기 교체 주기"
+        ],
+        "key_risks": [
+          "미·중 반도체 수출통제 및 관세",
+          "저출산·고령화에 따른 내수 둔화",
+          "지정학적 리스크(코리아 디스카운트)"
+        ],
+        "m01_scraper_refs": {
+          "ecos_stat_code": "721Y001",
+          "tv_index": "KRX:KOSPI",
+          "fx_pair": "FX_IDC:USDKRW",
+          "worldbank_iso": "KOR"
+        }
+      },
+      "companies": [
+        {
+          "id": "kr_samsung_elec",
+          "name_ko": "삼성전자",
+          "name_en": "Samsung Electronics",
+          "ticker": "005930.KS",
+          "tv_ticker": "KRX:005930",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductors & Consumer Electronics",
+          "sector_rank_global": "메모리 반도체 1위 / 스마트폰 1~2위 / 파운드리 2위",
+          "sector_rank_domestic": "코스피 시가총액 1위",
+          "competitors": [
+            {
+              "name": "SK하이닉스",
+              "country_iso": "KR",
+              "company_id": "kr_sk_hynix",
+              "note": "HBM·DRAM 직접 경쟁"
+            },
+            {
+              "name": "TSMC",
+              "country_iso": "TW",
+              "company_id": "tw_tsmc",
+              "note": "파운드리 선단공정 경쟁"
+            },
+            {
+              "name": "Apple",
+              "country_iso": "US",
+              "company_id": "us_apple",
+              "note": "프리미엄 스마트폰·생태계 경쟁"
+            }
+          ],
+          "products": [
+            "DRAM / HBM",
+            "NAND Flash",
+            "Galaxy 스마트폰",
+            "TV·가전",
+            "시스템LSI"
+          ],
+          "services": [
+            "파운드리 위탁생산",
+            "삼성페이",
+            "SmartThings IoT"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Scale",
+                "IP/Patents",
+                "Vertical Integration"
+              ],
+              "summary": "메모리·패키징·세트(모바일/가전) 수직계열화 및 압도적 설비투자 규모."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 4,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "EUV 장비(ASML) 등 공급자 교섭력이 높고, HBM·파운드리 선단공정 경쟁이 치열함."
+            },
+            "value_chain": {
+              "position": "Midstream & Downstream",
+              "key_suppliers": [
+                "ASML",
+                "Tokyo Electron",
+                "Applied Materials",
+                "원익IPS"
+              ],
+              "key_customers": [
+                "NVIDIA",
+                "Apple",
+                "글로벌 클라우드 빅테크",
+                "일반 소비자"
+              ],
+              "export_dependency_pct": 85
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap (KRW 300T+)",
+              "revenue_driver": "DS(반도체) 사이클 및 MX(스마트폰) 플래그십 판매",
+              "margin_structure": "고정비(감가상각) 비중이 큰 사이클형 고레버리지 구조",
+              "pricing_power": "범용 메모리는 시황 의존, HBM·선단제품은 가격결정력 보유"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "high (원화 약세 시 영업이익 우호적)",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high (대중 수출규제 및 미국 보조금/관세)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "차세대 HBM4 퀄테스트 통과 및 점유율 회복",
+                "파운드리 수율 안정화 및 대형 고객 수주"
+              ],
+              "bear_risks": [
+                "AI CAPEX 둔화 시 메모리 판가 하락",
+                "중국 레거시 메모리 증설 경쟁"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "005930.KS",
+              "tv_ticker": "KRX:005930",
+              "krx_code": "005930",
+              "opendart_corp_name": "삼성전자"
+            }
+          },
+          "trade_tags": [
+            "반도체",
+            "무선통신기기",
+            "반도체 제조장비"
+          ]
+        },
+        {
+          "id": "kr_sk_hynix",
+          "name_ko": "SK하이닉스",
+          "name_en": "SK Hynix",
+          "ticker": "000660.KS",
+          "tv_ticker": "KRX:000660",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductors (Memory)",
+          "sector_rank_global": "HBM 1위 / 전체 메모리 2위",
+          "sector_rank_domestic": "코스피 시가총액 2위",
+          "competitors": [
+            {
+              "name": "삼성전자",
+              "country_iso": "KR",
+              "company_id": "kr_samsung_elec",
+              "note": "메모리 전 영역 경쟁"
+            },
+            {
+              "name": "Micron",
+              "country_iso": "US",
+              "company_id": "us_micron",
+              "note": "DRAM·HBM 경쟁"
+            }
+          ],
+          "products": [
+            "HBM3E / HBM4",
+            "DDR5 DRAM",
+            "eSSD (기업용 낸드)"
+          ],
+          "services": [
+            "AI 가속기용 맞춤형 메모리 솔루션"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "IP/Patents",
+                "Scale",
+                "Customer Lock-in"
+              ],
+              "summary": "MR-MUF 패키징 기술 기반 HBM 수율 및 NVIDIA 핵심 공급망 지위."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 4,
+              "buyer_power": 4,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "AI GPU 고객사 집중도가 높으나 기술 우위로 협상력 유지."
+            },
+            "value_chain": {
+              "position": "Midstream",
+              "key_suppliers": [
+                "ASML",
+                "한미반도체",
+                "TSMC(패키징 협업)"
+              ],
+              "key_customers": [
+                "NVIDIA",
+                "AWS/Microsoft/Google(하이퍼스케일러)"
+              ],
+              "export_dependency_pct": 92
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap (KRW 100T+)",
+              "revenue_driver": "HBM 및 AI 서버용 고부가 DRAM/eSSD 믹스",
+              "margin_structure": "HBM 비중 확대로 기존 메모리 대비 마진 변동성 축소 및 고수익화",
+              "pricing_power": "선단 HBM 공급 부족 국면에서 높은 가격결정력"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "high",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "글로벌 빅테크 AI 데이터센터 투자 지속",
+                "HBM4 커스텀 시장 선점"
+              ],
+              "bear_risks": [
+                "경쟁사 HBM 공급 확대에 따른 마진 피크아웃 우려",
+                "AI 투자 사이클 둔화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "000660.KS",
+              "tv_ticker": "KRX:000660",
+              "krx_code": "000660",
+              "opendart_corp_name": "에스케이하이닉스"
+            }
+          },
+          "trade_tags": [
+            "반도체",
+            "반도체 제조장비"
+          ]
+        },
+        {
+          "id": "kr_hyundai_motor",
+          "name_ko": "현대자동차",
+          "name_en": "Hyundai Motor",
+          "ticker": "005380.KS",
+          "tv_ticker": "KRX:005380",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "Automobiles",
+          "sector_rank_global": "글로벌 완성차 판매량 3위권 (그룹 기준)",
+          "sector_rank_domestic": "국내 완성차 1위",
+          "competitors": [
+            {
+              "name": "Toyota",
+              "country_iso": "JP",
+              "company_id": "jp_toyota",
+              "note": "글로벌 하이브리드·완성차 경쟁"
+            },
+            {
+              "name": "Tesla",
+              "country_iso": "US",
+              "company_id": "us_tesla",
+              "note": "EV·자율주행 경쟁"
+            },
+            {
+              "name": "BYD",
+              "country_iso": "CN",
+              "company_id": "cn_byd",
+              "note": "신흥국·유럽 EV 가격 경쟁"
+            }
+          ],
+          "products": [
+            "하이브리드(HEV)",
+            "전기차(IONIQ)",
+            "내연기관 SUV/세단",
+            "수소상용차"
+          ],
+          "services": [
+            "커넥티드카(Bluelink)",
+            "자동차 금융",
+            "로보틱스·SDV 전환"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "Scale",
+                "Flexible Powertrain Lineup"
+              ],
+              "summary": "HEV/EV/ICE 유연 생산 체제와 북미·인도 시장 입지."
+            },
+            "porter_5_forces": {
+              "rivalry": 5,
+              "supplier_power": 3,
+              "buyer_power": 4,
+              "new_entrants": 3,
+              "substitutes": 2,
+              "note": "글로벌 완성차 과잉생산 및 중국 EV 저가 공세로 경쟁 강도 매우 높음."
+            },
+            "value_chain": {
+              "position": "Downstream Assembly & Brand",
+              "key_suppliers": [
+                "현대모비스",
+                "LG에너지솔루션",
+                "SK온",
+                "포스코"
+              ],
+              "key_customers": [
+                "북미·유럽·한국·인도 리테일 및 플릿 고객"
+              ],
+              "export_dependency_pct": 75
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap (KRW 40T+)",
+              "revenue_driver": "북미 SUV·하이브리드 믹스 개선 및 ASP 상승",
+              "margin_structure": "8~10%대 영업이익률 유지, 인센티브 비용 관리 핵심",
+              "pricing_power": "브랜드 인지도 상승 중이나 경쟁 심화로 제한적"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "high (할부금융 금리에 판매량 민감)",
+              "fx_sensitivity": "high (원/달러 환율 상승 시 북미 이익 증가)",
+              "commodity_sensitivity": "medium (강판·배터리 광물)",
+              "tariff_geopolitics_sensitivity": "high (미국 수입차 관세 및 IRA 정책)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "미국 현지 공장(HMGMA) 가동으로 관세·IRA 대응",
+                "주주환원(자사주 매입/배당) 확대"
+              ],
+              "bear_risks": [
+                "미국 보편관세/품목관세 부과",
+                "중국 OEM의 글로벌 점유율 잠식"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "005380.KS",
+              "tv_ticker": "KRX:005380",
+              "krx_code": "005380",
+              "opendart_corp_name": "현대자동차"
+            }
+          },
+          "trade_tags": [
+            "자동차"
+          ]
+        },
+        {
+          "id": "kr_hanwha_aero",
+          "name_ko": "한화에어로스페이스",
+          "name_en": "Hanwha Aerospace",
+          "ticker": "012450.KS",
+          "tv_ticker": "KRX:012450",
+          "sector": "Industrials",
+          "sub_industry": "Aerospace & Defense",
+          "sector_rank_global": "자주포(K9) 글로벌 점유율 1위권",
+          "sector_rank_domestic": "국내 방산 시가총액 1위",
+          "competitors": [
+            {
+              "name": "Rheinmetall",
+              "country_iso": "DE",
+              "company_id": "de_rheinmetall",
+              "note": "유럽 지상무기·탄약 경쟁"
+            },
+            {
+              "name": "BAE Systems",
+              "country_iso": "GB",
+              "company_id": "gb_bae_systems",
+              "note": "글로벌 지상·해양 방산 경쟁"
+            }
+          ],
+          "products": [
+            "K9 자주포",
+            "천무 다연장로켓",
+            "레드백 장갑차",
+            "항공기 가스터빈 엔진"
+          ],
+          "services": [
+            "방산 MRO(유지보수)",
+            "누리호 등 우주발사체 체계종합"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "Regulatory/Security Barriers",
+                "Delivery Speed"
+              ],
+              "summary": "NATO 호환 무기체계 + 빠른 납기 및 가격 경쟁력으로 수주잔고 급증."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 3,
+              "buyer_power": 4,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "정부(G2G) 계약 특성상 진입장벽이 극도로 높고 장기 MRO 락인 효과 존재."
+            },
+            "value_chain": {
+              "position": "Downstream Prime Contractor",
+              "key_suppliers": [
+                "국내 방산 중견부품사",
+                "특수강·정밀광학"
+              ],
+              "key_customers": [
+                "대한민국 국방부",
+                "폴란드·호주·중동·유럽 각국 정부"
+              ],
+              "export_dependency_pct": 55
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap",
+              "revenue_driver": "수출 수주잔고의 순차적 매출 인식",
+              "margin_structure": "국내 양산(안정) + 해외 수출(고마진) 믹스",
+              "pricing_power": "패키지 납기 우위로 높은 마진 확보"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high (글로벌 국방비 증액 수혜)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "유럽·중동 추가 대형 수주",
+                "지상방산 현지화 및 해양/우주 시너지"
+              ],
+              "bear_risks": [
+                "지정학적 분쟁 종식 시 멀티플 축소",
+                "수주잔고 납품 지연"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "012450.KS",
+              "tv_ticker": "KRX:012450",
+              "krx_code": "012450",
+              "opendart_corp_name": "한화에어로스페이스"
+            }
+          },
+          "trade_tags": [
+            "방위산업",
+            "방산장비"
+          ]
+        },
+        {
+          "id": "kr_lg_energy",
+          "name_ko": "LG에너지솔루션",
+          "name_en": "LG Energy Solution",
+          "ticker": "373220.KS",
+          "tv_ticker": "KRX:373220",
+          "sector": "Industrials",
+          "sub_industry": "EV & ESS Batteries",
+          "sector_rank_global": "글로벌(중국 제외) EV 배터리 1위",
+          "sector_rank_domestic": "국내 배터리 시가총액 1위",
+          "competitors": [
+            {
+              "name": "CATL",
+              "country_iso": "CN",
+              "company_id": "cn_catl",
+              "note": "글로벌 배터리 점유율 경쟁"
+            },
+            {
+              "name": "BYD",
+              "country_iso": "CN",
+              "company_id": "cn_byd",
+              "note": "LFP 배터리 원가 경쟁"
+            }
+          ],
+          "products": [
+            "NCM/NCMA 파우치·원통형 배터리",
+            "LFP ESS 배터리"
+          ],
+          "services": [
+            "배터리 BaaS/진단 서비스",
+            "북미 합작공장 운영"
+          ],
+          "trade_tags": [
+            "이차전지"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "Scale",
+                "North America JV Footprint",
+                "Patents"
+              ],
+              "summary": "북미 최대 현지 생산 거점 및 다수의 완성차 OEM 합작사 보유."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 3,
+              "buyer_power": 4,
+              "new_entrants": 2,
+              "substitutes": 1,
+              "note": "중국 LFP 공세 및 완성차 내재화 압박 존재."
+            },
+            "value_chain": {
+              "position": "Midstream Core Component",
+              "key_suppliers": [
+                "포스코퓨처엠",
+                "에코프로비엠"
+              ],
+              "key_customers": [
+                "GM",
+                "현대자동차",
+                "Tesla",
+                "Stellantis"
+              ],
+              "export_dependency_pct": 90
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap (KRW 80T+)",
+              "revenue_driver": "북미 EV 판매량 및 ESS 수주 확대",
+              "margin_structure": "AMPC(미국 첨단제조세액공제) 보조금이 영업이익 핵심 기여",
+              "pricing_power": "중간"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "북미 ESS 데이터센터향 수주 급증",
+                "46시리즈 원통형 양산"
+              ],
+              "bear_risks": [
+                "EV 캐즘 장기화",
+                "미국 IRA 보조금 축소 리스크"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "373220.KS",
+              "tv_ticker": "KRX:373220"
+            }
+          }
+        },
+        {
+          "id": "kr_hd_ksoe",
+          "name_ko": "HD한국조선해양",
+          "name_en": "HD Korea Shipbuilding & Offshore",
+          "ticker": "009540.KS",
+          "tv_ticker": "KRX:009540",
+          "sector": "Industrials",
+          "sub_industry": "Shipbuilding & Marine Engines",
+          "sector_rank_global": "글로벌 조선 수주·선박용 엔진 1위",
+          "sector_rank_domestic": "국내 조선 시가총액 1위",
+          "competitors": [
+            {
+              "name": "한화에어로스페이스",
+              "country_iso": "KR",
+              "company_id": "kr_hanwha_aero",
+              "note": "특수선·함정 방산 분야 일부 경쟁"
+            }
+          ],
+          "products": [
+            "LNG 운반선",
+            "컨테이너선",
+            "친환경 선박용 엔진"
+          ],
+          "services": [
+            "해양플랜트 EPC",
+            "선박 친환경 개조·MRO"
+          ],
+          "trade_tags": [
+            "조선",
+            "선박"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Scale",
+                "LNG Tank & Dual-Fuel Engine IP"
+              ],
+              "summary": "고부가 LNG선 및 친환경 이중연료 엔진 기술 독보적."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 3,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "도크 캐파 제한과 친환경 규제로 선별 수주 가능."
+            },
+            "value_chain": {
+              "position": "Midstream Heavy Industry",
+              "key_suppliers": [
+                "포스코",
+                "국내 조선기자재"
+              ],
+              "key_customers": [
+                "글로벌 해운사",
+                "카타르에너지"
+              ],
+              "export_dependency_pct": 92
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap",
+              "revenue_driver": "고선가 수주잔고 매출 인식",
+              "margin_structure": "선가 상승 + 후판가 안정으로 영업레버리지 확대",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "high",
+              "commodity_sensitivity": "medium (후판)",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "미국 해군 MRO 및 LNG 프로젝트 발주"
+              ],
+              "bear_risks": [
+                "글로벌 해운 물동량 둔화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "009540.KS",
+              "tv_ticker": "KRX:009540",
+              "krx_code": "009540",
+              "opendart_corp_name": "한국조선해양"
+            }
+          }
+        },
+        {
+          "id": "kr_posco",
+          "name_ko": "포스코홀딩스",
+          "name_en": "POSCO Holdings",
+          "ticker": "005490.KS",
+          "tv_ticker": "KRX:005490",
+          "sector": "Materials",
+          "sub_industry": "Steel & Battery Materials",
+          "sector_rank_global": "글로벌 철강 경쟁력 최상위권 / 이차전지 소재 밸류체인",
+          "sector_rank_domestic": "국내 철강 1위",
+          "competitors": [],
+          "products": [
+            "자동차강판·후판",
+            "리튬·양극재·음극재"
+          ],
+          "services": [
+            "글로벌 철강·이차전지 소재 공급"
+          ],
+          "trade_tags": [
+            "철광석·곡물",
+            "이차전지"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "Scale",
+                "Lithium Brine/Ore Integration"
+              ],
+              "summary": "제철 일관공정과 아르헨티나 염호 리튬 밸류체인 결합."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 4,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "중국 철강 공급과잉 압박 속 리튬·친환경 강판으로 차별화."
+            },
+            "value_chain": {
+              "position": "Upstream & Midstream Materials",
+              "key_suppliers": [
+                "호주/브라질 철광석·원료탄"
+              ],
+              "key_customers": [
+                "현대차",
+                "조선3사",
+                "LG에너지솔루션"
+              ],
+              "export_dependency_pct": 48
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap",
+              "revenue_driver": "철강 스프레드 및 리튬 판가",
+              "margin_structure": "원자재 가격 연동 사이클",
+              "pricing_power": "보통"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "high (철광석·리튬)",
+              "tariff_geopolitics_sensitivity": "high"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "중국 철강 감산 및 리튬 가격 반등"
+              ],
+              "bear_risks": [
+                "글로벌 건설·제조 경기 부진"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "005490.KS",
+              "tv_ticker": "KRX:005490",
+              "krx_code": "005490",
+              "opendart_corp_name": "포스코홀딩스"
+            }
+          }
+        },
+        {
+          "id": "kr_sk_innovation",
+          "name_ko": "SK이노베이션",
+          "name_en": "SK Innovation",
+          "ticker": "096770.KS",
+          "tv_ticker": "KRX:096770",
+          "sector": "Energy",
+          "sub_industry": "Oil Refining, Petrochemicals & Energy",
+          "sector_rank_global": "아시아 대표 정유·석유화학·배터리(SK온) 종합에너지",
+          "sector_rank_domestic": "국내 정유 1위",
+          "competitors": [
+            {
+              "name": "사우디 아람코",
+              "country_iso": "SA",
+              "company_id": "sa_aramco",
+              "note": "글로벌 정유·석유화학 밸류체인"
+            }
+          ],
+          "products": [
+            "휘발유·경유·항공유",
+            "석유화학 기초원료",
+            "LNG·전력"
+          ],
+          "services": [
+            "원유 도입·정제 및 에너지 공급"
+          ],
+          "trade_tags": [
+            "석유화학",
+            "석유제품",
+            "원유·천연가스",
+            "정밀화학원료"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "Refining Scale",
+                "SK E&S Merger Synergy"
+              ],
+              "summary": "울산 CLX 초대형 정제설비와 SK E&S LNG 밸류체인 통합."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 4,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "정제마진 및 유가 사이클에 민감."
+            },
+            "value_chain": {
+              "position": "Midstream Refining & Energy",
+              "key_suppliers": [
+                "중동 산유국(사우디 등)"
+              ],
+              "key_customers": [
+                "아시아 정유시장",
+                "국내 산업·수송"
+              ],
+              "export_dependency_pct": 55
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap",
+              "revenue_driver": "싱가포르 정제마진 및 SK온 수익성",
+              "margin_structure": "유가·정제마진 연동",
+              "pricing_power": "시황 연동"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "high (원유)",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "정제마진 강세 및 SK온 북미 공장 가동률 상승"
+              ],
+              "bear_risks": [
+                "국제유가 급락에 따른 재고평가손실"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "096770.KS",
+              "tv_ticker": "KRX:096770",
+              "krx_code": "096770",
+              "opendart_corp_name": "SK이노베이션"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "US",
+      "iso_a3": "USA",
+      "name_ko": "미국",
+      "name_en": "United States",
+      "region": "North America",
+      "coordinates": [
+        39.8,
+        -98.5
+      ],
+      "economy": {
+        "gdp_usd_trillion": 29.2,
+        "gdp_per_capita_usd": 86600,
+        "gdp_growth_pct": 2.5,
+        "currency": "USD",
+        "market_index": "S&P 500 / NASDAQ",
+        "economic_tier": "Global Reserve & Tech Hegemon"
+      },
+      "science_tech": {
+        "tech_level_score": 99,
+        "rd_pct_of_gdp": 3.59,
+        "key_tech_domains": [
+          "AI/파운데이션 모델",
+          "반도체 설계(팹리스)",
+          "클라우드",
+          "바이오·제약",
+          "우주·방산"
+        ],
+        "innovation_summary": "글로벌 자본시장(VC/나스닥)과 빅테크 생태계를 바탕으로 원천기술·소프트웨어 표준을 독점."
+      },
+      "demographics": {
+        "population_million": 336.0,
+        "median_age": 38.5,
+        "labor_trend": "이민 유입 및 높은 노동생산성으로 선진국 중 가장 양호한 인구구조"
+      },
+      "politics": {
+        "leader_name": "대통령제 (행정부)",
+        "leader_title": "President",
+        "leader_inclination": "자국 우선주의(America First), 관세·리쇼어링, 규제완화 및 AI/에너지 패권 추구",
+        "political_stability_score": 78,
+        "policy_summary": "관세 정책·법인세 감면·대중국 기술 견제가 글로벌 증시 변동성의 핵심 동인."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "CA",
+          "MX"
+        ],
+        "relations": [
+          {
+            "target_iso": "CN",
+            "type": "rival",
+            "summary": "전략적 패권 경쟁 (AI·반도체 수출통제, 관세 갈등)",
+            "major": true
+          },
+          {
+            "target_iso": "KR",
+            "type": "ally",
+            "summary": "인도-태평양 안보 및 제조 공급망 동맹",
+            "major": true
+          },
+          {
+            "target_iso": "TW",
+            "type": "partner",
+            "summary": "TSMC 등 선단 반도체 공급망 핵심 파트너",
+            "major": true
+          },
+          {
+            "target_iso": "GB",
+            "type": "ally",
+            "summary": "파이브아이즈 핵심 동맹 및 금융·기술 협력",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "AI·소프트웨어",
+          "반도체 설계",
+          "금융",
+          "헬스케어·바이오",
+          "에너지(셰일)",
+          "방산"
+        ],
+        "major_exports": [
+          "정제유·LNG",
+          "항공기·방산",
+          "반도체 설계·장비",
+          "소프트웨어·IP",
+          "의약품"
+        ],
+        "major_imports": [
+          "소비재·전자제품",
+          "자동차·부품",
+          "산업기계",
+          "의약품 원료"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Downstream IP, Platform & Capital Allocation (글로벌 표준·설계·자본 패권)",
+        "macro_sensitivity": {
+          "interest_rate": "high - 연준(Fed) 기준금리 및 미 국채 10년물 금리가 전 세계 자산가격의 기준",
+          "fx_usd": "medium - 기축통화국으로 강달러 시 다국적 기업 해외매출 환산 불리, 자본 유입 유리",
+          "energy_commodity": "low - 셰일 혁명으로 에너지 순수출국 지위 확보",
+          "geopolitical_tariff": "medium - 관세 부과 주체이나 인플레이션 재점화 리스크 존재"
+        },
+        "structural_tailwinds": [
+          "생성형 AI 생산성 혁신",
+          "리쇼어링 및 전력망/인프라 재투자"
+        ],
+        "key_risks": [
+          "재정적자 확대 및 장기금리 고착화",
+          "인플레이션 재상승",
+          "빅테크 밸류에이션 부담"
+        ],
+        "m01_scraper_refs": {
+          "fred_series": "FEDFUNDS",
+          "tv_index": "SP:SPX",
+          "fx_pair": "TVC:DXY",
+          "worldbank_iso": "USA"
+        }
+      },
+      "companies": [
+        {
+          "id": "us_nvidia",
+          "name_ko": "엔비디아",
+          "name_en": "NVIDIA",
+          "ticker": "NVDA",
+          "tv_ticker": "NASDAQ:NVDA",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductors (AI Accelerators)",
+          "sector_rank_global": "AI GPU 데이터센터 1위 (점유율 80%+)",
+          "sector_rank_domestic": "미국 시가총액 최상위권",
+          "competitors": [
+            {
+              "name": "AMD",
+              "country_iso": "US",
+              "company_id": "us_amd",
+              "note": "MI 시리즈 AI GPU 추격"
+            },
+            {
+              "name": "Broadcom",
+              "country_iso": "US",
+              "company_id": "us_broadcom",
+              "note": "빅테크 자체 ASIC(TPU 등) 설계 파트너"
+            }
+          ],
+          "products": [
+            "Blackwell / Rubin AI GPU",
+            "Grace CPU",
+            "InfiniBand / Spectrum-X 네트워킹"
+          ],
+          "services": [
+            "CUDA 소프트웨어 생태계",
+            "NIM / AI Enterprise 플랫폼"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost (CUDA)",
+                "Network Effect",
+                "IP/Patents"
+              ],
+              "summary": "하드웨어+네트워킹+CUDA 소프트웨어 풀스택 락인."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 4,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 3,
+              "note": "TSMC 선단공정 및 HBM 공급에 의존하나 고객사(빅테크)의 자체 칩 개발이 잠재적 대체재."
+            },
+            "value_chain": {
+              "position": "Fabless Designer & Platform",
+              "key_suppliers": [
+                "TSMC",
+                "SK하이닉스",
+                "삼성전자",
+                "ASE"
+              ],
+              "key_customers": [
+                "Microsoft",
+                "Meta",
+                "Google",
+                "Amazon",
+                "xAI"
+              ],
+              "export_dependency_pct": 55
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($3T+)",
+              "revenue_driver": "데이터센터 AI 인프라 CAPEX",
+              "margin_structure": "매출총이익률 70% 초중반의 초고수익 팹리스 모델",
+              "pricing_power": "압도적 가격결정력 보유"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "low",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high (대중 AI 칩 수출 규제)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "차세대 아키텍처(Blackwell/Rubin) 램프업",
+                "피지컬 AI/로보틱스 확산"
+              ],
+              "bear_risks": [
+                "하이퍼스케일러 CAPEX 피크아웃",
+                "빅테크 자체 ASIC 비중 확대"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "NVDA",
+              "tv_ticker": "NASDAQ:NVDA"
+            }
+          },
+          "trade_tags": [
+            "반도체 설계",
+            "AI·소프트웨어",
+            "반도체 설계·장비"
+          ]
+        },
+        {
+          "id": "us_apple",
+          "name_ko": "애플",
+          "name_en": "Apple",
+          "ticker": "AAPL",
+          "tv_ticker": "NASDAQ:AAPL",
+          "sector": "Information Technology",
+          "sub_industry": "Consumer Hardware & Ecosystem",
+          "sector_rank_global": "프리미엄 스마트폰·웨어러블 1위",
+          "sector_rank_domestic": "미국 시가총액 최상위권",
+          "competitors": [
+            {
+              "name": "삼성전자",
+              "country_iso": "KR",
+              "company_id": "kr_samsung_elec",
+              "note": "글로벌 스마트폰·온디바이스 AI 경쟁"
+            },
+            {
+              "name": "Huawei",
+              "country_iso": "CN",
+              "company_id": "cn_huawei",
+              "note": "중국 프리미엄 시장 점유율 경쟁"
+            }
+          ],
+          "products": [
+            "iPhone",
+            "Mac",
+            "iPad",
+            "Apple Watch",
+            "Apple Silicon"
+          ],
+          "services": [
+            "App Store",
+            "iCloud",
+            "Apple Pay",
+            "Apple Intelligence"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "Brand Intangible",
+                "Ecosystem Lock-in"
+              ],
+              "summary": "22억 대 이상 활성 기기 기반의 강력한 폐쇄형 OS·서비스 생태계."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "강력한 브랜드 충성도로 공급사·소비자 모두에 대해 높은 협상력."
+            },
+            "value_chain": {
+              "position": "Downstream Brand & OS Platform",
+              "key_suppliers": [
+                "TSMC",
+                "Foxconn",
+                "삼성디스플레이",
+                "LG이노텍"
+              ],
+              "key_customers": [
+                "글로벌 개인 소비자"
+              ],
+              "export_dependency_pct": 58
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($3T+)",
+              "revenue_driver": "iPhone 교체 주기 + 고마진 서비스 매출 비중 확대",
+              "margin_structure": "서비스 매출(70%+ GM) 확대로 전사 이익률 구조적 상승",
+              "pricing_power": "프리미엄 구간 매우 강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high (중국 생산 비중 및 중국 내수 판매)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "온디바이스 AI 기반 교체 슈퍼사이클",
+                "인도·신흥국 점유율 확대"
+              ],
+              "bear_risks": [
+                "미 법무부/EU 반독점 규제(앱스토어 수수료)",
+                "미·중 관세 리스크"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "AAPL",
+              "tv_ticker": "NASDAQ:AAPL"
+            }
+          },
+          "trade_tags": [
+            "소비재·전자제품",
+            "AI·소프트웨어"
+          ]
+        },
+        {
+          "id": "us_microsoft",
+          "name_ko": "마이크로소프트",
+          "name_en": "Microsoft",
+          "ticker": "MSFT",
+          "tv_ticker": "NASDAQ:MSFT",
+          "sector": "Information Technology",
+          "sub_industry": "Enterprise Software & Cloud",
+          "sector_rank_global": "엔터프라이즈 SW 1위 / 클라우드 2위",
+          "sector_rank_domestic": "미국 시가총액 최상위권",
+          "competitors": [
+            {
+              "name": "Amazon",
+              "country_iso": "US",
+              "company_id": "us_amazon",
+              "note": "AWS vs Azure 클라우드 경쟁"
+            },
+            {
+              "name": "Alphabet",
+              "country_iso": "US",
+              "company_id": "us_alphabet",
+              "note": "GCP·AI·오피스 스위트 경쟁"
+            }
+          ],
+          "products": [
+            "Windows",
+            "Office 365",
+            "Copilot AI",
+            "Xbox"
+          ],
+          "services": [
+            "Azure 클라우드",
+            "LinkedIn",
+            "GitHub"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "Network Effect",
+                "Enterprise Lock-in"
+              ],
+              "summary": "전 세계 기업 IT 인프라(Windows/M365/Azure)의 사실상 표준."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 3,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "기업용 B2B 전환비용이 매우 높아 안정적 구독 매출 창출."
+            },
+            "value_chain": {
+              "position": "Downstream Software & Cloud Infrastructure",
+              "key_suppliers": [
+                "NVIDIA",
+                "전력·데이터센터 리츠"
+              ],
+              "key_customers": [
+                "글로벌 대기업·중소기업·정부기관"
+              ],
+              "export_dependency_pct": 49
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($3T+)",
+              "revenue_driver": "Azure 클라우드 성장률 및 M365 Copilot ARPU 상승",
+              "margin_structure": "고마진 소프트웨어 + 대규모 데이터센터 감가상각 병행",
+              "pricing_power": "강력한 B2B 가격 인상력"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "low"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "AI 워크로드 확대로 Azure 점유율 상승",
+                "Copilot 기업 도입 가속"
+              ],
+              "bear_risks": [
+                "AI CAPEX 대비 수익화(ROI) 지연 우려",
+                "전력·데이터센터 병목"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "MSFT",
+              "tv_ticker": "NASDAQ:MSFT"
+            }
+          },
+          "trade_tags": [
+            "AI·소프트웨어",
+            "소프트웨어·IP"
+          ]
+        },
+        {
+          "id": "us_tesla",
+          "name_ko": "테슬라",
+          "name_en": "Tesla",
+          "ticker": "TSLA",
+          "tv_ticker": "NASDAQ:TSLA",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "EV, Autonomy & Energy Storage",
+          "sector_rank_global": "글로벌 순수 EV·ESS 최상위권",
+          "sector_rank_domestic": "미국 EV 시장 1위",
+          "competitors": [
+            {
+              "name": "BYD",
+              "country_iso": "CN",
+              "company_id": "cn_byd",
+              "note": "글로벌 EV 판매량 1위 경쟁"
+            },
+            {
+              "name": "현대자동차",
+              "country_iso": "KR",
+              "company_id": "kr_hyundai_motor",
+              "note": "북미·유럽 EV 경쟁"
+            }
+          ],
+          "products": [
+            "Model Y/3/Cybertruck",
+            "Megapack(ESS)",
+            "Optimus 휴머노이드"
+          ],
+          "services": [
+            "FSD 자율주행 소프트웨어",
+            "로보택시",
+            "슈퍼차저 네트워크"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "Scale",
+                "Software/Data Advantage",
+                "Charging Network"
+              ],
+              "summary": "수직계열화된 EV 제조 원가 경쟁력과 대규모 실주행 자율주행 데이터."
+            },
+            "porter_5_forces": {
+              "rivalry": 5,
+              "supplier_power": 3,
+              "buyer_power": 4,
+              "new_entrants": 3,
+              "substitutes": 3,
+              "note": "전기차 가격 경쟁 심화 중이나 ESS·AI/자율주행으로 차별화 시도."
+            },
+            "value_chain": {
+              "position": "Full-Stack EV & Physical AI",
+              "key_suppliers": [
+                "CATL",
+                "LG에너지솔루션",
+                "Panasonic"
+              ],
+              "key_customers": [
+                "글로벌 개인 소비자",
+                "유틸리티·데이터센터(ESS)"
+              ],
+              "export_dependency_pct": 52
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($1T+)",
+              "revenue_driver": "자동차 인도량 + 에너지저장장치(ESS) 고성장 + FSD 옵션가치",
+              "margin_structure": "자동차 마진 압박을 고마진 ESS 및 소프트웨어로 방어",
+              "pricing_power": "EV 가격 인하 사이클 속 약화, FSD 상용화 시 회복 기대"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "high (고밸류에이션 성장주 + 자동차 할부금리)",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "medium (리튬·니켈)",
+              "tariff_geopolitics_sensitivity": "high (미국/중국/유럽 관세 및 보조금)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "무인 로보택시 상용화 및 FSD 규제 완화",
+                "ESS Megapack 폭발적 성장"
+              ],
+              "bear_risks": [
+                "자율주행 상용화 지연",
+                "EV 판매 성장 둔화 및 밸류에이션 부담"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "TSLA",
+              "tv_ticker": "NASDAQ:TSLA"
+            }
+          },
+          "trade_tags": [
+            "자동차·부품"
+          ]
+        },
+        {
+          "id": "us_micron",
+          "name_ko": "마이크론 테크놀로지",
+          "name_en": "Micron Technology",
+          "ticker": "MU",
+          "tv_ticker": "NASDAQ:MU",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductors (Memory)",
+          "sector_rank_global": "글로벌 메모리 반도체 3위",
+          "sector_rank_domestic": "미국 유일 DRAM/HBM 제조사",
+          "competitors": [
+            {
+              "name": "SK하이닉스",
+              "country_iso": "KR",
+              "company_id": "kr_sk_hynix",
+              "note": "HBM·DRAM 직접 경쟁"
+            },
+            {
+              "name": "삼성전자",
+              "country_iso": "KR",
+              "company_id": "kr_samsung_elec",
+              "note": "메모리 전 영역 경쟁"
+            }
+          ],
+          "products": [
+            "HBM3E",
+            "DDR5 DRAM",
+            "데이터센터 SSD"
+          ],
+          "services": [
+            "AI 서버 메모리 솔루션"
+          ],
+          "trade_tags": [
+            "반도체",
+            "반도체 설계·장비"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "Scale",
+                "US Domestic Fab Advantage"
+              ],
+              "summary": "미국 CHIPS법 수혜를 받는 유일한 미국 본토 메모리 팹."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 4,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "과점 3사 체제이나 CAPEX 사이클 민감도 높음."
+            },
+            "value_chain": {
+              "position": "Midstream",
+              "key_suppliers": [
+                "ASML",
+                "Applied Materials",
+                "Lam Research"
+              ],
+              "key_customers": [
+                "NVIDIA",
+                "Apple",
+                "Dell"
+              ],
+              "export_dependency_pct": 70
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($100B+)",
+              "revenue_driver": "HBM3E 증설 및 데이터센터 DRAM 판가",
+              "margin_structure": "사이클형 고레버리지",
+              "pricing_power": "시황 연동"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "HBM 점유율 목표(20%+) 달성",
+                "미국 리쇼어링 수혜"
+              ],
+              "bear_risks": [
+                "메모리 공급과잉 전환"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "MU",
+              "tv_ticker": "NASDAQ:MU"
+            }
+          }
+        },
+        {
+          "id": "us_amd",
+          "name_ko": "AMD",
+          "name_en": "Advanced Micro Devices",
+          "ticker": "AMD",
+          "tv_ticker": "NASDAQ:AMD",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductors (CPU & AI GPU)",
+          "sector_rank_global": "x86 서버 CPU 2위 / AI GPU 2위",
+          "sector_rank_domestic": "미국 대표 팹리스 2위권",
+          "competitors": [
+            {
+              "name": "NVIDIA",
+              "country_iso": "US",
+              "company_id": "us_nvidia",
+              "note": "데이터센터 AI 가속기 경쟁"
+            },
+            {
+              "name": "Intel",
+              "country_iso": "US",
+              "company_id": "us_intel",
+              "note": "파운드리 18A 추격"
+            }
+          ],
+          "products": [
+            "EPYC 서버 CPU",
+            "Instinct MI300/MI350 AI GPU",
+            "Ryzen PC CPU"
+          ],
+          "services": [
+            "ROCm 오픈소스 AI 소프트웨어"
+          ],
+          "trade_tags": [
+            "반도체 설계·장비",
+            "AI·소프트웨어"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "IP/Patents (x86 Cross-License)",
+                "Chiplet Architecture"
+              ],
+              "summary": "TSMC 선단공정과 칩렛 설계를 활용한 서버 CPU 점유율 잠식."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 4,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "엔비디아 CUDA 생태계와 인텔 x86 사이에서 양면 경쟁."
+            },
+            "value_chain": {
+              "position": "Fabless Designer",
+              "key_suppliers": [
+                "TSMC",
+                "SK하이닉스",
+                "삼성전자"
+              ],
+              "key_customers": [
+                "Microsoft",
+                "Meta",
+                "Oracle",
+                "HP/Dell"
+              ],
+              "export_dependency_pct": 65
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($200B+)",
+              "revenue_driver": "데이터센터 AI GPU 및 EPYC 서버 점유율",
+              "margin_structure": "팹리스 고마진 구조",
+              "pricing_power": "양호"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "MI 시리즈 빅테크 채택 확대",
+                "인텔 부진 반사이익"
+              ],
+              "bear_risks": [
+                "엔비디아 독주 지속",
+                "PC/게이밍 정체"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "AMD",
+              "tv_ticker": "NASDAQ:AMD"
+            }
+          }
+        },
+        {
+          "id": "us_broadcom",
+          "name_ko": "브로드컴",
+          "name_en": "Broadcom Inc.",
+          "ticker": "AVGO",
+          "tv_ticker": "NASDAQ:AVGO",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductors & Infrastructure SW",
+          "sector_rank_global": "커스텀 AI ASIC 1위 / 네트워킹 칩 1위",
+          "sector_rank_domestic": "미국 반도체 시가총액 Top 3",
+          "competitors": [
+            {
+              "name": "NVIDIA",
+              "country_iso": "US",
+              "company_id": "us_nvidia",
+              "note": "AI 네트워킹(InfiniBand vs Ethernet) 및 연산 칩 경쟁"
+            }
+          ],
+          "products": [
+            "AI 커스텀 ASIC(XPU)",
+            "Tomahawk 이더넷 스위치"
+          ],
+          "services": [
+            "VMware 프라이빗 클라우드 SW"
+          ],
+          "trade_tags": [
+            "반도체 설계·장비",
+            "소프트웨어·IP"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "IP/Patents",
+                "Custom ASIC Lock-in"
+              ],
+              "summary": "Google TPU·Meta MTIA 등 빅테크 자체 AI 칩 설계의 절대 강자."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 3,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "반도체 하드웨어와 VMware 구독형 SW 결합."
+            },
+            "value_chain": {
+              "position": "Fabless & Enterprise SW",
+              "key_suppliers": [
+                "TSMC"
+              ],
+              "key_customers": [
+                "Google",
+                "Meta",
+                "Apple",
+                "글로벌 대기업"
+              ],
+              "export_dependency_pct": 60
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($800B+)",
+              "revenue_driver": "빅테크 AI XPU 수주 + VMware ARR 성장",
+              "margin_structure": "영업이익률 60%대 초고수익",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "빅테크의 탈엔비디아 커스텀 칩 확대"
+              ],
+              "bear_risks": [
+                "주요 고객사 내재화 리스크"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "AVGO",
+              "tv_ticker": "NASDAQ:AVGO"
+            }
+          }
+        },
+        {
+          "id": "us_amazon",
+          "name_ko": "아마존",
+          "name_en": "Amazon.com",
+          "ticker": "AMZN",
+          "tv_ticker": "NASDAQ:AMZN",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "Cloud (AWS) & E-Commerce",
+          "sector_rank_global": "글로벌 클라우드(AWS) 1위 / 이커머스 1위",
+          "sector_rank_domestic": "미국 리테일·클라우드 거인",
+          "competitors": [
+            {
+              "name": "Microsoft",
+              "country_iso": "US",
+              "company_id": "us_microsoft",
+              "note": "AWS vs Azure 클라우드 경쟁"
+            },
+            {
+              "name": "Alphabet",
+              "country_iso": "US",
+              "company_id": "us_alphabet",
+              "note": "클라우드·디지털 광고 경쟁"
+            }
+          ],
+          "products": [
+            "Echo/Alexa",
+            "Trainium/Graviton 자체 칩"
+          ],
+          "services": [
+            "AWS 클라우드",
+            "Prime 구독",
+            "디지털 광고"
+          ],
+          "trade_tags": [
+            "AI·소프트웨어",
+            "클라우드",
+            "소비재·전자제품"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Scale",
+                "Network Effect",
+                "Logistics Infrastructure"
+              ],
+              "summary": "AWS 클라우드 캐시카우 + 북미 물류 풀필먼트 자동화."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "물류 지역화(Regionalization)로 리테일 마진 구조적 개선."
+            },
+            "value_chain": {
+              "position": "Downstream Platform & Cloud",
+              "key_suppliers": [
+                "NVIDIA",
+                "자체 칩(TSMC)"
+              ],
+              "key_customers": [
+                "글로벌 기업 및 일반 소비자"
+              ],
+              "export_dependency_pct": 35
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($2T+)",
+              "revenue_driver": "AWS AI 워크로드 및 고마진 광고 매출",
+              "margin_structure": "AWS(35%+ OPM) + 광고가 리테일 수익성 견인",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "AWS 성장률 재가속",
+                "로보틱스 물류 원가 절감"
+              ],
+              "bear_risks": [
+                "대규모 AI CAPEX 부담"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "AMZN",
+              "tv_ticker": "NASDAQ:AMZN"
+            }
+          }
+        },
+        {
+          "id": "us_alphabet",
+          "name_ko": "알파벳 (구글)",
+          "name_en": "Alphabet Inc.",
+          "ticker": "GOOGL",
+          "tv_ticker": "NASDAQ:GOOGL",
+          "sector": "Information Technology",
+          "sub_industry": "Search, AI & Cloud",
+          "sector_rank_global": "글로벌 검색·동영상 1위 / 클라우드 3위",
+          "sector_rank_domestic": "미국 빅테크 핵심",
+          "competitors": [
+            {
+              "name": "Microsoft",
+              "country_iso": "US",
+              "company_id": "us_microsoft",
+              "note": "검색 AI 및 클라우드 경쟁"
+            },
+            {
+              "name": "Amazon",
+              "country_iso": "US",
+              "company_id": "us_amazon",
+              "note": "클라우드·광고 경쟁"
+            }
+          ],
+          "products": [
+            "Gemini AI 모델",
+            "TPU AI 칩",
+            "Pixel",
+            "Waymo 자율주행"
+          ],
+          "services": [
+            "Google Search",
+            "YouTube",
+            "Google Cloud(GCP)"
+          ],
+          "trade_tags": [
+            "AI·소프트웨어",
+            "소프트웨어·IP"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Network Effect",
+                "Data Scale",
+                "Full-Stack AI (TPU+Gemini)"
+              ],
+              "summary": "자체 칩(TPU)부터 모델(Gemini), 플랫폼(Search/YouTube)까지 유일한 풀스택 AI."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "반독점 소송 리스크 존재하나 AI 검색 방어력 입증 중."
+            },
+            "value_chain": {
+              "position": "Downstream Platform & AI",
+              "key_suppliers": [
+                "TSMC",
+                "Broadcom",
+                "NVIDIA"
+              ],
+              "key_customers": [
+                "글로벌 광고주·기업·소비자"
+              ],
+              "export_dependency_pct": 52
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($2T+)",
+              "revenue_driver": "검색/유튜브 광고 + GCP 흑자 확대",
+              "margin_structure": "고마진 광고 플랫폼",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "GCP 고성장 및 Waymo 로보택시 상용화"
+              ],
+              "bear_risks": [
+                "미 법무부 반독점 제재 리스크"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "GOOGL",
+              "tv_ticker": "NASDAQ:GOOGL"
+            }
+          }
+        },
+        {
+          "id": "us_intel",
+          "name_ko": "인텔",
+          "name_en": "Intel Corporation",
+          "ticker": "INTC",
+          "tv_ticker": "NASDAQ:INTC",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductors (IDM & Foundry)",
+          "sector_rank_global": "PC/서버 x86 CPU 선두권",
+          "sector_rank_domestic": "미국 대표 IDM",
+          "competitors": [
+            {
+              "name": "TSMC",
+              "country_iso": "TW",
+              "company_id": "tw_tsmc",
+              "note": "파운드리 선단공정 경쟁"
+            },
+            {
+              "name": "AMD",
+              "country_iso": "US",
+              "company_id": "us_amd",
+              "note": "MI 시리즈 AI GPU 추격"
+            },
+            {
+              "name": "ARM 홀딩스",
+              "country_iso": "GB",
+              "company_id": "gb_arm",
+              "note": "x86 vs ARM 아키텍처 경쟁"
+            }
+          ],
+          "products": [
+            "Xeon 서버 CPU",
+            "Core Ultra AI PC 칩"
+          ],
+          "services": [
+            "Intel Foundry (18A 공정 추진)"
+          ],
+          "trade_tags": [
+            "반도체 설계·장비",
+            "반도체"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "x86 Installed Base",
+                "US CHIPS Act Support"
+              ],
+              "summary": "미국 정부의 전략적 파운드리 육성 지원에도 선단 수율 회복 과제."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 4,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 3,
+              "note": "파운드리 적자 및 AI 칩 부재로 구조조정 진행 중."
+            },
+            "value_chain": {
+              "position": "IDM (Design + Fab)",
+              "key_suppliers": [
+                "ASML",
+                "Tokyo Electron"
+              ],
+              "key_customers": [
+                "Dell",
+                "HP",
+                "Lenovo",
+                "데이터센터"
+              ],
+              "export_dependency_pct": 70
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap",
+              "revenue_driver": "18A 공정 외부 고객 확보 및 데이터센터 점유율 방어",
+              "margin_structure": "파운드리 투자로 수익성 압박",
+              "pricing_power": "약화"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "18A 파운드리 대형 수주",
+                "정부 보조금/분사 모멘텀"
+              ],
+              "bear_risks": [
+                "공정 로드맵 지연 및 점유율 추가 하락"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "INTC",
+              "tv_ticker": "NASDAQ:INTC"
+            }
+          }
+        },
+        {
+          "id": "us_applied_materials",
+          "name_ko": "어플라이드 머티어리얼즈",
+          "name_en": "Applied Materials",
+          "ticker": "AMAT",
+          "tv_ticker": "NASDAQ:AMAT",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductor Equipment",
+          "sector_rank_global": "글로벌 반도체 장비 전체 매출 1~2위 (증착 1위)",
+          "sector_rank_domestic": "미국 반도체 장비 1위",
+          "competitors": [
+            {
+              "name": "도쿄일렉트론",
+              "country_iso": "JP",
+              "company_id": "jp_tokyo_electron",
+              "note": "증착·식각 장비 경쟁"
+            },
+            {
+              "name": "램리서치",
+              "country_iso": "US",
+              "company_id": "us_lam_research",
+              "note": "전공정 장비 경쟁"
+            }
+          ],
+          "products": [
+            "증착(CVD/PVD)·이온주입·CMP 장비"
+          ],
+          "services": [
+            "Applied Global Services (장비 유지보수)"
+          ],
+          "trade_tags": [
+            "반도체 설계·장비",
+            "산업기계"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Broadest Portfolio",
+                "Switching Cost",
+                "IP/Patents"
+              ],
+              "summary": "반도체 전공정 거의 모든 단계를 커버하는 최다 포트폴리오."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "GAA·HBM 패키징 전환 시 스텝 수 증가 수혜."
+            },
+            "value_chain": {
+              "position": "Upstream Equipment",
+              "key_suppliers": [
+                "정밀부품·진공밸브 공급사"
+              ],
+              "key_customers": [
+                "TSMC",
+                "삼성전자",
+                "SK하이닉스",
+                "Intel"
+              ],
+              "export_dependency_pct": 85
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($150B+)",
+              "revenue_driver": "선단 파운드리 GAA 및 HBM 장비 투자",
+              "margin_structure": "안정적 30% 내외 영업이익률",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "GAA(Gate-All-Around) 공정 전환 수혜"
+              ],
+              "bear_risks": [
+                "대중 수출통제 강화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "AMAT",
+              "tv_ticker": "NASDAQ:AMAT"
+            }
+          }
+        },
+        {
+          "id": "us_lam_research",
+          "name_ko": "램리서치",
+          "name_en": "Lam Research",
+          "ticker": "LRCX",
+          "tv_ticker": "NASDAQ:LRCX",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductor Equipment",
+          "sector_rank_global": "식각(Etch) 장비 글로벌 1위",
+          "sector_rank_domestic": "미국 핵심 전공정 장비사",
+          "competitors": [
+            {
+              "name": "도쿄일렉트론",
+              "country_iso": "JP",
+              "company_id": "jp_tokyo_electron",
+              "note": "식각·증착 장비 경쟁"
+            },
+            {
+              "name": "어플라이드 머티어리얼즈",
+              "country_iso": "US",
+              "company_id": "us_applied_materials",
+              "note": "전공정 장비 경쟁"
+            }
+          ],
+          "products": [
+            "식각(Etch) 장비",
+            "증착·세정 장비"
+          ],
+          "services": [
+            "팹 공정 최적화 및 스페어파츠"
+          ],
+          "trade_tags": [
+            "반도체 설계·장비",
+            "산업기계"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Etch Monopoly in 3D NAND/DRAM",
+                "Switching Cost"
+              ],
+              "summary": "3D 낸드 초고단화 및 HBM TSV 식각 공정의 필수 장비."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "메모리 업황 회복 시 가장 높은 실적 탄력성."
+            },
+            "value_chain": {
+              "position": "Upstream Equipment",
+              "key_suppliers": [
+                "정밀기계·RF 제너레이터"
+              ],
+              "key_customers": [
+                "삼성전자",
+                "SK하이닉스",
+                "Micron",
+                "TSMC"
+              ],
+              "export_dependency_pct": 88
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($100B+)",
+              "revenue_driver": "NAND/DRAM 공정 업그레이드 및 HBM 패키징",
+              "margin_structure": "30%대 고영업이익률",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "3D DRAM 및 300단+ NAND 전환 투자"
+              ],
+              "bear_risks": [
+                "중국 매출 비중 규제"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "LRCX",
+              "tv_ticker": "NASDAQ:LRCX"
+            }
+          }
+        },
+        {
+          "id": "us_oracle",
+          "name_ko": "오라클",
+          "name_en": "Oracle Corporation",
+          "ticker": "ORCL",
+          "tv_ticker": "NYSE:ORCL",
+          "sector": "Information Technology",
+          "sub_industry": "Enterprise DB & AI Cloud (OCI)",
+          "sector_rank_global": "엔터프라이즈 DB 1위 / AI 클라우드 강자",
+          "sector_rank_domestic": "미국 대표 B2B SW",
+          "competitors": [
+            {
+              "name": "SAP",
+              "country_iso": "DE",
+              "company_id": "de_sap",
+              "note": "엔터프라이즈 ERP 경쟁"
+            },
+            {
+              "name": "Microsoft",
+              "country_iso": "US",
+              "company_id": "us_microsoft",
+              "note": "클라우드·DB 경쟁"
+            }
+          ],
+          "products": [
+            "Oracle Database",
+            "OCI (Oracle Cloud Infrastructure)"
+          ],
+          "services": [
+            "Fusion ERP 클라우드",
+            "AI 데이터센터 호스팅"
+          ],
+          "trade_tags": [
+            "AI·소프트웨어",
+            "소프트웨어·IP"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "Database Lock-in"
+              ],
+              "summary": "전 세계 핵심 DB 락인 위에 고속 GPU 클러스터(OCI) 성장 결합."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 3,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "빅테크(OpenAI/xAI/NVIDIA) AI 학습 인프라 파트너로 재평가."
+            },
+            "value_chain": {
+              "position": "Downstream Cloud & SW",
+              "key_suppliers": [
+                "NVIDIA"
+              ],
+              "key_customers": [
+                "글로벌 대기업·정부·AI 스타트업"
+              ],
+              "export_dependency_pct": 45
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($400B+)",
+              "revenue_driver": "OCI RPO(수주잔고) 폭발적 증가",
+              "margin_structure": "고마진 DB + 클라우드 스케일업",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "대형 AI 데이터센터 계약 지속"
+              ],
+              "bear_risks": [
+                "막대한 CAPEX에 따른 FCF 압박"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "ORCL",
+              "tv_ticker": "NYSE:ORCL"
+            }
+          }
+        },
+        {
+          "id": "us_rockwell",
+          "name_ko": "로크웰 오토메이션",
+          "name_en": "Rockwell Automation",
+          "ticker": "ROK",
+          "tv_ticker": "NYSE:ROK",
+          "sector": "Industrials",
+          "sub_industry": "Industrial Automation",
+          "sector_rank_global": "북미 공장자동화(FA) 1위",
+          "sector_rank_domestic": "미국 리쇼어링 수혜주",
+          "competitors": [
+            {
+              "name": "지멘스",
+              "country_iso": "DE",
+              "company_id": "de_siemens",
+              "note": "글로벌 공장자동화 경쟁"
+            },
+            {
+              "name": "슈나이더 일렉트릭",
+              "country_iso": "FR",
+              "company_id": "fr_schneider",
+              "note": "산업자동화·전력제어 경쟁"
+            }
+          ],
+          "products": [
+            "PLC 컨트롤러",
+            "산업용 센서·드라이브"
+          ],
+          "services": [
+            "스마트 팩토리 제어 소프트웨어"
+          ],
+          "trade_tags": [
+            "산업기계",
+            "AI·소프트웨어"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "North America Installed Base"
+              ],
+              "summary": "북미 자동차·반도체·배터리 공장의 제어 표준."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "미국 제조업 리쇼어링 설비투자와 직접 연동."
+            },
+            "value_chain": {
+              "position": "Midstream Capital Goods",
+              "key_suppliers": [
+                "반도체·전자부품"
+              ],
+              "key_customers": [
+                "북미 제조공장"
+              ],
+              "export_dependency_pct": 40
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($30B+)",
+              "revenue_driver": "북미 제조업 CAPEX 및 소프트웨어 구독",
+              "margin_structure": "안정적 20% 내외 마진",
+              "pricing_power": "양호"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "미국 리쇼어링 공장 착공 확대"
+              ],
+              "bear_risks": [
+                "고금리로 인한 제조업 설비투자 지연"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "ROK",
+              "tv_ticker": "NYSE:ROK"
+            }
+          }
+        },
+        {
+          "id": "us_eli_lilly",
+          "name_ko": "일라이 릴리",
+          "name_en": "Eli Lilly and Company",
+          "ticker": "LLY",
+          "tv_ticker": "NYSE:LLY",
+          "sector": "Health Care",
+          "sub_industry": "Pharmaceuticals (Obesity/Diabetes)",
+          "sector_rank_global": "글로벌 시가총액 제약 1위",
+          "sector_rank_domestic": "미국 헬스케어 1위",
+          "competitors": [
+            {
+              "name": "아스트라제네카",
+              "country_iso": "GB",
+              "company_id": "gb_astrazeneca",
+              "note": "글로벌 빅파마 경쟁"
+            },
+            {
+              "name": "노바티스",
+              "country_iso": "CH",
+              "company_id": "ch_novartis",
+              "note": "혁신 신약 경쟁"
+            }
+          ],
+          "products": [
+            "마운자로/젭바운드 (GLP-1 비만·당뇨)",
+            "알츠하이머 신약"
+          ],
+          "services": [
+            "대사질환 치료제 파이프라인"
+          ],
+          "trade_tags": [
+            "헬스케어·바이오",
+            "의약품"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Patents",
+                "GLP-1 Clinical Efficacy",
+                "Manufacturing Scale"
+              ],
+              "summary": "비만치료제(GLP-1) 슈퍼사이클의 선두주자."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "경구용 GLP-1 등 차세대 파이프라인으로 해자 확장."
+            },
+            "value_chain": {
+              "position": "Downstream Pharma",
+              "key_suppliers": [
+                "글로벌 CDMO"
+              ],
+              "key_customers": [
+                "미국·글로벌 병원 및 보험사"
+              ],
+              "export_dependency_pct": 35
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($750B+)",
+              "revenue_driver": "젭바운드/마운자로 처방 급증 및 적응증 확대",
+              "margin_structure": "매출총이익률 80%+ 초고수익",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "경구용 비만약(Orforglipron) 출시",
+                "심혈관/수면무호흡증 적응증 확대"
+              ],
+              "bear_risks": [
+                "미국 약가 인하 및 경쟁 심화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "LLY",
+              "tv_ticker": "NYSE:LLY"
+            }
+          }
+        },
+        {
+          "id": "us_merck",
+          "name_ko": "머크 (MSD)",
+          "name_en": "Merck & Co.",
+          "ticker": "MRK",
+          "tv_ticker": "NYSE:MRK",
+          "sector": "Health Care",
+          "sub_industry": "Pharmaceuticals (Oncology)",
+          "sector_rank_global": "글로벌 면역항암제 1위 (Keytruda)",
+          "sector_rank_domestic": "미국 빅파마 핵심",
+          "competitors": [
+            {
+              "name": "아스트라제네카",
+              "country_iso": "GB",
+              "company_id": "gb_astrazeneca",
+              "note": "항암제 경쟁"
+            },
+            {
+              "name": "로슈",
+              "country_iso": "CH",
+              "company_id": "ch_roche",
+              "note": "면역항암제 경쟁"
+            }
+          ],
+          "products": [
+            "키트루다(Keytruda)",
+            "가다실(백신)",
+            "윈레브에어"
+          ],
+          "services": [
+            "항암·백신 파이프라인"
+          ],
+          "trade_tags": [
+            "헬스케어·바이오",
+            "의약품"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Patents",
+                "Oncology Standard of Care"
+              ],
+              "summary": "전 세계 매출 1위 의약품 키트루다 보유."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "2028년 키트루다 특허 만료 대비 M&A·피하주사(SC) 제형 전환 중."
+            },
+            "value_chain": {
+              "position": "Downstream Pharma",
+              "key_suppliers": [
+                "바이오 CDMO"
+              ],
+              "key_customers": [
+                "글로벌 병원·정부(백신)"
+              ],
+              "export_dependency_pct": 50
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($250B+)",
+              "revenue_driver": "키트루다 및 심폐질환 신약 성장",
+              "margin_structure": "고마진 제약 모델",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "키트루다 SC 제형 승인",
+                "ADC 파이프라인 성과"
+              ],
+              "bear_risks": [
+                "2028년 특허 절벽(LOE) 우려"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "MRK",
+              "tv_ticker": "NYSE:MRK"
+            }
+          }
+        },
+        {
+          "id": "us_exxonmobil",
+          "name_ko": "엑슨모빌",
+          "name_en": "ExxonMobil",
+          "ticker": "XOM",
+          "tv_ticker": "NYSE:XOM",
+          "sector": "Energy",
+          "sub_industry": "Integrated Oil & Gas",
+          "sector_rank_global": "서방권 최대 석유메이저 1위",
+          "sector_rank_domestic": "미국 에너지 1위",
+          "competitors": [
+            {
+              "name": "사우디 아람코",
+              "country_iso": "SA",
+              "company_id": "sa_aramco",
+              "note": "글로벌 원유 공급 경쟁"
+            },
+            {
+              "name": "셸 (Shell)",
+              "country_iso": "GB",
+              "company_id": "gb_shell",
+              "note": "글로벌 LNG·메이저 경쟁"
+            }
+          ],
+          "products": [
+            "원유·LNG",
+            "퍼미안 셰일오일",
+            "석유화학"
+          ],
+          "services": [
+            "탄소포집(CCS) 및 리튬 추출"
+          ],
+          "trade_tags": [
+            "에너지(셰일)",
+            "정제유·LNG",
+            "원유·천연가스"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Permian + Guyana Low-Cost Assets",
+                "Scale"
+              ],
+              "summary": "가이아나 심해 유전과 퍼미안 분지 통합으로 업계 최저 손익분기점."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 3,
+              "note": "배당 귀족주이자 에너지 안보의 핵심."
+            },
+            "value_chain": {
+              "position": "Upstream & Downstream Energy",
+              "key_suppliers": [
+                "SLB/Halliburton 유전서비스"
+              ],
+              "key_customers": [
+                "글로벌 에너지 시장"
+              ],
+              "export_dependency_pct": 45
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($450B+)",
+              "revenue_driver": "국제유가·정제마진 및 가이아나 증산",
+              "margin_structure": "강력한 현금흐름과 자사주 매입",
+              "pricing_power": "시황 연동"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "미국 에너지 규제 완화 및 LNG 수출 확대"
+              ],
+              "bear_risks": [
+                "국제유가 하락"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "XOM",
+              "tv_ticker": "NYSE:XOM"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "TW",
+      "iso_a3": "TWN",
+      "name_ko": "대만",
+      "name_en": "Taiwan",
+      "region": "East Asia",
+      "coordinates": [
+        23.7,
+        121.0
+      ],
+      "economy": {
+        "gdp_usd_trillion": 0.81,
+        "gdp_per_capita_usd": 34400,
+        "gdp_growth_pct": 3.8,
+        "currency": "TWD",
+        "market_index": "TAIEX",
+        "economic_tier": "Advanced Semiconductor Hub"
+      },
+      "science_tech": {
+        "tech_level_score": 91,
+        "rd_pct_of_gdp": 3.96,
+        "key_tech_domains": [
+          "파운드리(선단공정)",
+          "OSAT(후공정 패키징)",
+          "AI 서버 ODM",
+          "IC 설계"
+        ],
+        "innovation_summary": "전 세계 선단 반도체 생산의 90% 이상을 담당하는 글로벌 IT 하드웨어 심장부."
+      },
+      "demographics": {
+        "population_million": 23.4,
+        "median_age": 44.7,
+        "labor_trend": "고숙련 엔지니어 인력 풍부하나 저출산·고령화로 인력 확보 경쟁 심화"
+      },
+      "politics": {
+        "leader_name": "총통제",
+        "leader_title": "President",
+        "leader_inclination": "실리콘 실드(반도체 안보) 유지, 친미·기술주권 강화",
+        "political_stability_score": 70,
+        "policy_summary": "양안 긴장 관리와 TSMC 해외 팹 분산(미국·일본·독일) 균형이 핵심 과제."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "CN",
+          "JP",
+          "PH"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "partner",
+            "summary": "핵심 기술 공급망 및 안보 지원 파트너",
+            "major": true
+          },
+          {
+            "target_iso": "CN",
+            "type": "tense",
+            "summary": "양안 관계 긴장이 글로벌 최대 지정학적 테일 리스크",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "반도체 파운드리·패키징",
+          "전자부품·서버 ODM",
+          "석유화학",
+          "정밀기계"
+        ],
+        "major_exports": [
+          "집적회로(반도체)",
+          "서버·컴퓨터 부품",
+          "통신장비"
+        ],
+        "major_imports": [
+          "반도체 제조장비",
+          "원유·천연가스",
+          "기초소재"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Chokepoint Foundry & Hardware ODM (대체 불가능한 선단 제조 병목)",
+        "macro_sensitivity": {
+          "interest_rate": "low",
+          "fx_usd": "high",
+          "energy_commodity": "high (전력·에너지 수입 의존, 원전/전력망 안정성 중요)",
+          "geopolitical_tariff": "high (양안 리스크 및 미국 반도체 관세 이슈)"
+        },
+        "structural_tailwinds": [
+          "글로벌 AI 칩 수요 폭증에 따른 파운드리/CoWoS 패키징 독점 수혜"
+        ],
+        "key_risks": [
+          "양안 지정학적 위기",
+          "전력·용수 부족 리스크",
+          "해외 팹(애리조나 등) 원가 상승"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "TWSE:TAIEX",
+          "fx_pair": "FX_IDC:USDTWD"
+        }
+      },
+      "companies": [
+        {
+          "id": "tw_tsmc",
+          "name_ko": "TSMC",
+          "name_en": "Taiwan Semiconductor Manufacturing Co.",
+          "ticker": "TSM",
+          "tv_ticker": "NYSE:TSM",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductor Foundry",
+          "sector_rank_global": "파운드리 글로벌 1위 (점유율 60%+, 선단 90%+)",
+          "sector_rank_domestic": "대만 시가총액 압도적 1위",
+          "competitors": [
+            {
+              "name": "삼성전자",
+              "country_iso": "KR",
+              "company_id": "kr_samsung_elec",
+              "note": "2nm·3nm 선단 파운드리 경쟁"
+            },
+            {
+              "name": "Intel",
+              "country_iso": "US",
+              "company_id": "us_intel",
+              "note": "파운드리 18A 추격"
+            }
+          ],
+          "products": [
+            "2nm/3nm/5nm 선단 웨이퍼 제조",
+            "CoWoS 첨단 패키징"
+          ],
+          "services": [
+            "순수 파운드리(Pure-Play Foundry) 설계 지원 및 위탁생산"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Scale",
+                "IP/Process Know-how",
+                "Customer Trust (Non-Compete)"
+              ],
+              "summary": "고객과 경쟁하지 않는 순수 파운드리 모델 + 압도적 수율·CoWoS 캐파."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 4,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "초고집적 선단공정에서 사실상 독점적 가격결정력 보유."
+            },
+            "value_chain": {
+              "position": "Midstream Chokepoint Foundry",
+              "key_suppliers": [
+                "ASML",
+                "Tokyo Electron",
+                "Applied Materials"
+              ],
+              "key_customers": [
+                "Apple",
+                "NVIDIA",
+                "AMD",
+                "Qualcomm",
+                "Broadcom"
+              ],
+              "export_dependency_pct": 95
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($1T+)",
+              "revenue_driver": "N3/N2 선단공정 가동률 및 CoWoS 증설",
+              "margin_structure": "매출총이익률 55%+ 유지",
+              "pricing_power": "매우 강함 (선단공정 판가 인상 가능)"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "AI 칩 CoWoS 패키징 수요 지속",
+                "2nm 공정 대형 고객 락인"
+              ],
+              "bear_risks": [
+                "양안 지정학적 긴장",
+                "해외 공장 건설에 따른 마진 희석"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "TSM",
+              "tv_ticker": "NYSE:TSM"
+            }
+          },
+          "trade_tags": [
+            "반도체 파운드리·패키징",
+            "집적회로(반도체)",
+            "반도체 제조장비"
+          ]
+        }
+      ]
+    },
+    {
+      "iso_a2": "NL",
+      "iso_a3": "NLD",
+      "name_ko": "네덜란드",
+      "name_en": "Netherlands",
+      "region": "Europe",
+      "coordinates": [
+        52.1,
+        5.3
+      ],
+      "economy": {
+        "gdp_usd_trillion": 1.21,
+        "gdp_per_capita_usd": 67900,
+        "gdp_growth_pct": 1.6,
+        "currency": "EUR",
+        "market_index": "AEX",
+        "economic_tier": "Advanced Trade & Deep-Tech"
+      },
+      "science_tech": {
+        "tech_level_score": 90,
+        "rd_pct_of_gdp": 2.3,
+        "key_tech_domains": [
+          "EUV 노광장비",
+          "정밀광학",
+          "해양·물류",
+          "농식품 기술"
+        ],
+        "innovation_summary": "ASML을 필두로 한 반도체 장비 생태계와 로테르담 항만 기반 유럽 물류 허브."
+      },
+      "demographics": {
+        "population_million": 17.9,
+        "median_age": 42.8,
+        "labor_trend": "고학력 글로벌 인재 유입 활발"
+      },
+      "politics": {
+        "leader_name": "내각책임제 (총리)",
+        "leader_title": "Prime Minister",
+        "leader_inclination": "자유무역 중시, 다만 미국과의 안보 공조로 대중국 반도체 장비 수출통제 동참",
+        "political_stability_score": 82,
+        "policy_summary": "EU 핵심 회원국으로 전략기술 보호 및 탈탄소 인프라 투자 병행."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "DE",
+          "BE"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "ally",
+            "summary": "NATO 동맹 및 반도체 수출통제 정책 공조",
+            "major": false
+          },
+          {
+            "target_iso": "DE",
+            "type": "ally",
+            "summary": "EU 내 최대 경제·산업 파트너 (Zeiss 광학 협력 등)",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "반도체 장비",
+          "물류·해운",
+          "화학·에너지",
+          "농업기술"
+        ],
+        "major_exports": [
+          "반도체 노광장비",
+          "정제석유",
+          "의약품",
+          "농산물"
+        ],
+        "major_imports": [
+          "원유",
+          "컴퓨터·전자부품",
+          "산업기계"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Upstream Equipment Chokepoint (글로벌 반도체 미세공정 핵심 병목)",
+        "macro_sensitivity": {
+          "interest_rate": "medium",
+          "fx_usd": "medium",
+          "energy_commodity": "medium",
+          "geopolitical_tariff": "high (대중 DUV/EUV 수출규제)"
+        },
+        "structural_tailwinds": [
+          "High-NA EUV 도입 및 글로벌 팹 증설 사이클"
+        ],
+        "key_risks": [
+          "대중 수출통제 강화로 인한 중국 매출 비중 축소"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "EURONEXT:AEX",
+          "fx_pair": "FX_IDC:EURUSD",
+          "worldbank_iso": "NLD"
+        }
+      },
+      "companies": [
+        {
+          "id": "nl_asml",
+          "name_ko": "ASML",
+          "name_en": "ASML Holding",
+          "ticker": "ASML",
+          "tv_ticker": "NASDAQ:ASML",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductor Equipment",
+          "sector_rank_global": "EUV 노광장비 글로벌 독점 1위 (점유율 100%)",
+          "sector_rank_domestic": "네덜란드 시가총액 1위",
+          "competitors": [
+            {
+              "name": "Nikon",
+              "country_iso": "JP",
+              "company_id": "jp_nikon",
+              "note": "구형 DUV 일부 경쟁 (EUV는 독점)"
+            }
+          ],
+          "products": [
+            "EUV (극자외선) 노광장비",
+            "High-NA EUV",
+            "DUV 노광장비"
+          ],
+          "services": [
+            "장비 설치·유지보수(Installed Base Management)"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Monopoly IP",
+                "Supply Chain Ecosystem (Zeiss/Cymer)",
+                "Switching Cost"
+              ],
+              "summary": "7nm 이하 선단공정에 필수적인 EUV 장비의 전 세계 유일 공급자."
+            },
+            "porter_5_forces": {
+              "rivalry": 1,
+              "supplier_power": 3,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "사실상 완전 독점 시장으로 고객사(TSMC/삼성/인텔)의 CAPEX 시점에만 영향."
+            },
+            "value_chain": {
+              "position": "Upstream Equipment Chokepoint",
+              "key_suppliers": [
+                "Carl Zeiss (독일 광학)",
+                "VDL",
+                "Trumpf"
+              ],
+              "key_customers": [
+                "TSMC",
+                "삼성전자",
+                "Intel",
+                "SK하이닉스"
+              ],
+              "export_dependency_pct": 98
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($300B+)",
+              "revenue_driver": "EUV/High-NA EUV 출하 대수 + 서비스 매출",
+              "margin_structure": "매출총이익률 50% 초중반",
+              "pricing_power": "독점 기반 절대적 가격결정력"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "low",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high (대중 수출 허가 규제)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "2nm 이하 공정 전환으로 High-NA EUV 수요 본격화",
+                "메모리 EUV 레이어 증가"
+              ],
+              "bear_risks": [
+                "파운드리 고객사 설비투자 지연",
+                "대중 추가 수출 제재"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "ASML",
+              "tv_ticker": "NASDAQ:ASML"
+            }
+          },
+          "trade_tags": [
+            "반도체 장비",
+            "반도체 노광장비"
+          ]
+        }
+      ]
+    },
+    {
+      "iso_a2": "CN",
+      "iso_a3": "CHN",
+      "name_ko": "중국",
+      "name_en": "China",
+      "region": "East Asia",
+      "coordinates": [
+        35.8,
+        104.2
+      ],
+      "economy": {
+        "gdp_usd_trillion": 18.5,
+        "gdp_per_capita_usd": 13100,
+        "gdp_growth_pct": 4.6,
+        "currency": "CNY",
+        "market_index": "CSI 300 / Hang Seng",
+        "economic_tier": "Global Manufacturing Superpower"
+      },
+      "science_tech": {
+        "tech_level_score": 89,
+        "rd_pct_of_gdp": 2.65,
+        "key_tech_domains": [
+          "전기차·배터리",
+          "태양광·신재생",
+          "드론·로보틱스",
+          "자국산 AI/반도체 자립"
+        ],
+        "innovation_summary": "거대 내수시장과 국가 주도의 공급망 집적을 바탕으로 친환경·EV·제조 자동화 분야에서 글로벌 1위권 가격/기술 경쟁력 확보."
+      },
+      "demographics": {
+        "population_million": 1409.0,
+        "median_age": 39.8,
+        "labor_trend": "인구 감소 전환 및 고령화 시작, 제조 자동화(다크팩토리)로 대응"
+      },
+      "politics": {
+        "leader_name": "국가주석 (일당체제)",
+        "leader_title": "President",
+        "leader_inclination": "국가안보·기술자립(신질생산력) 최우선, 내수 부양 및 전략산업 보조금 집중",
+        "political_stability_score": 68,
+        "policy_summary": "서방 제재에 맞선 핵심기술 국산화 드라이브와 부동산 디레버리징 병행."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "RU",
+          "IN",
+          "KP",
+          "VN"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "rival",
+            "summary": "관세·기술·대만 해협을 둘러싼 전방위 전략 경쟁",
+            "major": true
+          },
+          {
+            "target_iso": "KR",
+            "type": "partner",
+            "summary": "중간재 교역 파트너이자 글로벌 제조 경쟁자",
+            "major": false
+          },
+          {
+            "target_iso": "SA",
+            "type": "partner",
+            "summary": "원유 조달 및 중동 인프라 협력",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "전기차·배터리",
+          "전자제품 조립",
+          "철강·화학",
+          "태양광·풍력",
+          "플랫폼/AI"
+        ],
+        "major_exports": [
+          "기계·전자기기",
+          "전기차·리튬배터리",
+          "태양광 패널",
+          "의류·소비재"
+        ],
+        "major_imports": [
+          "반도체",
+          "원유·천연가스",
+          "철광석·구리",
+          "대두·곡물"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Global Scale Manufacturing & Clean-Tech Dominance (세계의 공장 및 배터리·EV 패권)",
+        "macro_sensitivity": {
+          "interest_rate": "medium - 디플레이션 압력 대응을 위한 완화적 통화·재정정책 기조",
+          "fx_usd": "medium - 위안화 환율 관리변동제",
+          "energy_commodity": "high - 세계 최대 원자재·에너지 수입국 (원자재 가격 결정 변수)",
+          "geopolitical_tariff": "high - 미국·EU 고율 관세 직접 타격"
+        },
+        "structural_tailwinds": [
+          "신흥국(글로벌 사우스)향 EV·인프라 수출 확대",
+          "국가적 AI·로봇 산업 육성"
+        ],
+        "key_risks": [
+          "부동산 침체 장기화 및 내수 디플레이션",
+          "서방과의 관세·기술 봉쇄 심화",
+          "과잉생산(내권) 경쟁"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "SSE:000300",
+          "fx_pair": "FX_IDC:USDCNY",
+          "worldbank_iso": "CHN"
+        }
+      },
+      "companies": [
+        {
+          "id": "cn_byd",
+          "name_ko": "비야디 (BYD)",
+          "name_en": "BYD Company",
+          "ticker": "1211.HK",
+          "tv_ticker": "HKEX:1211",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "EV & Battery Vertical",
+          "sector_rank_global": "글로벌 친환경차(NEV) 판매량 1위",
+          "sector_rank_domestic": "중국 자동차 시장 1위",
+          "competitors": [
+            {
+              "name": "Tesla",
+              "country_iso": "US",
+              "company_id": "us_tesla",
+              "note": "글로벌 BEV 선두 경쟁"
+            },
+            {
+              "name": "현대자동차",
+              "country_iso": "KR",
+              "company_id": "kr_hyundai_motor",
+              "note": "유럽·신흥국 대중차 경쟁"
+            }
+          ],
+          "products": [
+            "블레이드 배터리(LFP)",
+            "BYD EV/PHEV 승용차",
+            "전기버스"
+          ],
+          "services": [
+            "스마트 주행(DiPilot)",
+            "차량용 반도체 자체 공급"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Vertical Integration",
+                "Cost Advantage",
+                "Scale"
+              ],
+              "summary": "배터리 셀·전력반도체·완성차까지 75%+ 내재화한 압도적 원가 경쟁력."
+            },
+            "porter_5_forces": {
+              "rivalry": 5,
+              "supplier_power": 1,
+              "buyer_power": 4,
+              "new_entrants": 3,
+              "substitutes": 2,
+              "note": "핵심 부품 수직계열화로 공급자 교섭력을 사실상 무력화."
+            },
+            "value_chain": {
+              "position": "Full-Stack EV & Battery",
+              "key_suppliers": [
+                "리튬 광산(자체 지분 포함)",
+                "기초화학 소재"
+              ],
+              "key_customers": [
+                "중국 내수",
+                "동남아·남미·유럽 리테일"
+              ],
+              "export_dependency_pct": 20
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($100B+)",
+              "revenue_driver": "글로벌 신흥국 수출 확대 및 PHEV/EV 볼륨 성장",
+              "margin_structure": "치열한 가격 경쟁 속에서도 수직계열화로 흑자 방어",
+              "pricing_power": "대중 시장 가격 주도권(Price Setter)"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "medium (탄산리튬)",
+              "tariff_geopolitics_sensitivity": "high (EU/미국 전기차 관세)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "해외 현지 공장(태국·브라질·헝가리) 가동으로 관세 우회",
+                "자율주행 대중화"
+              ],
+              "bear_risks": [
+                "중국 내수 가격 출혈 경쟁",
+                "선진국 무역장벽 강화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "1211.HK",
+              "tv_ticker": "HKEX:1211"
+            }
+          },
+          "trade_tags": [
+            "전기차·배터리",
+            "전기차·리튬배터리"
+          ]
+        },
+        {
+          "id": "cn_catl",
+          "name_ko": "CATL (닝더스다이)",
+          "name_en": "Contemporary Amperex Technology",
+          "ticker": "300750.SZ",
+          "tv_ticker": "SZSE:300750",
+          "sector": "Industrials",
+          "sub_industry": "EV & ESS Batteries",
+          "sector_rank_global": "글로벌 EV·ESS 배터리 점유율 압도적 1위 (37%+)",
+          "sector_rank_domestic": "중국 배터리 1위",
+          "competitors": [
+            {
+              "name": "LG에너지솔루션",
+              "country_iso": "KR",
+              "company_id": "kr_lg_energy",
+              "note": "북미·유럽 NCM 배터리 경쟁"
+            },
+            {
+              "name": "BYD",
+              "country_iso": "CN",
+              "company_id": "cn_byd",
+              "note": "LFP 배터리 점유율 경쟁"
+            }
+          ],
+          "products": [
+            "Qilin(기린) 배터리",
+            "Shenxing 초고속 충전 LFP",
+            "TENER ESS"
+          ],
+          "services": [
+            "배터리 스왑(EVOGO)",
+            "폐배터리 리사이클링"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Scale",
+                "Supply Chain Control",
+                "R&D Speed"
+              ],
+              "summary": "전 세계 1위 규모의 경제와 전구체·리튬 업스트림 지분 확보."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "글로벌 완성차들이 원가 절감을 위해 CATL LFP 채택을 확대."
+            },
+            "value_chain": {
+              "position": "Midstream Core Component",
+              "key_suppliers": [
+                "중국 내 양극재/음극재/전해액 업체"
+              ],
+              "key_customers": [
+                "Tesla",
+                "BMW",
+                "Volkswagen",
+                "중국 NEV 전체"
+              ],
+              "export_dependency_pct": 32
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($150B+)",
+              "revenue_driver": "EV 및 데이터센터용 ESS 출하량",
+              "margin_structure": "동종 업계 최고 수준의 영업이익률(15% 내외)",
+              "pricing_power": "LFP/초급속 충전 기술 표준화 주도"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "low",
+              "commodity_sensitivity": "medium",
+              "tariff_geopolitics_sensitivity": "high (미국 IRA FEOC 규제)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "유럽·중동 ESS 대규모 수주",
+                "로열티 라이선싱(LRS) 모델 확산"
+              ],
+              "bear_risks": [
+                "미국 시장 진입 제한",
+                "배터리 판가 하락"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "300750.SZ",
+              "tv_ticker": "SZSE:300750"
+            }
+          },
+          "trade_tags": [
+            "전기차·배터리",
+            "전기차·리튬배터리"
+          ]
+        },
+        {
+          "id": "cn_huawei",
+          "name_ko": "화웨이",
+          "name_en": "Huawei Technologies",
+          "ticker": "PRIVATE",
+          "tv_ticker": "PRIVATE:HUAWEI",
+          "sector": "Information Technology",
+          "sub_industry": "Telecom, Smartphones & AI Chips",
+          "sector_rank_global": "글로벌 통신장비 1위 / 중국 AI 칩 자립 선봉",
+          "sector_rank_domestic": "중국 기술자립 핵심 비상장사",
+          "competitors": [
+            {
+              "name": "애플",
+              "country_iso": "US",
+              "company_id": "us_apple",
+              "note": "중국 프리미엄 스마트폰 경쟁"
+            },
+            {
+              "name": "엔비디아",
+              "country_iso": "US",
+              "company_id": "us_nvidia",
+              "note": "중국 내수 AI 가속기 대체"
+            }
+          ],
+          "products": [
+            "5G 기지국",
+            "Mate 스마트폰(자체 칩)",
+            "Ascend AI 칩"
+          ],
+          "services": [
+            "화웨이 클라우드",
+            "스마트카(HarmonyOS)"
+          ],
+          "trade_tags": [
+            "자국산 AI/반도체 자립",
+            "기계·전자기기",
+            "반도체"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "State Backing",
+                "Massive R&D",
+                "Vertical Ecosystem"
+              ],
+              "summary": "미국의 제재 속에서도 자체 OS(하모니)와 칩(기린/어센드)으로 생태계 구축."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 3,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "중국 정부의 기술자립 정책 최우선 지원."
+            },
+            "value_chain": {
+              "position": "Full-Stack ICT",
+              "key_suppliers": [
+                "SMIC",
+                "중국 소부장"
+              ],
+              "key_customers": [
+                "중국 통신사·정부·소비자"
+              ],
+              "export_dependency_pct": 25
+            },
+            "financial_profile": {
+              "market_cap_tier": "Private Mega Giant",
+              "revenue_driver": "중국 내수 스마트폰 복귀 및 Ascend AI 칩 공급",
+              "margin_structure": "R&D 비중 20%+",
+              "pricing_power": "중국 내수 강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "중국 내수 AI/통신 국산화 독점"
+              ],
+              "bear_risks": [
+                "서방 선단공정/EDA 제재 지속"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "PRIVATE",
+              "tv_ticker": "PRIVATE:HUAWEI"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "JP",
+      "iso_a3": "JPN",
+      "name_ko": "일본",
+      "name_en": "Japan",
+      "region": "East Asia",
+      "coordinates": [
+        36.2,
+        138.2
+      ],
+      "economy": {
+        "gdp_usd_trillion": 4.11,
+        "gdp_per_capita_usd": 33200,
+        "gdp_growth_pct": 1.1,
+        "currency": "JPY",
+        "market_index": "Nikkei 225 / TOPIX",
+        "economic_tier": "Advanced Industrial & Creditor Nation"
+      },
+      "science_tech": {
+        "tech_level_score": 88,
+        "rd_pct_of_gdp": 3.41,
+        "key_tech_domains": [
+          "반도체 소재·장비",
+          "산업용 로봇·FA",
+          "정밀기계",
+          "하이브리드 자동차"
+        ],
+        "innovation_summary": "소재·부품·장비(소부장) 분야에서 대체 불가능한 글로벌 니치 독점 기업 다수 보유."
+      },
+      "demographics": {
+        "population_million": 123.7,
+        "median_age": 49.5,
+        "labor_trend": "초고령화 및 노동력 부족으로 공장 자동화·로봇·AI 수요 극대화"
+      },
+      "politics": {
+        "leader_name": "내각책임제 (총리)",
+        "leader_title": "Prime Minister",
+        "leader_inclination": "기업 거버넌스 개혁(PBR 1배 이상 유도), 반도체 부흥(라피더스·TSMC 구마모토), 안보 강화",
+        "political_stability_score": 81,
+        "policy_summary": "일본은행(BOJ)의 점진적 금리 정상화와 도쿄증권거래소 밸류업 정책이 증시 핵심 동인."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "KR",
+          "CN",
+          "TW"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "ally",
+            "summary": "미·일 안보동맹 및 대중국 첨단장비 규제 공조",
+            "major": true
+          },
+          {
+            "target_iso": "TW",
+            "type": "partner",
+            "summary": "TSMC 구마모토 팹 유치 등 반도체 공급망 결합",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "자동차",
+          "정밀기계·로봇",
+          "반도체 소재·장비",
+          "게임·IP",
+          "금융/종합상사"
+        ],
+        "major_exports": [
+          "자동차",
+          "반도체 제조장비",
+          "정밀부품",
+          "특수화학소재"
+        ],
+        "major_imports": [
+          "원유·LNG",
+          "전자제품",
+          "의약품",
+          "식료품"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Upstream Materials/Equipment & Precision Manufacturing (글로벌 소부장·자동화 강국)",
+        "macro_sensitivity": {
+          "interest_rate": "high - BOJ 금리 인상 속도 및 엔 캐리 트레이드 청산 리스크",
+          "fx_usd": "high - 엔/달러 환율이 수출기업 이익과 닛케이 지수에 직결",
+          "energy_commodity": "high",
+          "geopolitical_tariff": "medium"
+        },
+        "structural_tailwinds": [
+          "디플레이션 탈출 및 임금·물가 선순환",
+          "기업 자사주 매입·밸류업"
+        ],
+        "key_risks": [
+          "엔화 급격한 강세 전환",
+          "인구 감소로 인한 내수 한계"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "TVC:NI225",
+          "fx_pair": "FX_IDC:USDJPY",
+          "worldbank_iso": "JPN"
+        }
+      },
+      "companies": [
+        {
+          "id": "jp_toyota",
+          "name_ko": "도요타자동차",
+          "name_en": "Toyota Motor",
+          "ticker": "7203.T",
+          "tv_ticker": "TSE:7203",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "Automobiles",
+          "sector_rank_global": "글로벌 완성차 판매량 1위",
+          "sector_rank_domestic": "일본 시가총액 1위",
+          "competitors": [
+            {
+              "name": "현대자동차",
+              "country_iso": "KR",
+              "company_id": "kr_hyundai_motor",
+              "note": "글로벌 하이브리드·SUV 경쟁"
+            },
+            {
+              "name": "BYD",
+              "country_iso": "CN",
+              "company_id": "cn_byd",
+              "note": "동남아·글로벌 전동화 경쟁"
+            }
+          ],
+          "products": [
+            "하이브리드(Prius/RAV4/Camry)",
+            "Lexus",
+            "상용차"
+          ],
+          "services": [
+            "자동차 금융",
+            "모빌리티 플랫폼(Woven)"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Scale",
+                "Hybrid IP/Efficiency",
+                "Lean Production (TPS)"
+              ],
+              "summary": "글로벌 하이브리드(HEV) 시장 재조명 수혜 및 최강 제조 효율성."
+            },
+            "porter_5_forces": {
+              "rivalry": 5,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 3,
+              "substitutes": 2,
+              "note": "탄탄한 케이레츠(계열 부품망)와 브랜드 신뢰도로 방어력 우수."
+            },
+            "value_chain": {
+              "position": "Downstream OEM",
+              "key_suppliers": [
+                "Denso",
+                "Aisin",
+                "Toyota Industries"
+              ],
+              "key_customers": [
+                "북미·일본·동남아·유럽 글로벌 소비자"
+              ],
+              "export_dependency_pct": 78
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($250B+)",
+              "revenue_driver": "글로벌 하이브리드 판매 호조 및 엔저 효과",
+              "margin_structure": "10% 안팎의 업계 최고 수준 완성차 영업이익률",
+              "pricing_power": "중고가 하이브리드 모델에서 양호"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "high (엔화 약세 최대 수혜주)",
+              "commodity_sensitivity": "medium",
+              "tariff_geopolitics_sensitivity": "high"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "글로벌 EV 캐즘 속 HEV 수요 지속",
+                "전고체 배터리 상용화 로드맵"
+              ],
+              "bear_risks": [
+                "엔화 강세 반전",
+                "중국 시장 점유율 하락"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "7203.T",
+              "tv_ticker": "TSE:7203"
+            }
+          },
+          "trade_tags": [
+            "자동차",
+            "정밀부품"
+          ]
+        },
+        {
+          "id": "jp_tokyo_electron",
+          "name_ko": "도쿄일렉트론",
+          "name_en": "Tokyo Electron (TEL)",
+          "ticker": "8035.T",
+          "tv_ticker": "TSE:8035",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductor Equipment",
+          "sector_rank_global": "반도체 전공정 장비 글로벌 Top 3 (코터/디벨로퍼 1위)",
+          "sector_rank_domestic": "일본 반도체 장비 1위",
+          "competitors": [
+            {
+              "name": "Applied Materials",
+              "country_iso": "US",
+              "company_id": "us_applied_materials",
+              "note": "증착·식각 장비 경쟁"
+            },
+            {
+              "name": "Lam Research",
+              "country_iso": "US",
+              "company_id": "us_lam_research",
+              "note": "식각(Etch) 장비 경쟁"
+            }
+          ],
+          "products": [
+            "EUV용 코터/디벨로퍼(독점급)",
+            "식각·증착·세정 장비"
+          ],
+          "services": [
+            "글로벌 팹 장비 유지보수 및 공정 최적화"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "IP/Patents",
+                "EUV Ecosystem"
+              ],
+              "summary": "EUV 노광 공정과 직결되는 코터/디벨로퍼 시장 90% 이상 독점."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "과점적 반도체 장비 시장 내 확고한 공정 점유율."
+            },
+            "value_chain": {
+              "position": "Upstream Equipment",
+              "key_suppliers": [
+                "일본 정밀부품·밸브·로봇 기업"
+              ],
+              "key_customers": [
+                "TSMC",
+                "삼성전자",
+                "SK하이닉스",
+                "Intel"
+              ],
+              "export_dependency_pct": 88
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($70B+)",
+              "revenue_driver": "파운드리·HBM 증설에 따른 전공정 장비 수주",
+              "margin_structure": "영업이익률 25%+ 고수익 구조",
+              "pricing_power": "핵심 장비군에서 강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "high (대중 장비 수출 규제)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "AI 칩/3D 낸드 초고단화 식각 수요 증가",
+                "라피더스 등 일본 내 팹 투자"
+              ],
+              "bear_risks": [
+                "중국향 장비 매출 둔화",
+                "반도체 CAPEX 조정"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "8035.T",
+              "tv_ticker": "TSE:8035"
+            }
+          },
+          "trade_tags": [
+            "반도체 소재·장비",
+            "반도체 제조장비"
+          ]
+        },
+        {
+          "id": "jp_nikon",
+          "name_ko": "니콘",
+          "name_en": "Nikon Corporation",
+          "ticker": "7731.T",
+          "tv_ticker": "TSE:7731",
+          "sector": "Information Technology",
+          "sub_industry": "Precision Optics & Lithography",
+          "sector_rank_global": "정밀광학·FPD/반도체 노광장비 주요사",
+          "sector_rank_domestic": "일본 정밀광학 대표",
+          "competitors": [
+            {
+              "name": "ASML",
+              "country_iso": "NL",
+              "company_id": "nl_asml",
+              "note": "반도체 노광장비 경쟁"
+            }
+          ],
+          "products": [
+            "DUV 반도체 노광장비",
+            "FPD 노광장비",
+            "미러리스 카메라"
+          ],
+          "services": [
+            "정밀 계측·의료 현미경"
+          ],
+          "trade_tags": [
+            "반도체 제조장비",
+            "정밀기계·로봇"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Narrow",
+              "sources": [
+                "Optical Precision IP",
+                "Brand"
+              ],
+              "summary": "고정밀 광학 렌즈 및 FPD/레거시 반도체 노광 기술 보유."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "EUV에서는 ASML에 밀렸으나 DUV·계측·어드밴스드 패키징 노광에서 입지."
+            },
+            "value_chain": {
+              "position": "Upstream Equipment",
+              "key_suppliers": [
+                "일본 특수유리·정밀부품"
+              ],
+              "key_customers": [
+                "TSMC",
+                "디스플레이 패널사",
+                "소비자"
+              ],
+              "export_dependency_pct": 78
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mid Cap",
+              "revenue_driver": "어드밴스드 패키징용 노광 및 정밀계측 성장",
+              "margin_structure": "엔저 수혜 및 카메라 고부가화",
+              "pricing_power": "보통"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "반도체 후공정(패키징) 노광 수요"
+              ],
+              "bear_risks": [
+                "ASML과의 첨단 공정 격차"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "7731.T",
+              "tv_ticker": "TSE:7731"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "DE",
+      "iso_a3": "DEU",
+      "name_ko": "독일",
+      "name_en": "Germany",
+      "region": "Europe",
+      "coordinates": [
+        51.2,
+        10.4
+      ],
+      "economy": {
+        "gdp_usd_trillion": 4.71,
+        "gdp_per_capita_usd": 55500,
+        "gdp_growth_pct": 0.4,
+        "currency": "EUR",
+        "market_index": "DAX 40",
+        "economic_tier": "European Industrial Core"
+      },
+      "science_tech": {
+        "tech_level_score": 87,
+        "rd_pct_of_gdp": 3.13,
+        "key_tech_domains": [
+          "산업자동화/SW",
+          "정밀광학(Zeiss)",
+          "프리미엄 자동차",
+          "방산/기계"
+        ],
+        "innovation_summary": "전통 제조·기계 강국이나 고에너지 비용과 전동화 전환 지연으로 구조개혁 진행 중."
+      },
+      "demographics": {
+        "population_million": 84.5,
+        "median_age": 44.9,
+        "labor_trend": "숙련공 고령화 및 인건비 상승"
+      },
+      "politics": {
+        "leader_name": "연립내각 (총리)",
+        "leader_title": "Chancellor",
+        "leader_inclination": "재정준칙 완화 논의, 국방비 증액(Zeitenwende) 및 산업 경쟁력 회복 추진",
+        "political_stability_score": 76,
+        "policy_summary": "러시아 에너지 의존 탈피 이후 에너지 비용 안정화와 방산·인프라 투자 확대가 관건."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "FR",
+          "NL",
+          "PL",
+          "CH",
+          "AT"
+        ],
+        "relations": [
+          {
+            "target_iso": "FR",
+            "type": "ally",
+            "summary": "EU 양대 축 및 방산·항공 협력",
+            "major": true
+          },
+          {
+            "target_iso": "US",
+            "type": "ally",
+            "summary": "NATO 핵심 동맹 및 최대 수출 시장",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "기계·플랜트",
+          "엔터프라이즈 SW",
+          "자동차",
+          "화학·제약",
+          "방산"
+        ],
+        "major_exports": [
+          "자동차",
+          "산업기계",
+          "의약품",
+          "전기장비"
+        ],
+        "major_imports": [
+          "천연가스·원유",
+          "전자부품",
+          "데이터처리장치"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Midstream Precision Machinery & Enterprise B2B Software",
+        "macro_sensitivity": {
+          "interest_rate": "medium - ECB 금리 인하 시 제조업 투자 회복 기대",
+          "fx_usd": "medium",
+          "energy_commodity": "high - 유럽 천연가스 가격에 제조 원가 민감",
+          "geopolitical_tariff": "high - 대미 수출 관세 및 대중국 자동차 판매 둔화"
+        },
+        "structural_tailwinds": [
+          "유럽 재무장(방산) 및 전력망/그리드 투자",
+          "SAP 등 B2B 클라우드 전환"
+        ],
+        "key_risks": [
+          "독일 제조업 공동화 우려",
+          "중국 시장에서의 독일 완성차 입지 약화"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "XETR:DAX",
+          "fx_pair": "FX_IDC:EURUSD",
+          "worldbank_iso": "DEU"
+        }
+      },
+      "companies": [
+        {
+          "id": "de_sap",
+          "name_ko": "SAP",
+          "name_en": "SAP SE",
+          "ticker": "SAP",
+          "tv_ticker": "NYSE:SAP",
+          "sector": "Information Technology",
+          "sub_industry": "Enterprise Software (ERP)",
+          "sector_rank_global": "글로벌 엔터프라이즈 ERP 1위",
+          "sector_rank_domestic": "독일(유럽) 시가총액 최상위권",
+          "competitors": [
+            {
+              "name": "Oracle",
+              "country_iso": "US",
+              "company_id": "us_oracle",
+              "note": "클라우드 ERP 경쟁"
+            },
+            {
+              "name": "Microsoft",
+              "country_iso": "US",
+              "company_id": "us_microsoft",
+              "note": "Dynamics 365 경쟁"
+            }
+          ],
+          "products": [
+            "SAP S/4HANA Cloud",
+            "Business AI (Joule)"
+          ],
+          "services": [
+            "글로벌 기업 재무·공급망 ERP 클라우드 구독"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "Mission-Critical Workflow"
+              ],
+              "summary": "글로벌 대기업의 재무·생산·물류 핵심 데이터를 관장하여 교체가 거의 불가능."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "온프레미스에서 클라우드 전환(RISE with SAP)으로 매출 가시성 극대화."
+            },
+            "value_chain": {
+              "position": "Downstream B2B Software",
+              "key_suppliers": [
+                "AWS/Azure/GCP(인프라 파트너)"
+              ],
+              "key_customers": [
+                "포춘 500대 기업 대부분"
+              ],
+              "export_dependency_pct": 85
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($250B+)",
+              "revenue_driver": "클라우드 백로그 성장 및 AI 업셀링",
+              "margin_structure": "클라우드 전환 완료 구간 진입으로 잉여현금흐름(FCF) 급증",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "low"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "2027년 구버전 지원 종료 앞둔 클라우드 마이그레이션 가속",
+                "AI 기능 탑재"
+              ],
+              "bear_risks": [
+                "글로벌 IT 예산 삭감",
+                "높은 밸류에이션 멀티플"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "SAP",
+              "tv_ticker": "NYSE:SAP"
+            }
+          },
+          "trade_tags": [
+            "엔터프라이즈 SW"
+          ]
+        },
+        {
+          "id": "de_siemens",
+          "name_ko": "지멘스",
+          "name_en": "Siemens AG",
+          "ticker": "SIE.DE",
+          "tv_ticker": "XETR:SIE",
+          "sector": "Industrials",
+          "sub_industry": "Industrial Automation & Smart Infrastructure",
+          "sector_rank_global": "산업자동화·디지털트윈 글로벌 1위권",
+          "sector_rank_domestic": "독일 대표 산업재 기업",
+          "competitors": [
+            {
+              "name": "Schneider Electric",
+              "country_iso": "FR",
+              "company_id": "fr_schneider",
+              "note": "스마트 인프라·전력관리 경쟁"
+            },
+            {
+              "name": "Rockwell Automation",
+              "country_iso": "US",
+              "company_id": "us_rockwell",
+              "note": "공장 자동화 경쟁"
+            }
+          ],
+          "products": [
+            "FA(공장자동화) 컨트롤러",
+            "스마트 그리드·전력기기",
+            "지멘스 헬시니어스 의료장비"
+          ],
+          "services": [
+            "산업용 메타버스/디지털 트윈(Xcelerator)"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Switching Cost",
+                "Installed Base",
+                "Industrial Software"
+              ],
+              "summary": "하드웨어(공장/전력망)와 산업용 SW(CAD/PLM)의 결합."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "전력망·데이터센터 인프라 투자 사이클의 핵심 수혜."
+            },
+            "value_chain": {
+              "position": "Midstream Capital Goods & Industrial SW",
+              "key_suppliers": [
+                "반도체·구리·특수소재"
+              ],
+              "key_customers": [
+                "글로벌 제조공장",
+                "데이터센터",
+                "전력유틸리티"
+              ],
+              "export_dependency_pct": 82
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($150B+)",
+              "revenue_driver": "Smart Infrastructure(전력) 성장 및 Digital Industries 재고 정상화",
+              "margin_structure": "소프트웨어 비중 확대로 구조적 마진 개선",
+              "pricing_power": "양호"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "medium",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "AI 데이터센터 전력 인프라 수주",
+                "유럽·미국 리쇼어링 자동화"
+              ],
+              "bear_risks": [
+                "중국·유럽 제조업 경기 둔화 장기화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "SIE.DE",
+              "tv_ticker": "XETR:SIE"
+            }
+          },
+          "trade_tags": [
+            "기계·플랜트",
+            "산업기계",
+            "전기장비",
+            "데이터처리장치"
+          ]
+        },
+        {
+          "id": "de_rheinmetall",
+          "name_ko": "라인메탈",
+          "name_en": "Rheinmetall AG",
+          "ticker": "RHM.DE",
+          "tv_ticker": "XETR:RHM",
+          "sector": "Industrials",
+          "sub_industry": "Aerospace & Defense",
+          "sector_rank_global": "유럽 최대 지상방산·탄약 기업",
+          "sector_rank_domestic": "독일 방산 1위",
+          "competitors": [
+            {
+              "name": "한화에어로스페이스",
+              "country_iso": "KR",
+              "company_id": "kr_hanwha_aero",
+              "note": "유럽·글로벌 지상무기·탄약 수주 경쟁"
+            },
+            {
+              "name": "BAE 시스템즈",
+              "country_iso": "GB",
+              "company_id": "gb_bae_systems",
+              "note": "유럽 방산 경쟁"
+            }
+          ],
+          "products": [
+            "155mm 포탄·탄약",
+            "레오파드 전차포",
+            "KF41 링스 장갑차"
+          ],
+          "services": [
+            "유럽 방산 MRO 및 현지 공장"
+          ],
+          "trade_tags": [
+            "방산",
+            "방산/기계",
+            "산업기계"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "NATO Standard Monopoly",
+                "Ammo Bottleneck Capacity"
+              ],
+              "summary": "우크라이나 전쟁 이후 유럽 재무장(Zeitenwende)의 최대 수혜주."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "탄약 생산능력 자체가 진입장벽인 공급 부족 시장."
+            },
+            "value_chain": {
+              "position": "Downstream Defense Prime",
+              "key_suppliers": [
+                "유럽 특수강·화약"
+              ],
+              "key_customers": [
+                "독일 연방군",
+                "NATO 회원국"
+              ],
+              "export_dependency_pct": 70
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($30B+)",
+              "revenue_driver": "유럽 국방비 GDP 2%+ 증액 및 탄약 장기계약",
+              "margin_structure": "탄약 부문 20%+ 고마진",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "EU 방산 공동조달 및 신규 공장 가동"
+              ],
+              "bear_risks": [
+                "전쟁 조기 종전 시 밸류에이션 조정"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "RHM.DE",
+              "tv_ticker": "XETR:RHM"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "FR",
+      "iso_a3": "FRA",
+      "name_ko": "프랑스",
+      "name_en": "France",
+      "region": "Europe",
+      "coordinates": [
+        46.6,
+        2.2
+      ],
+      "economy": {
+        "gdp_usd_trillion": 3.17,
+        "gdp_per_capita_usd": 46500,
+        "gdp_growth_pct": 1.1,
+        "currency": "EUR",
+        "market_index": "CAC 40",
+        "economic_tier": "Advanced Luxury, Aerospace & Nuclear"
+      },
+      "science_tech": {
+        "tech_level_score": 85,
+        "rd_pct_of_gdp": 2.22,
+        "key_tech_domains": [
+          "항공우주(Airbus)",
+          "원자력 발전",
+          "럭셔리 소비재",
+          "AI 스타트업(Mistral)"
+        ],
+        "innovation_summary": "원자력 기반의 안정적 저탄소 전력망과 항공우주·럭셔리 브랜드 독점력이 강점."
+      },
+      "demographics": {
+        "population_million": 68.4,
+        "median_age": 42.4,
+        "labor_trend": "유럽 내 비교적 양호한 출산율 유지"
+      },
+      "politics": {
+        "leader_name": "이원집정부제 (대통령/총리)",
+        "leader_title": "President",
+        "leader_inclination": "유럽 전략적 자율성 강조, 친기업·AI 육성 의지 vs 의회 분열로 재정적자 갈등",
+        "political_stability_score": 66,
+        "policy_summary": "재정적자 축소와 연금·노동개혁をめ싼 정치적 변동성이 국채 금리에 영향."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "DE",
+          "GB",
+          "ES",
+          "IT",
+          "CH"
+        ],
+        "relations": [
+          {
+            "target_iso": "DE",
+            "type": "ally",
+            "summary": "EU 통합 핵심 파트너",
+            "major": true
+          },
+          {
+            "target_iso": "CN",
+            "type": "partner",
+            "summary": "명품 최대 소비시장 중 하나이나 EV 관세 등 마찰",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "명품·패션",
+          "항공우주·방산",
+          "전력·원자력",
+          "관광·제약"
+        ],
+        "major_exports": [
+          "항공기",
+          "명품·화장품",
+          "의약품",
+          "와인·농식품"
+        ],
+        "major_imports": [
+          "원유·석유제품",
+          "자동차",
+          "전자장비"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Downstream Brand Monopoly & Aerospace Prime",
+        "macro_sensitivity": {
+          "interest_rate": "medium",
+          "fx_usd": "medium",
+          "energy_commodity": "low (원자력 발전 비중 약 65%로 에너지 충격 방어력 높음)",
+          "geopolitical_tariff": "medium"
+        },
+        "structural_tailwinds": [
+          "글로벌 항공기 교체 수요",
+          "전력망·AI 에너지 수요"
+        ],
+        "key_risks": [
+          "프랑스 재정적자 및 정치 불안",
+          "중국 명품 소비 둔화"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "EURONEXT:PX1",
+          "fx_pair": "FX_IDC:EURUSD",
+          "worldbank_iso": "FRA"
+        }
+      },
+      "companies": [
+        {
+          "id": "fr_lvmh",
+          "name_ko": "LVMH",
+          "name_en": "LVMH Moët Hennessy Louis Vuitton",
+          "ticker": "MC.PA",
+          "tv_ticker": "EURONEXT:MC",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "Luxury Goods",
+          "sector_rank_global": "글로벌 럭셔리 그룹 1위",
+          "sector_rank_domestic": "프랑스 시가총액 1위",
+          "competitors": [
+            {
+              "name": "Hermès",
+              "country_iso": "FR",
+              "company_id": "fr_hermes",
+              "note": "초고가 럭셔리 경쟁"
+            },
+            {
+              "name": "Richemont",
+              "country_iso": "CH",
+              "company_id": "ch_richemont",
+              "note": "주얼리·시계 경쟁"
+            }
+          ],
+          "products": [
+            "Louis Vuitton",
+            "Dior",
+            "Tiffany & Co.",
+            "Moët & Chandon"
+          ],
+          "services": [
+            "글로벌 직영 리테일(Sephora 포함)"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Brand Heritage",
+                "Scarcity & Pricing Power",
+                "Distribution Control"
+              ],
+              "summary": "수백 년 헤리티지를 가진 75개 명품 하우스 포트폴리오."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "신규 브랜드가 대체 불가능한 희소성과 가격결정력 보유."
+            },
+            "value_chain": {
+              "position": "Downstream Brand & Retail",
+              "key_suppliers": [
+                "유럽 장인 공방",
+                "가죽·원석 공급망"
+              ],
+              "key_customers": [
+                "미국·중국·유럽·일본 고소득층"
+              ],
+              "export_dependency_pct": 92
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($300B+)",
+              "revenue_driver": "글로벌 고소득층 소비 및 중국/미국 수요 회복",
+              "margin_structure": "매출총이익률 68%+, 영업이익률 22~25%",
+              "pricing_power": "최상위 (인플레이션 이상 가격 전가 가능)"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium (중국 소비 심리 및 관세)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "중국 내수 부양에 따른 명품 소비 반등",
+                "미국 자산효과 소비"
+              ],
+              "bear_risks": [
+                "글로벌 럭셔리 수요 둔화 장기화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "MC.PA",
+              "tv_ticker": "EURONEXT:MC"
+            }
+          },
+          "trade_tags": [
+            "명품·패션",
+            "명품·화장품"
+          ]
+        },
+        {
+          "id": "fr_schneider",
+          "name_ko": "슈나이더 일렉트릭",
+          "name_en": "Schneider Electric",
+          "ticker": "SU.PA",
+          "tv_ticker": "EURONEXT:SU",
+          "sector": "Industrials",
+          "sub_industry": "Energy Management & Automation",
+          "sector_rank_global": "글로벌 데이터센터 전력관리·배전 1위",
+          "sector_rank_domestic": "프랑스 대표 산업재",
+          "competitors": [
+            {
+              "name": "지멘스",
+              "country_iso": "DE",
+              "company_id": "de_siemens",
+              "note": "스마트 인프라·전력관리 경쟁"
+            },
+            {
+              "name": "로크웰 오토메이션",
+              "country_iso": "US",
+              "company_id": "us_rockwell",
+              "note": "공장자동화 경쟁"
+            }
+          ],
+          "products": [
+            "UPS/배전반/변압기",
+            "빌딩·공장 에너지관리 SW(AVEVA)"
+          ],
+          "services": [
+            "AI 데이터센터 액체냉각·전력 솔루션"
+          ],
+          "trade_tags": [
+            "전력·원자력",
+            "전기장비",
+            "산업기계"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Data Center Spec-in Standard",
+                "AVEVA Software"
+              ],
+              "summary": "AI 데이터센터 증설에 필수적인 전력 분배·냉각 인프라 1위."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "전력망 병목과 AI 데이터센터 수요의 직접적 교집합."
+            },
+            "value_chain": {
+              "position": "Midstream Power & Automation",
+              "key_suppliers": [
+                "구리·전력반도체"
+              ],
+              "key_customers": [
+                "하이퍼스케일러",
+                "유틸리티",
+                "공장"
+              ],
+              "export_dependency_pct": 85
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($140B+)",
+              "revenue_driver": "데이터센터 전력 인프라 수주 폭증",
+              "margin_structure": "고마진 소프트웨어+장비 믹스",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "글로벌 AI 데이터센터 전력 투자 슈퍼사이클"
+              ],
+              "bear_risks": [
+                "유럽/중국 건설 경기 둔화"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "SU.PA",
+              "tv_ticker": "EURONEXT:SU"
+            }
+          }
+        },
+        {
+          "id": "fr_hermes",
+          "name_ko": "에르메스",
+          "name_en": "Hermès International",
+          "ticker": "RMS.PA",
+          "tv_ticker": "EURONEXT:RMS",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "Ultra-Luxury Goods",
+          "sector_rank_global": "글로벌 초고가 하이엔드 럭셔리 1위",
+          "sector_rank_domestic": "프랑스 시가총액 최상위",
+          "competitors": [
+            {
+              "name": "LVMH",
+              "country_iso": "FR",
+              "company_id": "fr_lvmh",
+              "note": "글로벌 럭셔리 경쟁"
+            },
+            {
+              "name": "리치몬트",
+              "country_iso": "CH",
+              "company_id": "ch_richemont",
+              "note": "하이엔드 명품 경쟁"
+            }
+          ],
+          "products": [
+            "버킨/켈리 가죽백",
+            "실크 스카프",
+            "의류·워치"
+          ],
+          "services": [
+            "초VIP 직영 부티크 리테일"
+          ],
+          "trade_tags": [
+            "명품·패션",
+            "명품·화장품"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Extreme Scarcity",
+                "Artisan Supply Bottleneck",
+                "Pricing Power"
+              ],
+              "summary": "공급량 제한과 장인 수작업으로 경기 불황에도 대기 수요가 존재하는 절대 해자."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 1,
+              "buyer_power": 1,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "럭셔리 산업 내에서도 독보적인 40%+ 영업이익률."
+            },
+            "value_chain": {
+              "position": "Downstream Brand Monopoly",
+              "key_suppliers": [
+                "프랑스 자체 가죽 공방"
+              ],
+              "key_customers": [
+                "글로벌 초고액 자산가(UHNW)"
+              ],
+              "export_dependency_pct": 90
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($230B+)",
+              "revenue_driver": "생산 캐파(연 6~7%) 증설 및 가격 인상",
+              "margin_structure": "영업이익률 40%+ 업계 최고",
+              "pricing_power": "절대적"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "불황에도 흔들리지 않는 매출 방어력"
+              ],
+              "bear_risks": [
+                "높은 밸류에이션 멀티플"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "RMS.PA",
+              "tv_ticker": "EURONEXT:RMS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "GB",
+      "iso_a3": "GBR",
+      "name_ko": "영국",
+      "name_en": "United Kingdom",
+      "region": "Europe",
+      "coordinates": [
+        55.3,
+        -3.4
+      ],
+      "economy": {
+        "gdp_usd_trillion": 3.59,
+        "gdp_per_capita_usd": 52400,
+        "gdp_growth_pct": 1.3,
+        "currency": "GBP",
+        "market_index": "FTSE 100",
+        "economic_tier": "Global Financial & IP Hub"
+      },
+      "science_tech": {
+        "tech_level_score": 86,
+        "rd_pct_of_gdp": 2.9,
+        "key_tech_domains": [
+          "반도체 IP(ARM)",
+          "제약·바이오",
+          "핀테크·AI(DeepMind 발원)",
+          "방산·항공엔진"
+        ],
+        "innovation_summary": "옥스브리지·런던 기반의 기초과학·AI·바이오 연구 및 글로벌 금융허브 역량."
+      },
+      "demographics": {
+        "population_million": 68.3,
+        "median_age": 40.7,
+        "labor_trend": "전문직 이민 유입으로 완만한 인구 성장"
+      },
+      "politics": {
+        "leader_name": "내각책임제 (총리)",
+        "leader_title": "Prime Minister",
+        "leader_inclination": "재정 안정 및 인프라 투자, EU와의 실용적 관계 복원, 미·영 동맹 유지",
+        "political_stability_score": 79,
+        "policy_summary": "브렉시트 이후 무역 마찰 완화와 런던 금융시장 경쟁력 유지가 과제."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "IE",
+          "FR"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "ally",
+            "summary": "특수관계(Special Relationship) 및 안보·금융 일체화",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "금융·보험",
+          "제약·바이오",
+          "항공엔진·방산",
+          "에너지",
+          "반도체 IP"
+        ],
+        "major_exports": [
+          "금융·비즈니스 서비스",
+          "의약품",
+          "항공기 엔진",
+          "원유"
+        ],
+        "major_imports": [
+          "기계·전자제품",
+          "자동차",
+          "식료품"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Global Financial Services & Core IP Licensor",
+        "macro_sensitivity": {
+          "interest_rate": "high - 영란은행(BOE) 금리 및 서비스 인플레이션",
+          "fx_usd": "medium - FTSE 100 기업 매출의 75%가 해외(USD) 발생하여 파운드 약세 시 지수 방어",
+          "energy_commodity": "medium",
+          "geopolitical_tariff": "low"
+        },
+        "structural_tailwinds": [
+          "글로벌 헬스케어/항암제 수요",
+          "모바일·엣지 AI용 ARM 아키텍처 확산"
+        ],
+        "key_risks": [
+          "고물가·고금리 장기화",
+          "재정 여력 제약"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "FTSE:UKX",
+          "fx_pair": "FX_IDC:GBPUSD",
+          "worldbank_iso": "GBR"
+        }
+      },
+      "companies": [
+        {
+          "id": "gb_arm",
+          "name_ko": "ARM 홀딩스",
+          "name_en": "Arm Holdings",
+          "ticker": "ARM",
+          "tv_ticker": "NASDAQ:ARM",
+          "sector": "Information Technology",
+          "sub_industry": "Semiconductor IP",
+          "sector_rank_global": "모바일·저전력 CPU 아키텍처 IP 1위 (점유율 99%)",
+          "sector_rank_domestic": "영국 대표 테크 IP 기업 (나스닥 상장)",
+          "competitors": [
+            {
+              "name": "Broadcom (커스텀 칩)",
+              "country_iso": "US",
+              "company_id": "us_broadcom",
+              "note": "커스텀 실리콘 아키텍처 경쟁"
+            },
+            {
+              "name": "Intel",
+              "country_iso": "US",
+              "company_id": "us_intel",
+              "note": "서버·PC x86 CPU 경쟁"
+            },
+            {
+              "name": "AMD",
+              "country_iso": "US",
+              "company_id": "us_amd",
+              "note": "서버·PC x86 CPU 경쟁"
+            }
+          ],
+          "products": [
+            "ARMv9 아키텍처",
+            "Neoverse 데이터센터 CPU 설계"
+          ],
+          "services": [
+            "반도체 IP 라이선스 및 칩 출하당 로열티 수취"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Industry Standard",
+                "Switching Cost",
+                "Software Ecosystem"
+              ],
+              "summary": "전 세계 스마트폰과 AI 서버 CPU(Grace 등)의 저전력 설계 표준."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 1,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "제조 설비 없이 IP 로열티를 받는 초경량 고마진 모델."
+            },
+            "value_chain": {
+              "position": "Upstream Core IP",
+              "key_suppliers": [
+                "EDA 툴(Synopsys/Cadence)"
+              ],
+              "key_customers": [
+                "Apple",
+                "Qualcomm",
+                "NVIDIA",
+                "MediaTek",
+                "AWS"
+              ],
+              "export_dependency_pct": 95
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($130B+)",
+              "revenue_driver": "ARMv9 전환에 따른 로열티 요율 상승 + 데이터센터 점유율 확대",
+              "margin_structure": "매출총이익률 95% 이상의 순수 IP 모델",
+              "pricing_power": "아키텍처 세대 교체 시 단가 인상"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "low",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "AI 데이터센터 및 윈도우 AI PC용 ARM 칩 확산",
+                "CSS(Compute Subsystems) 채택"
+              ],
+              "bear_risks": [
+                "높은 밸류에이션",
+                "스마트폰 출하량 정체"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "ARM",
+              "tv_ticker": "NASDAQ:ARM"
+            }
+          },
+          "trade_tags": [
+            "반도체 IP",
+            "기계·전자제품"
+          ]
+        },
+        {
+          "id": "gb_astrazeneca",
+          "name_ko": "아스트라제네카",
+          "name_en": "AstraZeneca",
+          "ticker": "AZN",
+          "tv_ticker": "NASDAQ:AZN",
+          "sector": "Health Care",
+          "sub_industry": "Pharmaceuticals",
+          "sector_rank_global": "항암제(ADC) 및 글로벌 빅파마 Top 10",
+          "sector_rank_domestic": "영국 FTSE 100 시가총액 1~2위",
+          "competitors": [
+            {
+              "name": "Roche",
+              "country_iso": "CH",
+              "company_id": "ch_roche",
+              "note": "항암제·바이오 경쟁"
+            },
+            {
+              "name": "Eli Lilly",
+              "country_iso": "US",
+              "company_id": "us_eli_lilly",
+              "note": "글로벌 혁신 신약 경쟁"
+            },
+            {
+              "name": "Merck",
+              "country_iso": "US",
+              "company_id": "us_merck",
+              "note": "면역항암제 경쟁"
+            }
+          ],
+          "products": [
+            "타그리소(폐암)",
+            "엔허투(ADC 항암제)",
+            "임핀지",
+            "포시가"
+          ],
+          "services": [
+            "글로벌 임상 파이프라인 및 희귀질환 치료제 공급"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Patents",
+                "R&D Pipeline",
+                "Regulatory Barriers"
+              ],
+              "summary": "항암제(특히 ADC) 분야에서 업계 최고 수준의 R&D 성공률과 파이프라인."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "특허 보호 기간 동안 높은 독점 마진 확보."
+            },
+            "value_chain": {
+              "position": "Downstream Pharma Innovator",
+              "key_suppliers": [
+                "글로벌 CDMO(삼성바이오로직스, Lonza 등)"
+              ],
+              "key_customers": [
+                "미국·유럽·중국 병원 및 보험사"
+              ],
+              "export_dependency_pct": 90
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($200B+)",
+              "revenue_driver": "항암제 포트폴리오 고성장",
+              "margin_structure": "매출총이익률 80%대",
+              "pricing_power": "혁신 항암제 기반 강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low (경기방어주 성격)",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium (중국 사업 규제 조사 이슈)"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "ADC 및 차세대 항암제 임상 성공",
+                "2030년 매출 목표 달성"
+              ],
+              "bear_risks": [
+                "특허 만료(LOE)",
+                "미국 약가 인하 압력"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "AZN",
+              "tv_ticker": "NASDAQ:AZN"
+            }
+          },
+          "trade_tags": [
+            "제약·바이오",
+            "의약품"
+          ]
+        },
+        {
+          "id": "gb_bae_systems",
+          "name_ko": "BAE 시스템즈",
+          "name_en": "BAE Systems",
+          "ticker": "BA.L",
+          "tv_ticker": "LSE:BA.",
+          "sector": "Industrials",
+          "sub_industry": "Aerospace & Defense",
+          "sector_rank_global": "유럽 최대 방산기업 (글로벌 Top 7)",
+          "sector_rank_domestic": "영국 방산 1위",
+          "competitors": [
+            {
+              "name": "한화에어로스페이스",
+              "country_iso": "KR",
+              "company_id": "kr_hanwha_aero",
+              "note": "글로벌 지상·해양 방산 경쟁"
+            },
+            {
+              "name": "라인메탈",
+              "country_iso": "DE",
+              "company_id": "de_rheinmetall",
+              "note": "유럽 지상방산 경쟁"
+            }
+          ],
+          "products": [
+            "전투기(유로파이터/F-35 부품)",
+            "핵잠수함",
+            "전자전·장갑차"
+          ],
+          "services": [
+            "장기 국방 MRO 및 사이버 보안"
+          ],
+          "trade_tags": [
+            "항공엔진·방산",
+            "방산장비"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "AUKUS/NATO Security Clearance",
+                "Switching Cost"
+              ],
+              "summary": "영국·미국·호주(AUKUS) 3국 국방 예산을 동시에 수주하는 독보적 지위."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "초장기 잠수함·항공기 프로그램으로 10년+ 매출 가시성."
+            },
+            "value_chain": {
+              "position": "Downstream Defense Prime",
+              "key_suppliers": [
+                "롤스로이스",
+                "영미 방산 부품망"
+              ],
+              "key_customers": [
+                "영국 국방부",
+                "미국 펜타곤",
+                "호주"
+              ],
+              "export_dependency_pct": 75
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($50B+)",
+              "revenue_driver": "AUKUS 핵잠수함 및 글로벌 방산 수주잔고",
+              "margin_structure": "안정적 10%대 영업이익률",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "NATO 국방비 증액 지속"
+              ],
+              "bear_risks": [
+                "정부 예산 편성 지연"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "BA.L",
+              "tv_ticker": "LSE:BA."
+            }
+          }
+        },
+        {
+          "id": "gb_shell",
+          "name_ko": "셸 (Shell)",
+          "name_en": "Shell plc",
+          "ticker": "SHEL",
+          "tv_ticker": "NYSE:SHEL",
+          "sector": "Energy",
+          "sub_industry": "Integrated Oil, Gas & LNG",
+          "sector_rank_global": "글로벌 LNG 트레이딩 1위 / 유럽 최대 에너지",
+          "sector_rank_domestic": "영국 FTSE 100 시총 최상위",
+          "competitors": [
+            {
+              "name": "사우디 아람코",
+              "country_iso": "SA",
+              "company_id": "sa_aramco",
+              "note": "글로벌 에너지 공급 경쟁"
+            },
+            {
+              "name": "엑슨모빌",
+              "country_iso": "US",
+              "company_id": "us_exxonmobil",
+              "note": "글로벌 메이저 경쟁"
+            }
+          ],
+          "products": [
+            "LNG(액화천연가스)",
+            "원유·정제유",
+            "해상풍력·충전소"
+          ],
+          "services": [
+            "글로벌 에너지 트레이딩"
+          ],
+          "trade_tags": [
+            "에너지",
+            "원유",
+            "천연가스·원유"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Global LNG Portfolio",
+                "Trading Scale"
+              ],
+              "summary": "전 세계 LNG 물동량과 트레이딩에서 압도적 경쟁력."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 3,
+              "note": "친환경 전환 속도를 조절하며 현금흐름·자사주 매입 집중."
+            },
+            "value_chain": {
+              "position": "Integrated Energy",
+              "key_suppliers": [
+                "글로벌 가스전"
+              ],
+              "key_customers": [
+                "유럽·아시아 전력사 및 정유사"
+              ],
+              "export_dependency_pct": 85
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($200B+)",
+              "revenue_driver": "국제유가 및 글로벌 LNG 스프레드",
+              "margin_structure": "트레이딩 수익성이 실적 버퍼 역할",
+              "pricing_power": "시황 연동"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "유럽/아시아 AI 데이터센터 전력용 LNG 수요"
+              ],
+              "bear_risks": [
+                "유가·가스 가격 동반 하락"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "SHEL",
+              "tv_ticker": "NYSE:SHEL"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "CH",
+      "iso_a3": "CHE",
+      "name_ko": "스위스",
+      "name_en": "Switzerland",
+      "region": "Europe",
+      "coordinates": [
+        46.8,
+        8.2
+      ],
+      "economy": {
+        "gdp_usd_trillion": 0.94,
+        "gdp_per_capita_usd": 105000,
+        "gdp_growth_pct": 1.4,
+        "currency": "CHF",
+        "market_index": "SMI",
+        "economic_tier": "Safe-Haven Wealth & Life Sciences"
+      },
+      "science_tech": {
+        "tech_level_score": 91,
+        "rd_pct_of_gdp": 3.36,
+        "key_tech_domains": [
+          "제약·바이오",
+          "정밀기계·계측",
+          "금융·자산관리"
+        ],
+        "innovation_summary": "글로벌 혁신지수(GII) 10년 이상 연속 1위. 취리히연방공대(ETH) 기반 고부가 R&D 강국."
+      },
+      "demographics": {
+        "population_million": 8.9,
+        "median_age": 43.1,
+        "labor_trend": "고숙련 이민 인력 유입으로 안정적"
+      },
+      "politics": {
+        "leader_name": "연방평의회 (합의제)",
+        "leader_title": "Federal Council",
+        "leader_inclination": "중립국, 저세율·친기업·법적 안정성 최우선",
+        "political_stability_score": 94,
+        "policy_summary": "세계 최고 수준의 정치·제도적 안정성과 안전자산 통화(CHF) 지위."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "DE",
+          "FR",
+          "IT",
+          "AT"
+        ],
+        "relations": [
+          {
+            "target_iso": "DE",
+            "type": "partner",
+            "summary": "EU 비회원국이나 양자협정으로 경제 긴밀 연계",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "제약·생명공학",
+          "프라이빗 뱅킹",
+          "식품(네슬레)",
+          "정밀시계"
+        ],
+        "major_exports": [
+          "의약품·화학제품",
+          "금·귀금속",
+          "시계·정밀기기"
+        ],
+        "major_imports": [
+          "기계",
+          "차량",
+          "에너지"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "High-Margin IP, Life Sciences & Safe-Haven Capital",
+        "macro_sensitivity": {
+          "interest_rate": "low - 저금리·저물가 유지",
+          "fx_usd": "medium - 글로벌 위기 시 스위스프랑(CHF) 초강세",
+          "energy_commodity": "low",
+          "geopolitical_tariff": "low"
+        },
+        "structural_tailwinds": [
+          "글로벌 고령화에 따른 의약품·진단 수요 증가"
+        ],
+        "key_risks": [
+          "지속적인 프랑 강세로 인한 수출기업 환차손"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "SIX:SMI",
+          "fx_pair": "FX_IDC:USDCHF",
+          "worldbank_iso": "CHE"
+        }
+      },
+      "companies": [
+        {
+          "id": "ch_roche",
+          "name_ko": "로슈",
+          "name_en": "Roche Holding",
+          "ticker": "ROG.SW",
+          "tv_ticker": "SIX:ROG",
+          "sector": "Health Care",
+          "sub_industry": "Pharmaceuticals & Diagnostics",
+          "sector_rank_global": "체외진단(Diagnostics) 1위 / 바이오의약품 Top 5",
+          "sector_rank_domestic": "스위스 시가총액 최상위권",
+          "competitors": [
+            {
+              "name": "Novartis",
+              "country_iso": "CH",
+              "company_id": "ch_novartis",
+              "note": "스위스 내 빅파마 경쟁"
+            },
+            {
+              "name": "AstraZeneca",
+              "country_iso": "GB",
+              "company_id": "gb_astrazeneca",
+              "note": "항암제 경쟁"
+            }
+          ],
+          "products": [
+            "항암제·면역질환 치료제",
+            "분자진단·면역진단 장비"
+          ],
+          "services": [
+            "맞춤형 정밀의료(진단+치료) 솔루션"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Diagnostics + Pharma Synergy",
+                "Patents",
+                "Installed Base"
+              ],
+              "summary": "진단기기와 바이오신약을 동시에 보유한 독보적 정밀의료 생태계."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "진단 사업부가 안정적 캐시카우 역할을 수행."
+            },
+            "value_chain": {
+              "position": "Downstream Life Sciences",
+              "key_suppliers": [
+                "글로벌 바이오 소부장"
+              ],
+              "key_customers": [
+                "글로벌 병원·검진센터"
+              ],
+              "export_dependency_pct": 98
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($200B+)",
+              "revenue_driver": "비만치료제 파이프라인 및 안과·신경질환 신약",
+              "margin_structure": "고마진 방어주",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "medium (스위스프랑 강세 부담)",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "low"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "GLP-1 비만치료제 임상 진전",
+                "진단 부문 정상화"
+              ],
+              "bear_risks": [
+                "바이오시밀러 침식",
+                "환율 역풍"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "ROG.SW",
+              "tv_ticker": "SIX:ROG"
+            }
+          },
+          "trade_tags": [
+            "제약·생명공학",
+            "의약품·화학제품"
+          ]
+        },
+        {
+          "id": "ch_richemont",
+          "name_ko": "리치몬트",
+          "name_en": "Compagnie Financière Richemont",
+          "ticker": "CFR.SW",
+          "tv_ticker": "SIX:CFR",
+          "sector": "Consumer Discretionary",
+          "sub_industry": "Luxury Jewelry & Watches",
+          "sector_rank_global": "글로벌 럭셔리 주얼리(까르띠에/반클리프) 1위",
+          "sector_rank_domestic": "스위스 명품 1위",
+          "competitors": [
+            {
+              "name": "LVMH",
+              "country_iso": "FR",
+              "company_id": "fr_lvmh",
+              "note": "티파니·불가리 vs 까르띠에 경쟁"
+            },
+            {
+              "name": "에르메스",
+              "country_iso": "FR",
+              "company_id": "fr_hermes",
+              "note": "하이엔드 럭셔리 경쟁"
+            }
+          ],
+          "products": [
+            "Cartier(까르띠에)",
+            "Van Cleef & Arpels",
+            "IWC/Jaeger-LeCoultre"
+          ],
+          "services": [
+            "글로벌 하이주얼리 부티크"
+          ],
+          "trade_tags": [
+            "정밀시계",
+            "시계·정밀기기"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Brand Heritage",
+                "Jewelry Resale Value"
+              ],
+              "summary": "패션보다 경기 방어력이 높은 하이주얼리 메종 중심 포트폴리오."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "YNAP(적자 온라인) 정리로 주얼리 순수익성 부각."
+            },
+            "value_chain": {
+              "position": "Downstream Luxury",
+              "key_suppliers": [
+                "금·다이아몬드·스위스 시계공방"
+              ],
+              "key_customers": [
+                "글로벌 고소득층"
+              ],
+              "export_dependency_pct": 97
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($80B+)",
+              "revenue_driver": "까르띠에·반클리프 주얼리 메종 성장",
+              "margin_structure": "주얼리 메종 30%+ 고마진",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "금값 상승 속 주얼리 자산가치 부각"
+              ],
+              "bear_risks": [
+                "중국 시계 소비 부진"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "CFR.SW",
+              "tv_ticker": "SIX:CFR"
+            }
+          }
+        },
+        {
+          "id": "ch_novartis",
+          "name_ko": "노바티스",
+          "name_en": "Novartis AG",
+          "ticker": "NOVN.SW",
+          "tv_ticker": "SIX:NOVN",
+          "sector": "Health Care",
+          "sub_industry": "Pharmaceuticals",
+          "sector_rank_global": "글로벌 순수 혁신신약 빅파마 Top 5",
+          "sector_rank_domestic": "스위스 2대 제약사",
+          "competitors": [
+            {
+              "name": "로슈",
+              "country_iso": "CH",
+              "company_id": "ch_roche",
+              "note": "스위스 빅파마 경쟁"
+            },
+            {
+              "name": "일라이 릴리",
+              "country_iso": "US",
+              "company_id": "us_eli_lilly",
+              "note": "글로벌 혁신신약 경쟁"
+            }
+          ],
+          "products": [
+            "엔트레스토(심부전)",
+            "키스칼리(유방암)",
+            "플루빅토(방사성의약품)"
+          ],
+          "services": [
+            "R&D 신약 파이프라인"
+          ],
+          "trade_tags": [
+            "제약·생명공학",
+            "의약품·화학제품"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Patents",
+                "Radioligand Therapy Leadership"
+              ],
+              "summary": "알콘·산도스 분사 이후 100% 순수 혁신신약 기업으로 마진 개선."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "방사성의약품(RLT) 플랫폼 선두."
+            },
+            "value_chain": {
+              "position": "Downstream Pharma",
+              "key_suppliers": [
+                "글로벌 바이오 CDMO"
+              ],
+              "key_customers": [
+                "글로벌 병원·보험사"
+              ],
+              "export_dependency_pct": 98
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($200B+)",
+              "revenue_driver": "핵심 블록버스터 신약(키스칼리/플루빅토) 처방 확대",
+              "margin_structure": "35%+ 코어 영업이익률",
+              "pricing_power": "강함"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "방사성의약품 적응증 확대"
+              ],
+              "bear_risks": [
+                "특허 만료 및 약가 규제"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "NOVN.SW",
+              "tv_ticker": "SIX:NOVN"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "IN",
+      "iso_a3": "IND",
+      "name_ko": "인도",
+      "name_en": "India",
+      "region": "South Asia",
+      "coordinates": [
+        20.6,
+        78.9
+      ],
+      "economy": {
+        "gdp_usd_trillion": 3.94,
+        "gdp_per_capita_usd": 2730,
+        "gdp_growth_pct": 6.6,
+        "currency": "INR",
+        "market_index": "NIFTY 50 / SENSEX",
+        "economic_tier": "High-Growth Emerging Giant"
+      },
+      "science_tech": {
+        "tech_level_score": 76,
+        "rd_pct_of_gdp": 0.65,
+        "key_tech_domains": [
+          "IT 아웃소싱/SW",
+          "우주발사체",
+          "제네릭 의약품",
+          "디지털 공공인프라(UPI)"
+        ],
+        "innovation_summary": "글로벌 빅테크 R&D 센터 및 제조업 다변화(China+1)의 최대 수혜지."
+      },
+      "demographics": {
+        "population_million": 1441.0,
+        "median_age": 28.4,
+        "labor_trend": "세계 최대 인구와 젊은 생산가능인구(인구 보너스 구간)"
+      },
+      "politics": {
+        "leader_name": "내각책임제 (총리)",
+        "leader_title": "Prime Minister",
+        "leader_inclination": "인프라 대규모 투자, 제조업 육성(Make in India), 실리외교(친서방+러시아 원유)",
+        "political_stability_score": 74,
+        "policy_summary": "도로·철도·전력 인프라 확충과 글로벌 공급망(애플·반도체 조립) 유치를 통한 고성장 지속."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "CN",
+          "PK",
+          "BD"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "partner",
+            "summary": "쿼드(QUAD) 안보 협력 및 공급망 파트너",
+            "major": false
+          },
+          {
+            "target_iso": "CN",
+            "type": "rival",
+            "summary": "국경 갈등 및 글로벌 제조 허브 경쟁",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "IT 서비스",
+          "석유정제·화학",
+          "통신·디지털",
+          "자동차",
+          "제약"
+        ],
+        "major_exports": [
+          "석유정제품",
+          "IT 소프트웨어 서비스",
+          "의약품",
+          "보석·섬유"
+        ],
+        "major_imports": [
+          "원유",
+          "금",
+          "전자제품·반도체",
+          "산업기계"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "China+1 Assembly Hub & Global IT Talent Pool",
+        "macro_sensitivity": {
+          "interest_rate": "medium",
+          "fx_usd": "medium",
+          "energy_commodity": "high - 원유 순수입국으로 유가 급등 시 경상수지 악화",
+          "geopolitical_tariff": "low - 오히려 미·중 갈등의 반사이익 수혜"
+        },
+        "structural_tailwinds": [
+          "인구 보너스 기반 내수 소비 폭발",
+          "모바일·디지털 금융 보급"
+        ],
+        "key_risks": [
+          "유가 상승에 따른 인플레이션",
+          "높은 인도 증시 밸류에이션",
+          "인프라·전력 병목"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "NSE:NIFTY",
+          "fx_pair": "FX_IDC:USDINR",
+          "worldbank_iso": "IND"
+        }
+      },
+      "companies": [
+        {
+          "id": "in_reliance",
+          "name_ko": "릴라이언스 인더스트리",
+          "name_en": "Reliance Industries",
+          "ticker": "RELIANCE.NS",
+          "tv_ticker": "NSE:RELIANCE",
+          "sector": "Energy / Conglomerate",
+          "sub_industry": "Oil Refining, Telecom (Jio) & Retail",
+          "sector_rank_global": "세계 최대 단일 석유정제 단지 운영",
+          "sector_rank_domestic": "인도 시가총액 1위",
+          "competitors": [
+            {
+              "name": "Bharti Airtel",
+              "country_iso": "IN",
+              "company_id": "in_bharti_airtel",
+              "note": "인도 통신 시장 경쟁"
+            },
+            {
+              "name": "TCS (Tata Group)",
+              "country_iso": "IN",
+              "company_id": "in_tata",
+              "note": "인도 IT·디지털 경쟁"
+            }
+          ],
+          "products": [
+            "석유정제·석유화학 제품",
+            "신재생/그린수소",
+            "소비재 리테일"
+          ],
+          "services": [
+            "Jio 5G 통신·디지털 플랫폼",
+            "이커머스"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Scale",
+                "Domestic Market Dominance",
+                "Infrastructure Control"
+              ],
+              "summary": "인도 에너지·통신(4.8억 가입자)·오프라인 리테일을 동시에 장악한 국민 기업."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 2,
+              "note": "Jio 통신망을 통한 인도 디지털 경제 관문 독점."
+            },
+            "value_chain": {
+              "position": "Integrated Energy & Consumer Platform",
+              "key_suppliers": [
+                "중동·러시아 산유국",
+                "글로벌 통신장비사"
+              ],
+              "key_customers": [
+                "인도 내수 소비자 전체",
+                "글로벌 석유화학 시장"
+              ],
+              "export_dependency_pct": 30
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($200B+)",
+              "revenue_driver": "Jio ARPU 인상 및 리테일 매장 확장 + 정제마진",
+              "margin_structure": "에너지 캐시카우를 통신·리테일 성장에 재투자",
+              "pricing_power": "통신·리테일 과점 기반 양호"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "high (원유·정제마진)",
+              "tariff_geopolitics_sensitivity": "low"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "Jio 및 Reliance Retail의 IPO(분할상장) 모멘텀",
+                "5G 요금 인상"
+              ],
+              "bear_risks": [
+                "정제마진 사이클 하락",
+                "막대한 CAPEX 부담"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "RELIANCE.NS",
+              "tv_ticker": "NSE:RELIANCE"
+            }
+          },
+          "trade_tags": [
+            "석유정제·화학",
+            "석유정제품",
+            "원유",
+            "통신·디지털"
+          ]
+        },
+        {
+          "id": "in_bharti_airtel",
+          "name_ko": "바르티 에어텔",
+          "name_en": "Bharti Airtel",
+          "ticker": "BHARTIARTL.NS",
+          "tv_ticker": "NSE:BHARTIARTL",
+          "sector": "Communication Services",
+          "sub_industry": "Telecom",
+          "sector_rank_global": "인도 2위 통신사 (고ARPU 프리미엄 1위)",
+          "sector_rank_domestic": "인도 통신 핵심",
+          "competitors": [
+            {
+              "name": "릴라이언스 인더스트리",
+              "country_iso": "IN",
+              "company_id": "in_reliance",
+              "note": "Jio vs Airtel 인도 통신 양강 경쟁"
+            }
+          ],
+          "products": [
+            "5G 모바일 통신",
+            "광대역 인터넷"
+          ],
+          "services": [
+            "기업용 클라우드/데이터센터(Nxtra)"
+          ],
+          "trade_tags": [
+            "통신·디지털"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Spectrum License",
+                "Duopoly Market Structure"
+              ],
+              "summary": "인도 통신 3사 과점 체제 속 요금 인상의 직접 수혜."
+            },
+            "porter_5_forces": {
+              "rivalry": 3,
+              "supplier_power": 2,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 1,
+              "note": "인도 모바일 데이터 사용량 폭발과 요금 정상화."
+            },
+            "value_chain": {
+              "position": "Domestic Infrastructure",
+              "key_suppliers": [
+                "Ericsson",
+                "Nokia"
+              ],
+              "key_customers": [
+                "인도 3.5억+ 가입자 및 기업"
+              ],
+              "export_dependency_pct": 5
+            },
+            "financial_profile": {
+              "market_cap_tier": "Large Cap ($100B+)",
+              "revenue_driver": "ARPU(가입자당 평균매출) 상승 및 5G 전환",
+              "margin_structure": "고레버리지 인프라(EBITDA 50%+)",
+              "pricing_power": "양호"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "인도 통신 요금 추가 인상"
+              ],
+              "bear_risks": [
+                "5G 망투자 및 주파수 비용"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "BHARTIARTL.NS",
+              "tv_ticker": "NSE:BHARTIARTL"
+            }
+          }
+        },
+        {
+          "id": "in_tata",
+          "name_ko": "타타 컨설턴시 서비스 (TCS)",
+          "name_en": "Tata Consultancy Services",
+          "ticker": "TCS.NS",
+          "tv_ticker": "NSE:TCS",
+          "sector": "Information Technology",
+          "sub_industry": "IT Services & Consulting",
+          "sector_rank_global": "글로벌 IT 아웃소싱 Top 2",
+          "sector_rank_domestic": "인도 IT 대표 / 타타그룹 핵심",
+          "competitors": [
+            {
+              "name": "릴라이언스 인더스트리",
+              "country_iso": "IN",
+              "company_id": "in_reliance",
+              "note": "인도 디지털·IT 시장 경쟁"
+            }
+          ],
+          "products": [
+            "엔터프라이즈 AI/클라우드 전환 SW"
+          ],
+          "services": [
+            "글로벌 IT 컨설팅·아웃소싱"
+          ],
+          "trade_tags": [
+            "IT 서비스",
+            "IT 소프트웨어 서비스"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Global Talent Scale",
+                "Long-term Enterprise Relationships"
+              ],
+              "summary": "미국·유럽 포춘 500대 기업의 IT 시스템을 유지보수·구축하는 인도 IT 총아."
+            },
+            "porter_5_forces": {
+              "rivalry": 4,
+              "supplier_power": 2,
+              "buyer_power": 3,
+              "new_entrants": 2,
+              "substitutes": 2,
+              "note": "생성형 AI 도입 프로젝트 수주 확대 중."
+            },
+            "value_chain": {
+              "position": "Downstream IT Services",
+              "key_suppliers": [
+                "인도 공과대 인재풀"
+              ],
+              "key_customers": [
+                "북미·유럽 금융/제조 대기업"
+              ],
+              "export_dependency_pct": 95
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($160B+)",
+              "revenue_driver": "북미·유럽 기업 IT 지출 회복",
+              "margin_structure": "24~25% 안정적 영업이익률",
+              "pricing_power": "양호"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "medium",
+              "fx_sensitivity": "medium",
+              "commodity_sensitivity": "low",
+              "tariff_geopolitics_sensitivity": "medium"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "미국 기업 AI/클라우드 현대화 발주 재개"
+              ],
+              "bear_risks": [
+                "미국 IT 예산 삭감 및 비자 규제"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "TCS.NS",
+              "tv_ticker": "NSE:TCS"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "iso_a2": "SA",
+      "iso_a3": "SAU",
+      "name_ko": "사우디아라비아",
+      "name_en": "Saudi Arabia",
+      "region": "Middle East",
+      "coordinates": [
+        23.9,
+        45.1
+      ],
+      "economy": {
+        "gdp_usd_trillion": 1.11,
+        "gdp_per_capita_usd": 32500,
+        "gdp_growth_pct": 2.8,
+        "currency": "SAR",
+        "market_index": "Tadawul (TASI)",
+        "economic_tier": "OPEC+ Swing Producer & Sovereign Wealth"
+      },
+      "science_tech": {
+        "tech_level_score": 68,
+        "rd_pct_of_gdp": 0.5,
+        "key_tech_domains": [
+          "초저원가 원유채굴",
+          "석유화학",
+          "데이터센터·AI 투자(PIF)",
+          "신재생에너지"
+        ],
+        "innovation_summary": "국부펀드(PIF)를 통해 비전 2030 산업 다각화 및 글로벌 AI·게임·인프라 투자 가속."
+      },
+      "demographics": {
+        "population_million": 33.7,
+        "median_age": 30.8,
+        "labor_trend": "젊은 인구 비중이 높고 외국인 노동력 의존도 높음"
+      },
+      "politics": {
+        "leader_name": "절대군주제 (왕세자 실권)",
+        "leader_title": "Crown Prince & Prime Minister",
+        "leader_inclination": "비전 2030 기반 탈석유 경제 전환, 메가 프로젝트(네옴시티) 및 국방·외교 다변화",
+        "political_stability_score": 71,
+        "policy_summary": "국제유가 관리(OPEC+ 감산/증산)와 비전 2030 투자 재원 확보가 핵심."
+      },
+      "geopolitics": {
+        "neighbors": [
+          "AE",
+          "QA",
+          "KW",
+          "IQ",
+          "JO"
+        ],
+        "relations": [
+          {
+            "target_iso": "US",
+            "type": "partner",
+            "summary": "전통적 안보·에너지 협력 및 AI 칩/투자 연계",
+            "major": false
+          },
+          {
+            "target_iso": "CN",
+            "type": "partner",
+            "summary": "최대 원유 수출국이자 인프라 협력",
+            "major": false
+          }
+        ]
+      },
+      "industry_trade": {
+        "major_industries": [
+          "원유·천연가스",
+          "석유화학",
+          "건설·인프라",
+          "국방·관광"
+        ],
+        "major_exports": [
+          "원유",
+          "정제석유",
+          "석유화학 폴리머"
+        ],
+        "major_imports": [
+          "기계·운송장비",
+          "방산장비",
+          "식료품"
+        ]
+      },
+      "analysis_knowhow": {
+        "value_chain_role": "Upstream Energy Swing Producer (글로벌 원유 가격 결정자)",
+        "macro_sensitivity": {
+          "interest_rate": "medium - 달러 페그제(USD/SAR 3.75 고정)로 연준 금리 추종",
+          "fx_usd": "low (고정환율제)",
+          "energy_commodity": "high (유가가 국가 재정과 증시의 절대 변수)",
+          "geopolitical_tariff": "medium (중동 지정학적 리스크)"
+        },
+        "structural_tailwinds": [
+          "PIF 주도의 대규모 인프라·전력·방산 발주 (한국/글로벌 기업 수혜)"
+        ],
+        "key_risks": [
+          "국제유가 장기 하락 시 재정적자 및 메가 프로젝트 축소",
+          "중동 분쟁 확산"
+        ],
+        "m01_scraper_refs": {
+          "tv_index": "TADAWUL:TASI",
+          "fx_pair": "TVC:USOIL",
+          "worldbank_iso": "SAU"
+        }
+      },
+      "companies": [
+        {
+          "id": "sa_aramco",
+          "name_ko": "사우디 아람코",
+          "name_en": "Saudi Aramco",
+          "ticker": "2222.SR",
+          "tv_ticker": "TADAWUL:2222",
+          "sector": "Energy",
+          "sub_industry": "Integrated Oil & Gas",
+          "sector_rank_global": "글로벌 원유 생산량 및 시가총액 에너지 1위",
+          "sector_rank_domestic": "사우디 시가총액 압도적 1위",
+          "competitors": [
+            {
+              "name": "ExxonMobil",
+              "country_iso": "US",
+              "company_id": "us_exxonmobil",
+              "note": "글로벌 메이저 석유기업 경쟁"
+            },
+            {
+              "name": "Shell",
+              "country_iso": "GB",
+              "company_id": "gb_shell",
+              "note": "글로벌 에너지·LNG 경쟁"
+            }
+          ],
+          "products": [
+            "원유",
+            "천연가스",
+            "석유화학(SABIC)"
+          ],
+          "services": [
+            "글로벌 에너지 공급 및 정유 합작(S-OIL 지분 등)"
+          ],
+          "analysis_knowhow": {
+            "moat": {
+              "rating": "Wide",
+              "sources": [
+                "Ultra-Low Extraction Cost",
+                "Massive Reserves",
+                "State Monopoly"
+              ],
+              "summary": "배럴당 생산원가가 세계 최저 수준(약 $3~5)인 독점적 매장량."
+            },
+            "porter_5_forces": {
+              "rivalry": 2,
+              "supplier_power": 1,
+              "buyer_power": 2,
+              "new_entrants": 1,
+              "substitutes": 3,
+              "note": "장기적으로 신재생·EV 전환이 대체재이나 단기-중기 현금창출력 최강."
+            },
+            "value_chain": {
+              "position": "Upstream Resource Monopoly",
+              "key_suppliers": [
+                "Schlumberger(SLB)",
+                "글로벌 플랜트 EPC"
+              ],
+              "key_customers": [
+                "중국·인도·한국·일본 정유사"
+              ],
+              "export_dependency_pct": 75
+            },
+            "financial_profile": {
+              "market_cap_tier": "Mega Cap ($1.7T+)",
+              "revenue_driver": "국제유가(Brent) 및 OPEC+ 생산량 쿼터",
+              "margin_structure": "압도적 영업이익률 및 고배당 정책",
+              "pricing_power": "OPEC+ 쿼터 조절을 통한 간접 가격 영향력"
+            },
+            "macro_sensitivity": {
+              "rate_sensitivity": "low",
+              "fx_sensitivity": "low",
+              "commodity_sensitivity": "high (원유 가격 직접 연동)",
+              "tariff_geopolitics_sensitivity": "high"
+            },
+            "catalysts_and_risks": {
+              "bull_catalysts": [
+                "지정학적 공급 차질에 따른 유가 급등",
+                "가스·화학 다운스트림 확장"
+              ],
+              "bear_risks": [
+                "글로벌 경기 침체 및 EV 보급 가속에 따른 원유 수요 피크아웃"
+              ]
+            },
+            "m01_scraper_refs": {
+              "yahoo_symbol": "2222.SR",
+              "tv_ticker": "TADAWUL:2222"
+            }
+          },
+          "trade_tags": [
+            "원유·천연가스",
+            "원유",
+            "석유화학 폴리머"
+          ]
+        }
+      ]
+    }
+  ]
+}

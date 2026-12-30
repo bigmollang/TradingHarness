@@ -1,0 +1,42 @@
+# === Python & Virtual Environments ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# === Secrets, Credentials & Auth Caches ===
+.env
+.env.*
+!.env.example
+.cache/
+**/.cache/
+**/kis_token*.json
+*.pem
+*.key
+
+# === Generated Reports, Outputs & Runtime State ===
+*/output/
+M03_Strategy/reports/
+M04_PaperTrading/reports/
+M05_InvestmentExecutor/reports/
+M02_Analyzer/reports/*
+!M02_Analyzer/reports/report_manager.py
+M05_InvestmentExecutor/state/*.json
+M06_Monitor/evaluations/
+M06_Monitor/memory/*.json
+M06_Monitor/upgrades/*.json
+
+# === Locks, Logs, Temp & OS Noise ===
+*.lock
+*.log
+tmp/
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store

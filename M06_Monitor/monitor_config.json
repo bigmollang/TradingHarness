@@ -1,0 +1,136 @@
+{
+  "module": "M06_Monitor",
+  "version": "1.0.0",
+  "monitoring": {
+    "max_interval_business_days": 1,
+    "max_interval_minutes": 1440,
+    "default_market": "KRX",
+    "supported_markets": ["KRX", "US", "JPX", "LSE"],
+    "regimes": {
+      "normal": {
+        "description": "평시 (일봉 마감 기준 점검, 거래소별 휴장일 건너뛰기)",
+        "default_interval_minutes": 1440,
+        "use_next_business_day": true
+      },
+      "volatility_alert": {
+        "description": "변동성 경계 (VIX/실현변동성 급등, 주요 지표 발표, RESERVE 주문 재평가 대기)",
+        "default_interval_minutes": 60,
+        "min_interval_minutes": 60,
+        "max_interval_minutes": 240,
+        "use_next_business_day": false
+      },
+      "event_surge": {
+        "description": "급변·이벤트 구간 (서킷브레이커, 보유종목 급등락, 손절/무효화 즉시 점검)",
+        "default_interval_minutes": 15,
+        "min_interval_minutes": 5,
+        "max_interval_minutes": 15,
+        "use_next_business_day": false
+      }
+    },
+    "strategy_default_intervals_minutes": {
+      "SM01": 1440,
+      "SM02": 1440,
+      "SM03": 60,
+      "SM04": 1440,
+      "SM05": 240,
+      "SM06": 1440
+    }
+  },
+  "cycle_runner": {
+    "enabled": true,
+    "cron_expression": "*/15 * * * *",
+    "default_markets": ["KRX", "US"],
+    "state_file": "memory/cycle_state.json",
+    "cycles_dir": "evaluations/cycles",
+    "dispatch_timeout_seconds": 120,
+    "dispatch_max_retries": 1,
+    "dispatch_backoff_seconds": 1.0,
+    "lock_stale_seconds": 600,
+    "allow_live_execution": false,
+    "wake_up_rules": {
+      "event_surge": [
+        {
+          "target_module": "M01_Scraper",
+          "cwd": "../M01_Scraper",
+          "command": ["python", "scrapers/macro_snapshot.py"],
+          "reason": "급변·이벤트 구간 시세/매크로 즉시 재수집"
+        },
+        {
+          "target_module": "M03_Strategy",
+          "cwd": "../M03_Strategy",
+          "command": ["python", "scripts/run_strategy.py", "--regime", "CRISIS"],
+          "reason": "손절/무효화 조건 및 긴급 전략 시그널 재점검"
+        },
+        {
+          "target_module": "M05_InvestmentExecutor",
+          "cwd": "../M05_InvestmentExecutor",
+          "command": ["python", "scripts/run_executor.py", "allocate", "--regime", "CRISIS"],
+          "reason": "위험 축소 및 자본 배분 재계산(비실거래 안전모드)"
+        }
+      ],
+      "volatility_alert": [
+        {
+          "target_module": "M01_Scraper",
+          "cwd": "../M01_Scraper",
+          "command": ["python", "scrapers/macro_snapshot.py"],
+          "reason": "변동성 경계 구간 매크로/변동성 지표 업데이트"
+        },
+        {
+          "target_module": "M03_Strategy",
+          "cwd": "../M03_Strategy",
+          "command": ["python", "scripts/run_strategy.py", "--regime", "HIGH_VOL"],
+          "reason": "RESERVE 주문 재평가 및 변동성 기반 포지션 사이징 점검"
+        },
+        {
+          "target_module": "M04_PaperTrading",
+          "cwd": "../M04_PaperTrading",
+          "command": ["python", "scripts/run_paper_trading.py"],
+          "reason": "변동성 국면 모의투자 스트레스 점검"
+        }
+      ],
+      "normal_market_close": [
+        {
+          "target_module": "M04_PaperTrading",
+          "cwd": "../M04_PaperTrading",
+          "command": ["python", "scripts/run_paper_trading.py"],
+          "reason": "정규장 마감 후 일일 모의투자 성과 갱신"
+        }
+      ],
+      "missed_surge_detected": [
+        {
+          "target_module": "M02_Analyzer",
+          "cwd": "../M02_Analyzer",
+          "command": ["python", "SM04_Leading_Alternative_Analysis/sm04_leading.py"],
+          "reason": "놓친 급등 종목 선행/대안 지표 역추적 분석"
+        }
+      ],
+      "upgrade_validated_after_hours": [
+        {
+          "target_module": "M06_Monitor",
+          "cwd": ".",
+          "command": ["python", "scripts/upgrade_manager.py", "apply"],
+          "reason": "장 마감 후 검증 완료된 재귀 업그레이드 반영"
+        }
+      ]
+    }
+  },
+  "benchmark": {
+    "name": "BOK_BASE_RATE",
+    "ecos_stat_code": "722Y001",
+    "ecos_item_code": "0101000",
+    "ecos_cycle": "M",
+    "fallback_annual_rate_pct": 3.0,
+    "day_count_basis": 365
+  },
+  "highlights": {
+    "surge_capture_min_return_pct": 15.0,
+    "market_surge_threshold_pct": 15.0,
+    "crash_buy_entry_drawdown_pct": -10.0
+  },
+  "upgrades": {
+    "require_evidence_ids": true,
+    "require_oos_and_backtest": true,
+    "allow_intraday_overwrite": false,
+    "target_modules": ["M01_Scraper", "M02_Analyzer", "M03_Strategy", "M06_Monitor"]
+  }
+}

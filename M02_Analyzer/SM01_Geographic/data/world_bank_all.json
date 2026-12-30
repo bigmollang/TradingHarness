@@ -1,0 +1,4342 @@
+{
+  "AW": {
+    "iso_a2": "AW",
+    "iso_a3": "ABW",
+    "name_en": "Aruba",
+    "name_ko": "아루바",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Oranjestad",
+    "coordinates": [
+      12.52,
+      -70.02
+    ],
+    "gdp_usd_trillion": 0.004,
+    "gdp_per_capita_usd": 39785,
+    "gdp_growth_pct": 3.37,
+    "population_million": 0.11,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "AF": {
+    "iso_a2": "AF",
+    "iso_a3": "AFG",
+    "name_en": "Afghanistan",
+    "name_ko": "아프가니스탄",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Low income",
+    "capital": "Kabul",
+    "coordinates": [
+      34.52,
+      69.18
+    ],
+    "gdp_usd_trillion": 0.018,
+    "gdp_per_capita_usd": 417,
+    "gdp_growth_pct": 1.87,
+    "population_million": 43.84,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "AO": {
+    "iso_a2": "AO",
+    "iso_a3": "AGO",
+    "name_en": "Angola",
+    "name_ko": "앙골라",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Luanda",
+    "coordinates": [
+      -8.81,
+      13.24
+    ],
+    "gdp_usd_trillion": 0.121,
+    "gdp_per_capita_usd": 3106,
+    "gdp_growth_pct": 3.13,
+    "population_million": 39.04,
+    "rd_pct_of_gdp": 0.03,
+    "tech_level_score": 35,
+    "political_stability_score": 55
+  },
+  "AL": {
+    "iso_a2": "AL",
+    "iso_a3": "ALB",
+    "name_en": "Albania",
+    "name_ko": "알바니아",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Tirane",
+    "coordinates": [
+      41.33,
+      19.82
+    ],
+    "gdp_usd_trillion": 0.031,
+    "gdp_per_capita_usd": 12986,
+    "gdp_growth_pct": 3.66,
+    "population_million": 2.35,
+    "rd_pct_of_gdp": 0.2,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "AD": {
+    "iso_a2": "AD",
+    "iso_a3": "AND",
+    "name_en": "Andorra",
+    "name_ko": "안도라",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Andorra la Vella",
+    "coordinates": [
+      42.51,
+      1.52
+    ],
+    "gdp_usd_trillion": 0.005,
+    "gdp_per_capita_usd": 55144,
+    "gdp_growth_pct": 3.87,
+    "population_million": 0.08,
+    "rd_pct_of_gdp": 0.37,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "AE": {
+    "iso_a2": "AE",
+    "iso_a3": "ARE",
+    "name_en": "United Arab Emirates",
+    "name_ko": "아랍에미리트",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "Abu Dhabi",
+    "coordinates": [
+      24.48,
+      54.37
+    ],
+    "gdp_usd_trillion": 0.614,
+    "gdp_per_capita_usd": 53365,
+    "gdp_growth_pct": 6.23,
+    "population_million": 11.51,
+    "rd_pct_of_gdp": 1.47,
+    "tech_level_score": 57,
+    "political_stability_score": 55
+  },
+  "AR": {
+    "iso_a2": "AR",
+    "iso_a3": "ARG",
+    "name_en": "Argentina",
+    "name_ko": "아르헨티나",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Buenos Aires",
+    "coordinates": [
+      -34.61,
+      -58.42
+    ],
+    "gdp_usd_trillion": 0.685,
+    "gdp_per_capita_usd": 14944,
+    "gdp_growth_pct": 4.48,
+    "population_million": 45.85,
+    "rd_pct_of_gdp": 0.6,
+    "tech_level_score": 44,
+    "political_stability_score": 55
+  },
+  "AM": {
+    "iso_a2": "AM",
+    "iso_a3": "ARM",
+    "name_en": "Armenia",
+    "name_ko": "아르메니아",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Yerevan",
+    "coordinates": [
+      40.16,
+      44.51
+    ],
+    "gdp_usd_trillion": 0.029,
+    "gdp_per_capita_usd": 9495,
+    "gdp_growth_pct": 7.1,
+    "population_million": 3.09,
+    "rd_pct_of_gdp": 0.28,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "AS": {
+    "iso_a2": "AS",
+    "iso_a3": "ASM",
+    "name_en": "American Samoa",
+    "name_ko": "아메리칸사모아",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Pago Pago",
+    "coordinates": [
+      -14.28,
+      -170.69
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 18017,
+    "gdp_growth_pct": 1.74,
+    "population_million": 0.05,
+    "rd_pct_of_gdp": 0.4,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "AG": {
+    "iso_a2": "AG",
+    "iso_a3": "ATG",
+    "name_en": "Antigua and Barbuda",
+    "name_ko": "앤티가 바부다",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Saint John's",
+    "coordinates": [
+      17.12,
+      -61.85
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 23877,
+    "gdp_growth_pct": 2.07,
+    "population_million": 0.09,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "AU": {
+    "iso_a2": "AU",
+    "iso_a3": "AUS",
+    "name_en": "Australia",
+    "name_ko": "호주",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Canberra",
+    "coordinates": [
+      -35.28,
+      149.13
+    ],
+    "gdp_usd_trillion": 1.805,
+    "gdp_per_capita_usd": 65369,
+    "gdp_growth_pct": 1.58,
+    "population_million": 27.61,
+    "rd_pct_of_gdp": 1.85,
+    "tech_level_score": 63,
+    "political_stability_score": 55
+  },
+  "AT": {
+    "iso_a2": "AT",
+    "iso_a3": "AUT",
+    "name_en": "Austria",
+    "name_ko": "오스트리아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Vienna",
+    "coordinates": [
+      48.22,
+      16.38
+    ],
+    "gdp_usd_trillion": 0.586,
+    "gdp_per_capita_usd": 63602,
+    "gdp_growth_pct": 0.67,
+    "population_million": 9.21,
+    "rd_pct_of_gdp": 3.22,
+    "tech_level_score": 83,
+    "political_stability_score": 55
+  },
+  "AZ": {
+    "iso_a2": "AZ",
+    "iso_a3": "AZE",
+    "name_en": "Azerbaijan",
+    "name_ko": "아제르바이잔",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Baku",
+    "coordinates": [
+      40.38,
+      49.89
+    ],
+    "gdp_usd_trillion": 0.076,
+    "gdp_per_capita_usd": 7413,
+    "gdp_growth_pct": 1.45,
+    "population_million": 10.24,
+    "rd_pct_of_gdp": 0.23,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "BI": {
+    "iso_a2": "BI",
+    "iso_a3": "BDI",
+    "name_en": "Burundi",
+    "name_ko": "부룬디",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Bujumbura",
+    "coordinates": [
+      -3.38,
+      29.36
+    ],
+    "gdp_usd_trillion": 0.004,
+    "gdp_per_capita_usd": 254,
+    "gdp_growth_pct": 4.26,
+    "population_million": 14.39,
+    "rd_pct_of_gdp": 0.2,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "BE": {
+    "iso_a2": "BE",
+    "iso_a3": "BEL",
+    "name_en": "Belgium",
+    "name_ko": "벨기에",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Brussels",
+    "coordinates": [
+      50.84,
+      4.37
+    ],
+    "gdp_usd_trillion": 0.725,
+    "gdp_per_capita_usd": 60864,
+    "gdp_growth_pct": 0.98,
+    "population_million": 11.92,
+    "rd_pct_of_gdp": 3.24,
+    "tech_level_score": 84,
+    "political_stability_score": 55
+  },
+  "BJ": {
+    "iso_a2": "BJ",
+    "iso_a3": "BEN",
+    "name_en": "Benin",
+    "name_ko": "베냉",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Porto-Novo",
+    "coordinates": [
+      6.48,
+      2.63
+    ],
+    "gdp_usd_trillion": 0.029,
+    "gdp_per_capita_usd": 1964,
+    "gdp_growth_pct": 8.07,
+    "population_million": 14.81,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "BF": {
+    "iso_a2": "BF",
+    "iso_a3": "BFA",
+    "name_en": "Burkina Faso",
+    "name_ko": "부르키나파소",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Ouagadougou",
+    "coordinates": [
+      12.36,
+      -1.53
+    ],
+    "gdp_usd_trillion": 0.028,
+    "gdp_per_capita_usd": 1148,
+    "gdp_growth_pct": 5.29,
+    "population_million": 24.07,
+    "rd_pct_of_gdp": 0.11,
+    "tech_level_score": 37,
+    "political_stability_score": 55
+  },
+  "BD": {
+    "iso_a2": "BD",
+    "iso_a3": "BGD",
+    "name_en": "Bangladesh",
+    "name_ko": "방글라데시",
+    "region": "South Asia",
+    "income_level": "Lower middle income",
+    "capital": "Dhaka",
+    "coordinates": [
+      23.71,
+      90.41
+    ],
+    "gdp_usd_trillion": 0.456,
+    "gdp_per_capita_usd": 2597,
+    "gdp_growth_pct": 3.49,
+    "population_million": 175.69,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "BG": {
+    "iso_a2": "BG",
+    "iso_a3": "BGR",
+    "name_en": "Bulgaria",
+    "name_ko": "불가리아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Sofia",
+    "coordinates": [
+      42.71,
+      23.32
+    ],
+    "gdp_usd_trillion": 0.131,
+    "gdp_per_capita_usd": 20431,
+    "gdp_growth_pct": 3.02,
+    "population_million": 6.43,
+    "rd_pct_of_gdp": 1.55,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "BH": {
+    "iso_a2": "BH",
+    "iso_a3": "BHR",
+    "name_en": "Bahrain",
+    "name_ko": "바레인",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "Manama",
+    "coordinates": [
+      26.19,
+      50.54
+    ],
+    "gdp_usd_trillion": 0.049,
+    "gdp_per_capita_usd": 30541,
+    "gdp_growth_pct": 3.48,
+    "population_million": 1.6,
+    "rd_pct_of_gdp": 0.22,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "BS": {
+    "iso_a2": "BS",
+    "iso_a3": "BHS",
+    "name_en": "Bahamas, The",
+    "name_ko": "바하마,",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Nassau",
+    "coordinates": [
+      25.07,
+      -77.34
+    ],
+    "gdp_usd_trillion": 0.017,
+    "gdp_per_capita_usd": 42723,
+    "gdp_growth_pct": 3.8,
+    "population_million": 0.4,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "BA": {
+    "iso_a2": "BA",
+    "iso_a3": "BIH",
+    "name_en": "Bosnia and Herzegovina",
+    "name_ko": "보스니아 헤르체고비나",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Sarajevo",
+    "coordinates": [
+      43.86,
+      18.42
+    ],
+    "gdp_usd_trillion": 0.034,
+    "gdp_per_capita_usd": 10672,
+    "gdp_growth_pct": 2.43,
+    "population_million": 3.14,
+    "rd_pct_of_gdp": 0.2,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "BY": {
+    "iso_a2": "BY",
+    "iso_a3": "BLR",
+    "name_en": "Belarus",
+    "name_ko": "벨로루시",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Minsk",
+    "coordinates": [
+      53.97,
+      27.58
+    ],
+    "gdp_usd_trillion": 0.093,
+    "gdp_per_capita_usd": 10283,
+    "gdp_growth_pct": 1.3,
+    "population_million": 9.08,
+    "rd_pct_of_gdp": 0.57,
+    "tech_level_score": 44,
+    "political_stability_score": 55
+  },
+  "BZ": {
+    "iso_a2": "BZ",
+    "iso_a3": "BLZ",
+    "name_en": "Belize",
+    "name_ko": "벨리즈",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Belmopan",
+    "coordinates": [
+      17.25,
+      -88.77
+    ],
+    "gdp_usd_trillion": 0.003,
+    "gdp_per_capita_usd": 7884,
+    "gdp_growth_pct": 2.92,
+    "population_million": 0.42,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "BM": {
+    "iso_a2": "BM",
+    "iso_a3": "BMU",
+    "name_en": "Bermuda",
+    "name_ko": "버뮤다",
+    "region": "North America",
+    "income_level": "High income",
+    "capital": "Hamilton",
+    "coordinates": [
+      32.33,
+      -64.71
+    ],
+    "gdp_usd_trillion": 0.009,
+    "gdp_per_capita_usd": 145922,
+    "gdp_growth_pct": 0.59,
+    "population_million": 0.06,
+    "rd_pct_of_gdp": 0.23,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "BO": {
+    "iso_a2": "BO",
+    "iso_a3": "BOL",
+    "name_en": "Bolivia",
+    "name_ko": "볼리비아",
+    "region": "Latin America & Caribbean",
+    "income_level": "Lower middle income",
+    "capital": "La Paz",
+    "coordinates": [
+      -13.99,
+      -66.19
+    ],
+    "gdp_usd_trillion": 0.065,
+    "gdp_per_capita_usd": 5148,
+    "gdp_growth_pct": -1.58,
+    "population_million": 12.58,
+    "rd_pct_of_gdp": 0.05,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "BR": {
+    "iso_a2": "BR",
+    "iso_a3": "BRA",
+    "name_en": "Brazil",
+    "name_ko": "브라질",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Brasilia",
+    "coordinates": [
+      -15.78,
+      -47.93
+    ],
+    "gdp_usd_trillion": 2.28,
+    "gdp_per_capita_usd": 10713,
+    "gdp_growth_pct": 2.29,
+    "population_million": 212.81,
+    "rd_pct_of_gdp": 1.19,
+    "tech_level_score": 53,
+    "political_stability_score": 55
+  },
+  "BB": {
+    "iso_a2": "BB",
+    "iso_a3": "BRB",
+    "name_en": "Barbados",
+    "name_ko": "바베이도스",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Bridgetown",
+    "coordinates": [
+      13.09,
+      -59.61
+    ],
+    "gdp_usd_trillion": 0.008,
+    "gdp_per_capita_usd": 28365,
+    "gdp_growth_pct": 2.75,
+    "population_million": 0.28,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "BN": {
+    "iso_a2": "BN",
+    "iso_a3": "BRN",
+    "name_en": "Brunei Darussalam",
+    "name_ko": "브루나이 다루살람",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Bandar Seri Begawan",
+    "coordinates": [
+      4.94,
+      114.95
+    ],
+    "gdp_usd_trillion": 0.015,
+    "gdp_per_capita_usd": 32160,
+    "gdp_growth_pct": 0.98,
+    "population_million": 0.47,
+    "rd_pct_of_gdp": 0.28,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "BT": {
+    "iso_a2": "BT",
+    "iso_a3": "BTN",
+    "name_en": "Bhutan",
+    "name_ko": "부탄",
+    "region": "South Asia",
+    "income_level": "Lower middle income",
+    "capital": "Thimphu",
+    "coordinates": [
+      27.58,
+      89.62
+    ],
+    "gdp_usd_trillion": 0.004,
+    "gdp_per_capita_usd": 4587,
+    "gdp_growth_pct": 8.52,
+    "population_million": 0.8,
+    "rd_pct_of_gdp": 0.09,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "BW": {
+    "iso_a2": "BW",
+    "iso_a3": "BWA",
+    "name_en": "Botswana",
+    "name_ko": "보츠와나",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Upper middle income",
+    "capital": "Gaborone",
+    "coordinates": [
+      -24.65,
+      25.92
+    ],
+    "gdp_usd_trillion": 0.02,
+    "gdp_per_capita_usd": 7777,
+    "gdp_growth_pct": -0.73,
+    "population_million": 2.56,
+    "rd_pct_of_gdp": 0.56,
+    "tech_level_score": 43,
+    "political_stability_score": 55
+  },
+  "CF": {
+    "iso_a2": "CF",
+    "iso_a3": "CAF",
+    "name_en": "Central African Republic",
+    "name_ko": "중앙아프리카공화국",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Bangui",
+    "coordinates": [
+      5.63,
+      21.64
+    ],
+    "gdp_usd_trillion": 0.005,
+    "gdp_per_capita_usd": 874,
+    "gdp_growth_pct": 5.51,
+    "population_million": 5.51,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "CA": {
+    "iso_a2": "CA",
+    "iso_a3": "CAN",
+    "name_en": "Canada",
+    "name_ko": "캐나다",
+    "region": "North America",
+    "income_level": "High income",
+    "capital": "Ottawa",
+    "coordinates": [
+      45.42,
+      -75.69
+    ],
+    "gdp_usd_trillion": 2.321,
+    "gdp_per_capita_usd": 55728,
+    "gdp_growth_pct": 1.85,
+    "population_million": 41.65,
+    "rd_pct_of_gdp": 1.77,
+    "tech_level_score": 62,
+    "political_stability_score": 55
+  },
+  "CH": {
+    "iso_a2": "CH",
+    "iso_a3": "CHE",
+    "name_en": "Switzerland",
+    "name_ko": "스위스",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Bern",
+    "coordinates": [
+      46.95,
+      7.45
+    ],
+    "gdp_usd_trillion": 1.044,
+    "gdp_per_capita_usd": 114829,
+    "gdp_growth_pct": 1.3,
+    "population_million": 9.09,
+    "rd_pct_of_gdp": 3.1,
+    "tech_level_score": 82,
+    "political_stability_score": 55
+  },
+  "JG": {
+    "iso_a2": "JG",
+    "iso_a3": "CHI",
+    "name_en": "Channel Islands",
+    "name_ko": "채널 제도",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "-",
+    "coordinates": [
+      0.0,
+      0.0
+    ],
+    "gdp_usd_trillion": 0.013,
+    "gdp_per_capita_usd": 74586,
+    "gdp_growth_pct": 3.72,
+    "population_million": 0.17,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "CL": {
+    "iso_a2": "CL",
+    "iso_a3": "CHL",
+    "name_en": "Chile",
+    "name_ko": "칠레",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Santiago",
+    "coordinates": [
+      -33.48,
+      -70.65
+    ],
+    "gdp_usd_trillion": 0.357,
+    "gdp_per_capita_usd": 17995,
+    "gdp_growth_pct": 2.46,
+    "population_million": 19.86,
+    "rd_pct_of_gdp": 0.39,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "CN": {
+    "iso_a2": "CN",
+    "iso_a3": "CHN",
+    "name_en": "China",
+    "name_ko": "중국",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Beijing",
+    "coordinates": [
+      40.05,
+      116.29
+    ],
+    "gdp_usd_trillion": 19.498,
+    "gdp_per_capita_usd": 13862,
+    "gdp_growth_pct": 4.96,
+    "population_million": 1406.59,
+    "rd_pct_of_gdp": 2.58,
+    "tech_level_score": 74,
+    "political_stability_score": 55
+  },
+  "CI": {
+    "iso_a2": "CI",
+    "iso_a3": "CIV",
+    "name_en": "Cote d'Ivoire",
+    "name_ko": "코트디부아르",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Yamoussoukro",
+    "coordinates": [
+      5.33,
+      -4.03
+    ],
+    "gdp_usd_trillion": 0.1,
+    "gdp_per_capita_usd": 3050,
+    "gdp_growth_pct": 6.5,
+    "population_million": 32.71,
+    "rd_pct_of_gdp": 0.07,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "CM": {
+    "iso_a2": "CM",
+    "iso_a3": "CMR",
+    "name_en": "Cameroon",
+    "name_ko": "카메룬",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Yaounde",
+    "coordinates": [
+      3.87,
+      11.52
+    ],
+    "gdp_usd_trillion": 0.059,
+    "gdp_per_capita_usd": 1983,
+    "gdp_growth_pct": 3.46,
+    "population_million": 29.88,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "CD": {
+    "iso_a2": "CD",
+    "iso_a3": "COD",
+    "name_en": "Congo, Dem. Rep.",
+    "name_ko": "콩고, 데모. 대표",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Kinshasa",
+    "coordinates": [
+      -4.33,
+      15.32
+    ],
+    "gdp_usd_trillion": 0.093,
+    "gdp_per_capita_usd": 823,
+    "gdp_growth_pct": 5.71,
+    "population_million": 112.83,
+    "rd_pct_of_gdp": 0.38,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "CG": {
+    "iso_a2": "CG",
+    "iso_a3": "COG",
+    "name_en": "Congo, Rep.",
+    "name_ko": "콩고 공화국",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Brazzaville",
+    "coordinates": [
+      -4.28,
+      15.27
+    ],
+    "gdp_usd_trillion": 0.016,
+    "gdp_per_capita_usd": 2515,
+    "gdp_growth_pct": 3.08,
+    "population_million": 6.48,
+    "rd_pct_of_gdp": 0.38,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "CO": {
+    "iso_a2": "CO",
+    "iso_a3": "COL",
+    "name_en": "Colombia",
+    "name_ko": "콜롬비아",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Bogota",
+    "coordinates": [
+      4.61,
+      -74.08
+    ],
+    "gdp_usd_trillion": 0.457,
+    "gdp_per_capita_usd": 8556,
+    "gdp_growth_pct": 2.57,
+    "population_million": 53.43,
+    "rd_pct_of_gdp": 0.29,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "KM": {
+    "iso_a2": "KM",
+    "iso_a3": "COM",
+    "name_en": "Comoros",
+    "name_ko": "코모로",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Moroni",
+    "coordinates": [
+      -11.7,
+      43.24
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 2034,
+    "gdp_growth_pct": 3.7,
+    "population_million": 0.88,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "CV": {
+    "iso_a2": "CV",
+    "iso_a3": "CPV",
+    "name_en": "Cabo Verde",
+    "name_ko": "카보 베르데",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Upper middle income",
+    "capital": "Praia",
+    "coordinates": [
+      14.92,
+      -23.51
+    ],
+    "gdp_usd_trillion": 0.003,
+    "gdp_per_capita_usd": 5796,
+    "gdp_growth_pct": 6.3,
+    "population_million": 0.53,
+    "rd_pct_of_gdp": 0.07,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "CR": {
+    "iso_a2": "CR",
+    "iso_a3": "CRI",
+    "name_en": "Costa Rica",
+    "name_ko": "코스타리카",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "San Jose",
+    "coordinates": [
+      9.64,
+      -84.01
+    ],
+    "gdp_usd_trillion": 0.103,
+    "gdp_per_capita_usd": 19970,
+    "gdp_growth_pct": 4.56,
+    "population_million": 5.15,
+    "rd_pct_of_gdp": 0.33,
+    "tech_level_score": 40,
+    "political_stability_score": 55
+  },
+  "CU": {
+    "iso_a2": "CU",
+    "iso_a3": "CUB",
+    "name_en": "Cuba",
+    "name_ko": "쿠바",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Havana",
+    "coordinates": [
+      23.13,
+      -82.37
+    ],
+    "gdp_usd_trillion": 0.107,
+    "gdp_per_capita_usd": 9605,
+    "gdp_growth_pct": -1.06,
+    "population_million": 10.94,
+    "rd_pct_of_gdp": 0.44,
+    "tech_level_score": 42,
+    "political_stability_score": 55
+  },
+  "CW": {
+    "iso_a2": "CW",
+    "iso_a3": "CUW",
+    "name_en": "Curacao",
+    "name_ko": "퀴라소",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Willemstad",
+    "coordinates": [
+      0.0,
+      0.0
+    ],
+    "gdp_usd_trillion": 0.004,
+    "gdp_per_capita_usd": 24325,
+    "gdp_growth_pct": 5.13,
+    "population_million": 0.16,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "KY": {
+    "iso_a2": "KY",
+    "iso_a3": "CYM",
+    "name_en": "Cayman Islands",
+    "name_ko": "케이맨 제도",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "George Town",
+    "coordinates": [
+      19.3,
+      -81.39
+    ],
+    "gdp_usd_trillion": 0.008,
+    "gdp_per_capita_usd": 107017,
+    "gdp_growth_pct": 3.22,
+    "population_million": 0.08,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "CY": {
+    "iso_a2": "CY",
+    "iso_a3": "CYP",
+    "name_en": "Cyprus",
+    "name_ko": "키프로스",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Nicosia",
+    "coordinates": [
+      35.17,
+      33.37
+    ],
+    "gdp_usd_trillion": 0.043,
+    "gdp_per_capita_usd": 43880,
+    "gdp_growth_pct": 4.79,
+    "population_million": 1.37,
+    "rd_pct_of_gdp": 0.66,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "CZ": {
+    "iso_a2": "CZ",
+    "iso_a3": "CZE",
+    "name_en": "Czechia",
+    "name_ko": "체코",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Prague",
+    "coordinates": [
+      50.09,
+      14.42
+    ],
+    "gdp_usd_trillion": 0.391,
+    "gdp_per_capita_usd": 35832,
+    "gdp_growth_pct": 2.58,
+    "population_million": 10.91,
+    "rd_pct_of_gdp": 1.82,
+    "tech_level_score": 62,
+    "political_stability_score": 55
+  },
+  "DE": {
+    "iso_a2": "DE",
+    "iso_a3": "DEU",
+    "name_en": "Germany",
+    "name_ko": "독일",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Berlin",
+    "coordinates": [
+      52.52,
+      13.41
+    ],
+    "gdp_usd_trillion": 5.118,
+    "gdp_per_capita_usd": 61283,
+    "gdp_growth_pct": 0.23,
+    "population_million": 83.52,
+    "rd_pct_of_gdp": 3.13,
+    "tech_level_score": 82,
+    "political_stability_score": 55
+  },
+  "DJ": {
+    "iso_a2": "DJ",
+    "iso_a3": "DJI",
+    "name_en": "Djibouti",
+    "name_ko": "지부티",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "capital": "Djibouti",
+    "coordinates": [
+      11.58,
+      43.14
+    ],
+    "gdp_usd_trillion": 0.004,
+    "gdp_per_capita_usd": 3791,
+    "gdp_growth_pct": 4.85,
+    "population_million": 1.18,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "DM": {
+    "iso_a2": "DM",
+    "iso_a3": "DMA",
+    "name_en": "Dominica",
+    "name_ko": "도미니카",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Roseau",
+    "coordinates": [
+      15.3,
+      -61.39
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 11207,
+    "gdp_growth_pct": 3.72,
+    "population_million": 0.07,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "DK": {
+    "iso_a2": "DK",
+    "iso_a3": "DNK",
+    "name_en": "Denmark",
+    "name_ko": "덴마크",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Copenhagen",
+    "coordinates": [
+      55.68,
+      12.57
+    ],
+    "gdp_usd_trillion": 0.471,
+    "gdp_per_capita_usd": 78372,
+    "gdp_growth_pct": 3.45,
+    "population_million": 6.01,
+    "rd_pct_of_gdp": 3.07,
+    "tech_level_score": 81,
+    "political_stability_score": 55
+  },
+  "DO": {
+    "iso_a2": "DO",
+    "iso_a3": "DOM",
+    "name_en": "Dominican Republic",
+    "name_ko": "도미니카 공화국",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Santo Domingo",
+    "coordinates": [
+      18.48,
+      -69.89
+    ],
+    "gdp_usd_trillion": 0.127,
+    "gdp_per_capita_usd": 11059,
+    "gdp_growth_pct": 2.12,
+    "population_million": 11.52,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "DZ": {
+    "iso_a2": "DZ",
+    "iso_a3": "DZA",
+    "name_en": "Algeria",
+    "name_ko": "알제리",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Upper middle income",
+    "capital": "Algiers",
+    "coordinates": [
+      36.74,
+      3.05
+    ],
+    "gdp_usd_trillion": 0.287,
+    "gdp_per_capita_usd": 6051,
+    "gdp_growth_pct": 3.82,
+    "population_million": 47.44,
+    "rd_pct_of_gdp": 0.43,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "EC": {
+    "iso_a2": "EC",
+    "iso_a3": "ECU",
+    "name_en": "Ecuador",
+    "name_ko": "에콰도르",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Quito",
+    "coordinates": [
+      -0.23,
+      -78.52
+    ],
+    "gdp_usd_trillion": 0.13,
+    "gdp_per_capita_usd": 7125,
+    "gdp_growth_pct": 3.73,
+    "population_million": 18.29,
+    "rd_pct_of_gdp": 0.44,
+    "tech_level_score": 42,
+    "political_stability_score": 55
+  },
+  "EG": {
+    "iso_a2": "EG",
+    "iso_a3": "EGY",
+    "name_en": "Egypt, Arab Rep.",
+    "name_ko": "이집트, 아랍 대표",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "capital": "Cairo",
+    "coordinates": [
+      30.1,
+      31.25
+    ],
+    "gdp_usd_trillion": 0.365,
+    "gdp_per_capita_usd": 3086,
+    "gdp_growth_pct": 4.39,
+    "population_million": 118.37,
+    "rd_pct_of_gdp": 1.02,
+    "tech_level_score": 50,
+    "political_stability_score": 55
+  },
+  "ER": {
+    "iso_a2": "ER",
+    "iso_a3": "ERI",
+    "name_en": "Eritrea",
+    "name_ko": "에리트레아",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Asmara",
+    "coordinates": [
+      15.33,
+      38.92
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 689,
+    "gdp_growth_pct": 8.68,
+    "population_million": 3.61,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "ES": {
+    "iso_a2": "ES",
+    "iso_a3": "ESP",
+    "name_en": "Spain",
+    "name_ko": "스페인",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Madrid",
+    "coordinates": [
+      40.42,
+      -3.7
+    ],
+    "gdp_usd_trillion": 1.91,
+    "gdp_per_capita_usd": 38690,
+    "gdp_growth_pct": 2.59,
+    "population_million": 49.36,
+    "rd_pct_of_gdp": 1.49,
+    "tech_level_score": 57,
+    "political_stability_score": 55
+  },
+  "EE": {
+    "iso_a2": "EE",
+    "iso_a3": "EST",
+    "name_en": "Estonia",
+    "name_ko": "에스토니아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Tallinn",
+    "coordinates": [
+      59.44,
+      24.76
+    ],
+    "gdp_usd_trillion": 0.047,
+    "gdp_per_capita_usd": 34656,
+    "gdp_growth_pct": 1.28,
+    "population_million": 1.37,
+    "rd_pct_of_gdp": 1.83,
+    "tech_level_score": 62,
+    "political_stability_score": 55
+  },
+  "ET": {
+    "iso_a2": "ET",
+    "iso_a3": "ETH",
+    "name_en": "Ethiopia",
+    "name_ko": "에티오피아",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Addis Ababa",
+    "coordinates": [
+      9.02,
+      38.75
+    ],
+    "gdp_usd_trillion": 0.126,
+    "gdp_per_capita_usd": 933,
+    "gdp_growth_pct": 9.77,
+    "population_million": 135.47,
+    "rd_pct_of_gdp": 0.27,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "FI": {
+    "iso_a2": "FI",
+    "iso_a3": "FIN",
+    "name_en": "Finland",
+    "name_ko": "핀란드",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Helsinki",
+    "coordinates": [
+      60.16,
+      24.95
+    ],
+    "gdp_usd_trillion": 0.318,
+    "gdp_per_capita_usd": 56411,
+    "gdp_growth_pct": 0.84,
+    "population_million": 5.64,
+    "rd_pct_of_gdp": 3.09,
+    "tech_level_score": 81,
+    "political_stability_score": 55
+  },
+  "FJ": {
+    "iso_a2": "FJ",
+    "iso_a3": "FJI",
+    "name_en": "Fiji",
+    "name_ko": "피지",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Suva",
+    "coordinates": [
+      -18.11,
+      178.4
+    ],
+    "gdp_usd_trillion": 0.006,
+    "gdp_per_capita_usd": 6617,
+    "gdp_growth_pct": 2.52,
+    "population_million": 0.93,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "FR": {
+    "iso_a2": "FR",
+    "iso_a3": "FRA",
+    "name_en": "France",
+    "name_ko": "프랑스",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Paris",
+    "coordinates": [
+      48.86,
+      2.35
+    ],
+    "gdp_usd_trillion": 3.38,
+    "gdp_per_capita_usd": 48985,
+    "gdp_growth_pct": 0.8,
+    "population_million": 69.0,
+    "rd_pct_of_gdp": 2.18,
+    "tech_level_score": 68,
+    "political_stability_score": 55
+  },
+  "FO": {
+    "iso_a2": "FO",
+    "iso_a3": "FRO",
+    "name_en": "Faroe Islands",
+    "name_ko": "페로 제도",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Torshavn",
+    "coordinates": [
+      61.89,
+      -6.91
+    ],
+    "gdp_usd_trillion": 0.004,
+    "gdp_per_capita_usd": 81150,
+    "gdp_growth_pct": 1.94,
+    "population_million": 0.05,
+    "rd_pct_of_gdp": 0.85,
+    "tech_level_score": 48,
+    "political_stability_score": 55
+  },
+  "FM": {
+    "iso_a2": "FM",
+    "iso_a3": "FSM",
+    "name_en": "Micronesia, Fed. Sts.",
+    "name_ko": "미크로네시아, 연준 세인트.",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Palikir",
+    "coordinates": [
+      6.92,
+      158.19
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 4526,
+    "gdp_growth_pct": 2.08,
+    "population_million": 0.11,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "GA": {
+    "iso_a2": "GA",
+    "iso_a3": "GAB",
+    "name_en": "Gabon",
+    "name_ko": "가봉",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Upper middle income",
+    "capital": "Libreville",
+    "coordinates": [
+      0.39,
+      9.45
+    ],
+    "gdp_usd_trillion": 0.024,
+    "gdp_per_capita_usd": 9160,
+    "gdp_growth_pct": 3.23,
+    "population_million": 2.59,
+    "rd_pct_of_gdp": 0.58,
+    "tech_level_score": 44,
+    "political_stability_score": 55
+  },
+  "GB": {
+    "iso_a2": "GB",
+    "iso_a3": "GBR",
+    "name_en": "United Kingdom",
+    "name_ko": "영국",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "London",
+    "coordinates": [
+      51.5,
+      -0.13
+    ],
+    "gdp_usd_trillion": 4.009,
+    "gdp_per_capita_usd": 57679,
+    "gdp_growth_pct": 1.31,
+    "population_million": 69.5,
+    "rd_pct_of_gdp": 2.64,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "GE": {
+    "iso_a2": "GE",
+    "iso_a3": "GEO",
+    "name_en": "Georgia",
+    "name_ko": "조지아",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Tbilisi",
+    "coordinates": [
+      41.71,
+      44.79
+    ],
+    "gdp_usd_trillion": 0.04,
+    "gdp_per_capita_usd": 10045,
+    "gdp_growth_pct": 8.44,
+    "population_million": 3.94,
+    "rd_pct_of_gdp": 0.26,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "GH": {
+    "iso_a2": "GH",
+    "iso_a3": "GHA",
+    "name_en": "Ghana",
+    "name_ko": "가나",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Accra",
+    "coordinates": [
+      5.57,
+      -0.21
+    ],
+    "gdp_usd_trillion": 0.114,
+    "gdp_per_capita_usd": 3257,
+    "gdp_growth_pct": 5.95,
+    "population_million": 35.06,
+    "rd_pct_of_gdp": 0.38,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "GI": {
+    "iso_a2": "GI",
+    "iso_a3": "GIB",
+    "name_en": "Gibraltar",
+    "name_ko": "지브롤터",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "-",
+    "coordinates": [
+      0.0,
+      0.0
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 0,
+    "gdp_growth_pct": 0.0,
+    "population_million": 0.04,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "GN": {
+    "iso_a2": "GN",
+    "iso_a3": "GIN",
+    "name_en": "Guinea",
+    "name_ko": "기니",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Conakry",
+    "coordinates": [
+      9.52,
+      -13.7
+    ],
+    "gdp_usd_trillion": 0.042,
+    "gdp_per_capita_usd": 2811,
+    "gdp_growth_pct": 7.27,
+    "population_million": 15.1,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "GM": {
+    "iso_a2": "GM",
+    "iso_a3": "GMB",
+    "name_en": "Gambia, The",
+    "name_ko": "감비아,",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Banjul",
+    "coordinates": [
+      13.45,
+      -16.59
+    ],
+    "gdp_usd_trillion": 0.003,
+    "gdp_per_capita_usd": 993,
+    "gdp_growth_pct": 5.73,
+    "population_million": 2.82,
+    "rd_pct_of_gdp": 0.07,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "GW": {
+    "iso_a2": "GW",
+    "iso_a3": "GNB",
+    "name_en": "Guinea-Bissau",
+    "name_ko": "기니비사우",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Bissau",
+    "coordinates": [
+      11.8,
+      -15.18
+    ],
+    "gdp_usd_trillion": 0.003,
+    "gdp_per_capita_usd": 1123,
+    "gdp_growth_pct": 5.74,
+    "population_million": 2.25,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "GQ": {
+    "iso_a2": "GQ",
+    "iso_a3": "GNQ",
+    "name_en": "Equatorial Guinea",
+    "name_ko": "적도 기니",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Upper middle income",
+    "capital": "Malabo",
+    "coordinates": [
+      3.75,
+      8.77
+    ],
+    "gdp_usd_trillion": 0.013,
+    "gdp_per_capita_usd": 6615,
+    "gdp_growth_pct": -5.85,
+    "population_million": 1.94,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "GR": {
+    "iso_a2": "GR",
+    "iso_a3": "GRC",
+    "name_en": "Greece",
+    "name_ko": "그리스",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Athens",
+    "coordinates": [
+      37.98,
+      23.72
+    ],
+    "gdp_usd_trillion": 0.281,
+    "gdp_per_capita_usd": 27064,
+    "gdp_growth_pct": 2.07,
+    "population_million": 10.37,
+    "rd_pct_of_gdp": 1.5,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "GD": {
+    "iso_a2": "GD",
+    "iso_a3": "GRD",
+    "name_en": "Grenada",
+    "name_ko": "그레나다",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Saint George's",
+    "coordinates": [
+      12.07,
+      -61.74
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 12449,
+    "gdp_growth_pct": 5.8,
+    "population_million": 0.12,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "GL": {
+    "iso_a2": "GL",
+    "iso_a3": "GRL",
+    "name_en": "Greenland",
+    "name_ko": "그린란드",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Nuuk",
+    "coordinates": [
+      64.18,
+      -51.72
+    ],
+    "gdp_usd_trillion": 0.003,
+    "gdp_per_capita_usd": 58499,
+    "gdp_growth_pct": 0.87,
+    "population_million": 0.06,
+    "rd_pct_of_gdp": 0.65,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "GT": {
+    "iso_a2": "GT",
+    "iso_a3": "GTM",
+    "name_en": "Guatemala",
+    "name_ko": "과테말라",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Guatemala City",
+    "coordinates": [
+      14.62,
+      -90.53
+    ],
+    "gdp_usd_trillion": 0.123,
+    "gdp_per_capita_usd": 6598,
+    "gdp_growth_pct": 4.28,
+    "population_million": 18.69,
+    "rd_pct_of_gdp": 0.01,
+    "tech_level_score": 35,
+    "political_stability_score": 55
+  },
+  "GU": {
+    "iso_a2": "GU",
+    "iso_a3": "GUM",
+    "name_en": "Guam",
+    "name_ko": "괌",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Agana",
+    "coordinates": [
+      13.44,
+      144.79
+    ],
+    "gdp_usd_trillion": 0.007,
+    "gdp_per_capita_usd": 41833,
+    "gdp_growth_pct": 5.1,
+    "population_million": 0.17,
+    "rd_pct_of_gdp": 0.26,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "GY": {
+    "iso_a2": "GY",
+    "iso_a3": "GUY",
+    "name_en": "Guyana",
+    "name_ko": "가이아나",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Georgetown",
+    "coordinates": [
+      6.8,
+      -58.15
+    ],
+    "gdp_usd_trillion": 0.027,
+    "gdp_per_capita_usd": 32016,
+    "gdp_growth_pct": 19.31,
+    "population_million": 0.84,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "HK": {
+    "iso_a2": "HK",
+    "iso_a3": "HKG",
+    "name_en": "Hong Kong SAR, China",
+    "name_ko": "중국 홍콩특별행정구",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "-",
+    "coordinates": [
+      22.4,
+      114.11
+    ],
+    "gdp_usd_trillion": 0.427,
+    "gdp_per_capita_usd": 56950,
+    "gdp_growth_pct": 3.61,
+    "population_million": 7.5,
+    "rd_pct_of_gdp": 1.12,
+    "tech_level_score": 52,
+    "political_stability_score": 55
+  },
+  "HN": {
+    "iso_a2": "HN",
+    "iso_a3": "HND",
+    "name_en": "Honduras",
+    "name_ko": "온두라스",
+    "region": "Latin America & Caribbean",
+    "income_level": "Lower middle income",
+    "capital": "Tegucigalpa",
+    "coordinates": [
+      15.13,
+      -87.47
+    ],
+    "gdp_usd_trillion": 0.04,
+    "gdp_per_capita_usd": 3598,
+    "gdp_growth_pct": 3.75,
+    "population_million": 11.01,
+    "rd_pct_of_gdp": 0.06,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "HR": {
+    "iso_a2": "HR",
+    "iso_a3": "HRV",
+    "name_en": "Croatia",
+    "name_ko": "크로아티아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Zagreb",
+    "coordinates": [
+      45.81,
+      15.96
+    ],
+    "gdp_usd_trillion": 0.106,
+    "gdp_per_capita_usd": 27419,
+    "gdp_growth_pct": 3.54,
+    "population_million": 3.87,
+    "rd_pct_of_gdp": 1.37,
+    "tech_level_score": 56,
+    "political_stability_score": 55
+  },
+  "HT": {
+    "iso_a2": "HT",
+    "iso_a3": "HTI",
+    "name_en": "Haiti",
+    "name_ko": "아이티",
+    "region": "Latin America & Caribbean",
+    "income_level": "Lower middle income",
+    "capital": "Port-au-Prince",
+    "coordinates": [
+      18.54,
+      -72.33
+    ],
+    "gdp_usd_trillion": 0.032,
+    "gdp_per_capita_usd": 2694,
+    "gdp_growth_pct": -2.71,
+    "population_million": 11.91,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "HU": {
+    "iso_a2": "HU",
+    "iso_a3": "HUN",
+    "name_en": "Hungary",
+    "name_ko": "헝가리",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Budapest",
+    "coordinates": [
+      47.5,
+      19.04
+    ],
+    "gdp_usd_trillion": 0.246,
+    "gdp_per_capita_usd": 25908,
+    "gdp_growth_pct": 0.51,
+    "population_million": 9.51,
+    "rd_pct_of_gdp": 1.38,
+    "tech_level_score": 56,
+    "political_stability_score": 55
+  },
+  "ID": {
+    "iso_a2": "ID",
+    "iso_a3": "IDN",
+    "name_en": "Indonesia",
+    "name_ko": "인도네시아",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Jakarta",
+    "coordinates": [
+      -6.2,
+      106.83
+    ],
+    "gdp_usd_trillion": 1.446,
+    "gdp_per_capita_usd": 5060,
+    "gdp_growth_pct": 5.11,
+    "population_million": 285.72,
+    "rd_pct_of_gdp": 0.28,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "IM": {
+    "iso_a2": "IM",
+    "iso_a3": "IMN",
+    "name_en": "Isle of Man",
+    "name_ko": "맨섬",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Douglas",
+    "coordinates": [
+      54.15,
+      -4.48
+    ],
+    "gdp_usd_trillion": 0.008,
+    "gdp_per_capita_usd": 90015,
+    "gdp_growth_pct": -2.04,
+    "population_million": 0.08,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "IN": {
+    "iso_a2": "IN",
+    "iso_a3": "IND",
+    "name_en": "India",
+    "name_ko": "인도",
+    "region": "South Asia",
+    "income_level": "Lower middle income",
+    "capital": "New Delhi",
+    "coordinates": [
+      28.64,
+      77.22
+    ],
+    "gdp_usd_trillion": 3.909,
+    "gdp_per_capita_usd": 2670,
+    "gdp_growth_pct": 7.82,
+    "population_million": 1463.87,
+    "rd_pct_of_gdp": 0.82,
+    "tech_level_score": 47,
+    "political_stability_score": 55
+  },
+  "IE": {
+    "iso_a2": "IE",
+    "iso_a3": "IRL",
+    "name_en": "Ireland",
+    "name_ko": "아일랜드",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Dublin",
+    "coordinates": [
+      53.34,
+      -6.27
+    ],
+    "gdp_usd_trillion": 0.681,
+    "gdp_per_capita_usd": 124328,
+    "gdp_growth_pct": 7.97,
+    "population_million": 5.48,
+    "rd_pct_of_gdp": 1.54,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "IR": {
+    "iso_a2": "IR",
+    "iso_a3": "IRN",
+    "name_en": "Iran, Islamic Rep.",
+    "name_ko": "이란, 이슬람 공화국",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Upper middle income",
+    "capital": "Tehran",
+    "coordinates": [
+      35.69,
+      51.44
+    ],
+    "gdp_usd_trillion": 0.443,
+    "gdp_per_capita_usd": 4796,
+    "gdp_growth_pct": -0.98,
+    "population_million": 92.42,
+    "rd_pct_of_gdp": 0.68,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "IQ": {
+    "iso_a2": "IQ",
+    "iso_a3": "IRQ",
+    "name_en": "Iraq",
+    "name_ko": "이라크",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Upper middle income",
+    "capital": "Baghdad",
+    "coordinates": [
+      33.33,
+      44.39
+    ],
+    "gdp_usd_trillion": 0.229,
+    "gdp_per_capita_usd": 4875,
+    "gdp_growth_pct": -2.16,
+    "population_million": 47.02,
+    "rd_pct_of_gdp": 0.04,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "IS": {
+    "iso_a2": "IS",
+    "iso_a3": "ISL",
+    "name_en": "Iceland",
+    "name_ko": "아이슬란드",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Reykjavik",
+    "coordinates": [
+      64.14,
+      -21.9
+    ],
+    "gdp_usd_trillion": 0.038,
+    "gdp_per_capita_usd": 98168,
+    "gdp_growth_pct": 1.09,
+    "population_million": 0.39,
+    "rd_pct_of_gdp": 2.62,
+    "tech_level_score": 74,
+    "political_stability_score": 55
+  },
+  "IL": {
+    "iso_a2": "IL",
+    "iso_a3": "ISR",
+    "name_en": "Israel",
+    "name_ko": "이스라엘",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "-",
+    "coordinates": [
+      31.77,
+      35.2
+    ],
+    "gdp_usd_trillion": 0.617,
+    "gdp_per_capita_usd": 60911,
+    "gdp_growth_pct": 3.49,
+    "population_million": 10.12,
+    "rd_pct_of_gdp": 6.33,
+    "tech_level_score": 99,
+    "political_stability_score": 55
+  },
+  "IT": {
+    "iso_a2": "IT",
+    "iso_a3": "ITA",
+    "name_en": "Italy",
+    "name_ko": "이탈리아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Rome",
+    "coordinates": [
+      41.9,
+      12.48
+    ],
+    "gdp_usd_trillion": 2.559,
+    "gdp_per_capita_usd": 43422,
+    "gdp_growth_pct": 0.62,
+    "population_million": 58.94,
+    "rd_pct_of_gdp": 1.37,
+    "tech_level_score": 56,
+    "political_stability_score": 55
+  },
+  "JM": {
+    "iso_a2": "JM",
+    "iso_a3": "JAM",
+    "name_en": "Jamaica",
+    "name_ko": "자메이카",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Kingston",
+    "coordinates": [
+      17.99,
+      -76.79
+    ],
+    "gdp_usd_trillion": 0.023,
+    "gdp_per_capita_usd": 8003,
+    "gdp_growth_pct": 0.2,
+    "population_million": 2.84,
+    "rd_pct_of_gdp": 0.06,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "JO": {
+    "iso_a2": "JO",
+    "iso_a3": "JOR",
+    "name_en": "Jordan",
+    "name_ko": "요르단",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Upper middle income",
+    "capital": "Amman",
+    "coordinates": [
+      31.95,
+      35.93
+    ],
+    "gdp_usd_trillion": 0.062,
+    "gdp_per_capita_usd": 5348,
+    "gdp_growth_pct": 2.83,
+    "population_million": 11.52,
+    "rd_pct_of_gdp": 0.64,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "JP": {
+    "iso_a2": "JP",
+    "iso_a3": "JPN",
+    "name_en": "Japan",
+    "name_ko": "일본",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Tokyo",
+    "coordinates": [
+      35.67,
+      139.77
+    ],
+    "gdp_usd_trillion": 4.435,
+    "gdp_per_capita_usd": 35951,
+    "gdp_growth_pct": 1.19,
+    "population_million": 123.37,
+    "rd_pct_of_gdp": 3.31,
+    "tech_level_score": 85,
+    "political_stability_score": 55
+  },
+  "KZ": {
+    "iso_a2": "KZ",
+    "iso_a3": "KAZ",
+    "name_en": "Kazakhstan",
+    "name_ko": "카자흐스탄",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Astana",
+    "coordinates": [
+      51.19,
+      71.44
+    ],
+    "gdp_usd_trillion": 0.306,
+    "gdp_per_capita_usd": 14696,
+    "gdp_growth_pct": 6.5,
+    "population_million": 20.84,
+    "rd_pct_of_gdp": 0.16,
+    "tech_level_score": 37,
+    "political_stability_score": 55
+  },
+  "KE": {
+    "iso_a2": "KE",
+    "iso_a3": "KEN",
+    "name_en": "Kenya",
+    "name_ko": "케냐",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Nairobi",
+    "coordinates": [
+      -1.28,
+      36.81
+    ],
+    "gdp_usd_trillion": 0.136,
+    "gdp_per_capita_usd": 2363,
+    "gdp_growth_pct": 4.63,
+    "population_million": 57.53,
+    "rd_pct_of_gdp": 0.84,
+    "tech_level_score": 48,
+    "political_stability_score": 55
+  },
+  "KG": {
+    "iso_a2": "KG",
+    "iso_a3": "KGZ",
+    "name_en": "Kyrgyz Republic",
+    "name_ko": "키르기스 공화국",
+    "region": "Europe & Central Asia",
+    "income_level": "Lower middle income",
+    "capital": "Bishkek",
+    "coordinates": [
+      42.89,
+      74.61
+    ],
+    "gdp_usd_trillion": 0.023,
+    "gdp_per_capita_usd": 3081,
+    "gdp_growth_pct": 11.1,
+    "population_million": 7.34,
+    "rd_pct_of_gdp": 0.05,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "KH": {
+    "iso_a2": "KH",
+    "iso_a3": "KHM",
+    "name_en": "Cambodia",
+    "name_ko": "캄보디아",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Phnom Penh",
+    "coordinates": [
+      11.56,
+      104.87
+    ],
+    "gdp_usd_trillion": 0.051,
+    "gdp_per_capita_usd": 2872,
+    "gdp_growth_pct": 5.35,
+    "population_million": 17.85,
+    "rd_pct_of_gdp": 0.09,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "KI": {
+    "iso_a2": "KI",
+    "iso_a3": "KIR",
+    "name_en": "Kiribati",
+    "name_ko": "키리바시",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Tarawa",
+    "coordinates": [
+      1.33,
+      172.98
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 2804,
+    "gdp_growth_pct": 5.27,
+    "population_million": 0.14,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "KN": {
+    "iso_a2": "KN",
+    "iso_a3": "KNA",
+    "name_en": "St. Kitts and Nevis",
+    "name_ko": "세인트키츠네비스",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Basseterre",
+    "coordinates": [
+      17.3,
+      -62.73
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 25010,
+    "gdp_growth_pct": 2.12,
+    "population_million": 0.05,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "KR": {
+    "iso_a2": "KR",
+    "iso_a3": "KOR",
+    "name_en": "Korea, Rep.",
+    "name_ko": "한국, 대표",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Seoul",
+    "coordinates": [
+      37.53,
+      126.96
+    ],
+    "gdp_usd_trillion": 1.882,
+    "gdp_per_capita_usd": 36408,
+    "gdp_growth_pct": 1.14,
+    "population_million": 51.68,
+    "rd_pct_of_gdp": 4.94,
+    "tech_level_score": 99,
+    "political_stability_score": 55
+  },
+  "KW": {
+    "iso_a2": "KW",
+    "iso_a3": "KWT",
+    "name_en": "Kuwait",
+    "name_ko": "쿠웨이트",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "Kuwait City",
+    "coordinates": [
+      29.37,
+      47.98
+    ],
+    "gdp_usd_trillion": 0.157,
+    "gdp_per_capita_usd": 32312,
+    "gdp_growth_pct": 2.73,
+    "population_million": 4.87,
+    "rd_pct_of_gdp": 0.09,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "LA": {
+    "iso_a2": "LA",
+    "iso_a3": "LAO",
+    "name_en": "Lao PDR",
+    "name_ko": "라오스",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Vientiane",
+    "coordinates": [
+      18.58,
+      102.18
+    ],
+    "gdp_usd_trillion": 0.018,
+    "gdp_per_capita_usd": 2325,
+    "gdp_growth_pct": 4.83,
+    "population_million": 7.87,
+    "rd_pct_of_gdp": 0.04,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "LB": {
+    "iso_a2": "LB",
+    "iso_a3": "LBN",
+    "name_en": "Lebanon",
+    "name_ko": "레바논",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "capital": "Beirut",
+    "coordinates": [
+      33.89,
+      35.51
+    ],
+    "gdp_usd_trillion": 0.037,
+    "gdp_per_capita_usd": 6305,
+    "gdp_growth_pct": 4.22,
+    "population_million": 5.85,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "LR": {
+    "iso_a2": "LR",
+    "iso_a3": "LBR",
+    "name_en": "Liberia",
+    "name_ko": "라이베리아",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Monrovia",
+    "coordinates": [
+      6.3,
+      -10.8
+    ],
+    "gdp_usd_trillion": 0.005,
+    "gdp_per_capita_usd": 910,
+    "gdp_growth_pct": 5.05,
+    "population_million": 5.73,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "LY": {
+    "iso_a2": "LY",
+    "iso_a3": "LBY",
+    "name_en": "Libya",
+    "name_ko": "리비아",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Upper middle income",
+    "capital": "Tripoli",
+    "coordinates": [
+      32.86,
+      13.11
+    ],
+    "gdp_usd_trillion": 0.045,
+    "gdp_per_capita_usd": 5974,
+    "gdp_growth_pct": 15.87,
+    "population_million": 7.46,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "LC": {
+    "iso_a2": "LC",
+    "iso_a3": "LCA",
+    "name_en": "St. Lucia",
+    "name_ko": "세인트 루시아",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Castries",
+    "coordinates": [
+      14.0,
+      -60.98
+    ],
+    "gdp_usd_trillion": 0.003,
+    "gdp_per_capita_usd": 14746,
+    "gdp_growth_pct": -0.57,
+    "population_million": 0.18,
+    "rd_pct_of_gdp": 0.27,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "LI": {
+    "iso_a2": "LI",
+    "iso_a3": "LIE",
+    "name_en": "Liechtenstein",
+    "name_ko": "리히텐슈타인",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Vaduz",
+    "coordinates": [
+      47.14,
+      9.52
+    ],
+    "gdp_usd_trillion": 0.009,
+    "gdp_per_capita_usd": 220162,
+    "gdp_growth_pct": -1.16,
+    "population_million": 0.04,
+    "rd_pct_of_gdp": 6.05,
+    "tech_level_score": 99,
+    "political_stability_score": 55
+  },
+  "LK": {
+    "iso_a2": "LK",
+    "iso_a3": "LKA",
+    "name_en": "Sri Lanka",
+    "name_ko": "스리랑카",
+    "region": "South Asia",
+    "income_level": "Upper middle income",
+    "capital": "Colombo",
+    "coordinates": [
+      6.92,
+      79.85
+    ],
+    "gdp_usd_trillion": 0.109,
+    "gdp_per_capita_usd": 5002,
+    "gdp_growth_pct": 4.95,
+    "population_million": 21.76,
+    "rd_pct_of_gdp": 0.1,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "LS": {
+    "iso_a2": "LS",
+    "iso_a3": "LSO",
+    "name_en": "Lesotho",
+    "name_ko": "레소토",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Maseru",
+    "coordinates": [
+      -29.52,
+      27.72
+    ],
+    "gdp_usd_trillion": 0.003,
+    "gdp_per_capita_usd": 1066,
+    "gdp_growth_pct": 3.87,
+    "population_million": 2.36,
+    "rd_pct_of_gdp": 0.09,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "LT": {
+    "iso_a2": "LT",
+    "iso_a3": "LTU",
+    "name_en": "Lithuania",
+    "name_ko": "리투아니아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Vilnius",
+    "coordinates": [
+      54.69,
+      25.28
+    ],
+    "gdp_usd_trillion": 0.096,
+    "gdp_per_capita_usd": 33289,
+    "gdp_growth_pct": 3.0,
+    "population_million": 2.89,
+    "rd_pct_of_gdp": 1.04,
+    "tech_level_score": 51,
+    "political_stability_score": 55
+  },
+  "LU": {
+    "iso_a2": "LU",
+    "iso_a3": "LUX",
+    "name_en": "Luxembourg",
+    "name_ko": "룩셈부르크",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Luxembourg",
+    "coordinates": [
+      49.61,
+      6.13
+    ],
+    "gdp_usd_trillion": 0.101,
+    "gdp_per_capita_usd": 147360,
+    "gdp_growth_pct": 0.64,
+    "population_million": 0.69,
+    "rd_pct_of_gdp": 1.06,
+    "tech_level_score": 51,
+    "political_stability_score": 55
+  },
+  "LV": {
+    "iso_a2": "LV",
+    "iso_a3": "LVA",
+    "name_en": "Latvia",
+    "name_ko": "라트비아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Riga",
+    "coordinates": [
+      56.95,
+      24.1
+    ],
+    "gdp_usd_trillion": 0.049,
+    "gdp_per_capita_usd": 26623,
+    "gdp_growth_pct": 2.44,
+    "population_million": 1.85,
+    "rd_pct_of_gdp": 0.82,
+    "tech_level_score": 47,
+    "political_stability_score": 55
+  },
+  "MO": {
+    "iso_a2": "MO",
+    "iso_a3": "MAC",
+    "name_en": "Macao SAR, China",
+    "name_ko": "마카오 특별행정구, 중국",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "-",
+    "coordinates": [
+      22.17,
+      113.55
+    ],
+    "gdp_usd_trillion": 0.052,
+    "gdp_per_capita_usd": 75289,
+    "gdp_growth_pct": 3.92,
+    "population_million": 0.69,
+    "rd_pct_of_gdp": 0.32,
+    "tech_level_score": 40,
+    "political_stability_score": 55
+  },
+  "MF": {
+    "iso_a2": "MF",
+    "iso_a3": "MAF",
+    "name_en": "St. Martin (French part)",
+    "name_ko": "세인트 마틴(프랑스어 부분)",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Marigot",
+    "coordinates": [
+      0.0,
+      0.0
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 21668,
+    "gdp_growth_pct": 4.9,
+    "population_million": 0.02,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "MA": {
+    "iso_a2": "MA",
+    "iso_a3": "MAR",
+    "name_en": "Morocco",
+    "name_ko": "모로코",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "capital": "Rabat",
+    "coordinates": [
+      33.99,
+      -6.87
+    ],
+    "gdp_usd_trillion": 0.184,
+    "gdp_per_capita_usd": 4713,
+    "gdp_growth_pct": 4.86,
+    "population_million": 38.43,
+    "rd_pct_of_gdp": 0.66,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "MC": {
+    "iso_a2": "MC",
+    "iso_a3": "MCO",
+    "name_en": "Monaco",
+    "name_ko": "모나코",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Monaco",
+    "coordinates": [
+      43.73,
+      7.42
+    ],
+    "gdp_usd_trillion": 0.012,
+    "gdp_per_capita_usd": 312317,
+    "gdp_growth_pct": 1.75,
+    "population_million": 0.04,
+    "rd_pct_of_gdp": 0.04,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "MD": {
+    "iso_a2": "MD",
+    "iso_a3": "MDA",
+    "name_en": "Moldova",
+    "name_ko": "몰도바",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Chisinau",
+    "coordinates": [
+      47.02,
+      28.85
+    ],
+    "gdp_usd_trillion": 0.02,
+    "gdp_per_capita_usd": 8562,
+    "gdp_growth_pct": 2.42,
+    "population_million": 2.38,
+    "rd_pct_of_gdp": 0.23,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "MG": {
+    "iso_a2": "MG",
+    "iso_a3": "MDG",
+    "name_en": "Madagascar",
+    "name_ko": "마다가스카르",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Antananarivo",
+    "coordinates": [
+      -20.47,
+      45.72
+    ],
+    "gdp_usd_trillion": 0.019,
+    "gdp_per_capita_usd": 595,
+    "gdp_growth_pct": 3.0,
+    "population_million": 32.74,
+    "rd_pct_of_gdp": 0.01,
+    "tech_level_score": 35,
+    "political_stability_score": 55
+  },
+  "MV": {
+    "iso_a2": "MV",
+    "iso_a3": "MDV",
+    "name_en": "Maldives",
+    "name_ko": "몰디브",
+    "region": "South Asia",
+    "income_level": "Upper middle income",
+    "capital": "Male",
+    "coordinates": [
+      4.17,
+      73.51
+    ],
+    "gdp_usd_trillion": 0.008,
+    "gdp_per_capita_usd": 14617,
+    "gdp_growth_pct": 6.32,
+    "population_million": 0.53,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "MX": {
+    "iso_a2": "MX",
+    "iso_a3": "MEX",
+    "name_en": "Mexico",
+    "name_ko": "멕시코",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Mexico City",
+    "coordinates": [
+      19.43,
+      -99.13
+    ],
+    "gdp_usd_trillion": 1.835,
+    "gdp_per_capita_usd": 13907,
+    "gdp_growth_pct": 0.5,
+    "population_million": 131.95,
+    "rd_pct_of_gdp": 0.26,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "MH": {
+    "iso_a2": "MH",
+    "iso_a3": "MHL",
+    "name_en": "Marshall Islands",
+    "name_ko": "마샬 군도",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Majuro",
+    "coordinates": [
+      7.11,
+      171.13
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 8356,
+    "gdp_growth_pct": 1.81,
+    "population_million": 0.04,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "MK": {
+    "iso_a2": "MK",
+    "iso_a3": "MKD",
+    "name_en": "North Macedonia",
+    "name_ko": "북마케도니아",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Skopje",
+    "coordinates": [
+      42.0,
+      21.44
+    ],
+    "gdp_usd_trillion": 0.02,
+    "gdp_per_capita_usd": 11108,
+    "gdp_growth_pct": 3.85,
+    "population_million": 1.82,
+    "rd_pct_of_gdp": 0.37,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "ML": {
+    "iso_a2": "ML",
+    "iso_a3": "MLI",
+    "name_en": "Mali",
+    "name_ko": "말리",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Bamako",
+    "coordinates": [
+      13.57,
+      -7.5
+    ],
+    "gdp_usd_trillion": 0.03,
+    "gdp_per_capita_usd": 1196,
+    "gdp_growth_pct": 5.6,
+    "population_million": 25.2,
+    "rd_pct_of_gdp": 0.15,
+    "tech_level_score": 37,
+    "political_stability_score": 55
+  },
+  "MT": {
+    "iso_a2": "MT",
+    "iso_a3": "MLT",
+    "name_en": "Malta",
+    "name_ko": "몰타",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "Valletta",
+    "coordinates": [
+      35.9,
+      14.52
+    ],
+    "gdp_usd_trillion": 0.028,
+    "gdp_per_capita_usd": 47998,
+    "gdp_growth_pct": 4.72,
+    "population_million": 0.58,
+    "rd_pct_of_gdp": 0.64,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "MM": {
+    "iso_a2": "MM",
+    "iso_a3": "MMR",
+    "name_en": "Myanmar",
+    "name_ko": "미얀마",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Naypyidaw",
+    "coordinates": [
+      21.91,
+      95.96
+    ],
+    "gdp_usd_trillion": 0.085,
+    "gdp_per_capita_usd": 1541,
+    "gdp_growth_pct": -2.01,
+    "population_million": 54.85,
+    "rd_pct_of_gdp": 0.02,
+    "tech_level_score": 35,
+    "political_stability_score": 55
+  },
+  "ME": {
+    "iso_a2": "ME",
+    "iso_a3": "MNE",
+    "name_en": "Montenegro",
+    "name_ko": "몬테네그로",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Podgorica",
+    "coordinates": [
+      42.46,
+      19.26
+    ],
+    "gdp_usd_trillion": 0.009,
+    "gdp_per_capita_usd": 14995,
+    "gdp_growth_pct": 3.33,
+    "population_million": 0.62,
+    "rd_pct_of_gdp": 0.37,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "MN": {
+    "iso_a2": "MN",
+    "iso_a3": "MNG",
+    "name_en": "Mongolia",
+    "name_ko": "몽골",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Ulaanbaatar",
+    "coordinates": [
+      47.91,
+      106.94
+    ],
+    "gdp_usd_trillion": 0.025,
+    "gdp_per_capita_usd": 7101,
+    "gdp_growth_pct": 6.84,
+    "population_million": 3.57,
+    "rd_pct_of_gdp": 0.08,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "MP": {
+    "iso_a2": "MP",
+    "iso_a3": "MNP",
+    "name_en": "Northern Mariana Islands",
+    "name_ko": "북마리아나 제도",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Saipan",
+    "coordinates": [
+      15.19,
+      145.76
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 23786,
+    "gdp_growth_pct": 16.64,
+    "population_million": 0.04,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "MZ": {
+    "iso_a2": "MZ",
+    "iso_a3": "MOZ",
+    "name_en": "Mozambique",
+    "name_ko": "모잠비크",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Maputo",
+    "coordinates": [
+      -25.97,
+      32.57
+    ],
+    "gdp_usd_trillion": 0.024,
+    "gdp_per_capita_usd": 661,
+    "gdp_growth_pct": -0.17,
+    "population_million": 35.63,
+    "rd_pct_of_gdp": 0.31,
+    "tech_level_score": 40,
+    "political_stability_score": 55
+  },
+  "MR": {
+    "iso_a2": "MR",
+    "iso_a3": "MRT",
+    "name_en": "Mauritania",
+    "name_ko": "모리타니",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Nouakchott",
+    "coordinates": [
+      18.24,
+      -15.98
+    ],
+    "gdp_usd_trillion": 0.012,
+    "gdp_per_capita_usd": 2325,
+    "gdp_growth_pct": 3.56,
+    "population_million": 5.32,
+    "rd_pct_of_gdp": 0.01,
+    "tech_level_score": 35,
+    "political_stability_score": 55
+  },
+  "MU": {
+    "iso_a2": "MU",
+    "iso_a3": "MUS",
+    "name_en": "Mauritius",
+    "name_ko": "모리셔스",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Upper middle income",
+    "capital": "Port Louis",
+    "coordinates": [
+      -20.16,
+      57.5
+    ],
+    "gdp_usd_trillion": 0.018,
+    "gdp_per_capita_usd": 14164,
+    "gdp_growth_pct": 3.51,
+    "population_million": 1.24,
+    "rd_pct_of_gdp": 0.24,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "MW": {
+    "iso_a2": "MW",
+    "iso_a3": "MWI",
+    "name_en": "Malawi",
+    "name_ko": "말라위",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Lilongwe",
+    "coordinates": [
+      -13.99,
+      33.77
+    ],
+    "gdp_usd_trillion": 0.014,
+    "gdp_per_capita_usd": 636,
+    "gdp_growth_pct": 2.46,
+    "population_million": 22.22,
+    "rd_pct_of_gdp": 0.18,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "MY": {
+    "iso_a2": "MY",
+    "iso_a3": "MYS",
+    "name_en": "Malaysia",
+    "name_ko": "말레이시아",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Kuala Lumpur",
+    "coordinates": [
+      3.12,
+      101.68
+    ],
+    "gdp_usd_trillion": 0.473,
+    "gdp_per_capita_usd": 13139,
+    "gdp_growth_pct": 5.15,
+    "population_million": 35.98,
+    "rd_pct_of_gdp": 1.01,
+    "tech_level_score": 50,
+    "political_stability_score": 55
+  },
+  "NA": {
+    "iso_a2": "NA",
+    "iso_a3": "NAM",
+    "name_en": "Namibia",
+    "name_ko": "나미비아",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Windhoek",
+    "coordinates": [
+      -22.56,
+      17.09
+    ],
+    "gdp_usd_trillion": 0.015,
+    "gdp_per_capita_usd": 4876,
+    "gdp_growth_pct": 1.73,
+    "population_million": 3.09,
+    "rd_pct_of_gdp": 0.65,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "NC": {
+    "iso_a2": "NC",
+    "iso_a3": "NCL",
+    "name_en": "New Caledonia",
+    "name_ko": "뉴칼레도니아",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Noum'ea",
+    "coordinates": [
+      -22.27,
+      166.46
+    ],
+    "gdp_usd_trillion": 0.009,
+    "gdp_per_capita_usd": 29266,
+    "gdp_growth_pct": 0.7,
+    "population_million": 0.3,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "NE": {
+    "iso_a2": "NE",
+    "iso_a3": "NER",
+    "name_en": "Niger",
+    "name_ko": "니제르",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Niamey",
+    "coordinates": [
+      13.51,
+      2.11
+    ],
+    "gdp_usd_trillion": 0.021,
+    "gdp_per_capita_usd": 760,
+    "gdp_growth_pct": 6.89,
+    "population_million": 27.92,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "NG": {
+    "iso_a2": "NG",
+    "iso_a3": "NGA",
+    "name_en": "Nigeria",
+    "name_ko": "나이지리아",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Abuja",
+    "coordinates": [
+      9.06,
+      7.49
+    ],
+    "gdp_usd_trillion": 0.291,
+    "gdp_per_capita_usd": 1224,
+    "gdp_growth_pct": 4.01,
+    "population_million": 237.53,
+    "rd_pct_of_gdp": 0.2,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "NI": {
+    "iso_a2": "NI",
+    "iso_a3": "NIC",
+    "name_en": "Nicaragua",
+    "name_ko": "니카라과",
+    "region": "Latin America & Caribbean",
+    "income_level": "Lower middle income",
+    "capital": "Managua",
+    "coordinates": [
+      12.15,
+      -86.27
+    ],
+    "gdp_usd_trillion": 0.022,
+    "gdp_per_capita_usd": 3173,
+    "gdp_growth_pct": 4.92,
+    "population_million": 7.01,
+    "rd_pct_of_gdp": 0.11,
+    "tech_level_score": 37,
+    "political_stability_score": 55
+  },
+  "NL": {
+    "iso_a2": "NL",
+    "iso_a3": "NLD",
+    "name_en": "Netherlands",
+    "name_ko": "네덜란드",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Amsterdam",
+    "coordinates": [
+      52.37,
+      4.89
+    ],
+    "gdp_usd_trillion": 1.323,
+    "gdp_per_capita_usd": 73131,
+    "gdp_growth_pct": 1.56,
+    "population_million": 18.09,
+    "rd_pct_of_gdp": 2.3,
+    "tech_level_score": 70,
+    "political_stability_score": 55
+  },
+  "NO": {
+    "iso_a2": "NO",
+    "iso_a3": "NOR",
+    "name_en": "Norway",
+    "name_ko": "노르웨이",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Oslo",
+    "coordinates": [
+      59.91,
+      10.74
+    ],
+    "gdp_usd_trillion": 0.531,
+    "gdp_per_capita_usd": 94594,
+    "gdp_growth_pct": 1.09,
+    "population_million": 5.61,
+    "rd_pct_of_gdp": 1.78,
+    "tech_level_score": 62,
+    "political_stability_score": 55
+  },
+  "NP": {
+    "iso_a2": "NP",
+    "iso_a3": "NPL",
+    "name_en": "Nepal",
+    "name_ko": "네팔",
+    "region": "South Asia",
+    "income_level": "Lower middle income",
+    "capital": "Kathmandu",
+    "coordinates": [
+      27.69,
+      85.32
+    ],
+    "gdp_usd_trillion": 0.045,
+    "gdp_per_capita_usd": 1536,
+    "gdp_growth_pct": 4.43,
+    "population_million": 29.62,
+    "rd_pct_of_gdp": 0.3,
+    "tech_level_score": 40,
+    "political_stability_score": 55
+  },
+  "NR": {
+    "iso_a2": "NR",
+    "iso_a3": "NRU",
+    "name_en": "Naoero",
+    "name_ko": "나오에로",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Yaren District",
+    "coordinates": [
+      -0.55,
+      166.92
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 14640,
+    "gdp_growth_pct": 2.14,
+    "population_million": 0.01,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "NZ": {
+    "iso_a2": "NZ",
+    "iso_a3": "NZL",
+    "name_en": "New Zealand",
+    "name_ko": "뉴질랜드",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Wellington",
+    "coordinates": [
+      -41.29,
+      174.78
+    ],
+    "gdp_usd_trillion": 0.264,
+    "gdp_per_capita_usd": 49591,
+    "gdp_growth_pct": 0.46,
+    "population_million": 5.32,
+    "rd_pct_of_gdp": 1.54,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "OM": {
+    "iso_a2": "OM",
+    "iso_a3": "OMN",
+    "name_en": "Oman",
+    "name_ko": "오만",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "Muscat",
+    "coordinates": [
+      23.61,
+      58.59
+    ],
+    "gdp_usd_trillion": 0.11,
+    "gdp_per_capita_usd": 19970,
+    "gdp_growth_pct": 2.32,
+    "population_million": 5.49,
+    "rd_pct_of_gdp": 0.39,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "PK": {
+    "iso_a2": "PK",
+    "iso_a3": "PAK",
+    "name_en": "Pakistan",
+    "name_ko": "파키스탄",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "capital": "Islamabad",
+    "coordinates": [
+      30.52,
+      72.8
+    ],
+    "gdp_usd_trillion": 0.409,
+    "gdp_per_capita_usd": 1601,
+    "gdp_growth_pct": 3.74,
+    "population_million": 255.22,
+    "rd_pct_of_gdp": 0.17,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "PA": {
+    "iso_a2": "PA",
+    "iso_a3": "PAN",
+    "name_en": "Panama",
+    "name_ko": "파나마",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Panama City",
+    "coordinates": [
+      8.99,
+      -79.52
+    ],
+    "gdp_usd_trillion": 0.091,
+    "gdp_per_capita_usd": 19841,
+    "gdp_growth_pct": 4.37,
+    "population_million": 4.57,
+    "rd_pct_of_gdp": 0.2,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "PE": {
+    "iso_a2": "PE",
+    "iso_a3": "PER",
+    "name_en": "Peru",
+    "name_ko": "페루",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Lima",
+    "coordinates": [
+      -12.09,
+      -77.05
+    ],
+    "gdp_usd_trillion": 0.335,
+    "gdp_per_capita_usd": 9684,
+    "gdp_growth_pct": 3.43,
+    "population_million": 34.58,
+    "rd_pct_of_gdp": 0.18,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "PH": {
+    "iso_a2": "PH",
+    "iso_a3": "PHL",
+    "name_en": "Philippines",
+    "name_ko": "필리핀",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Manila",
+    "coordinates": [
+      14.55,
+      121.03
+    ],
+    "gdp_usd_trillion": 0.487,
+    "gdp_per_capita_usd": 4171,
+    "gdp_growth_pct": 4.4,
+    "population_million": 116.79,
+    "rd_pct_of_gdp": 0.19,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "PW": {
+    "iso_a2": "PW",
+    "iso_a3": "PLW",
+    "name_en": "Palau",
+    "name_ko": "팔라우",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Koror",
+    "coordinates": [
+      7.34,
+      134.48
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 19910,
+    "gdp_growth_pct": 5.96,
+    "population_million": 0.02,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "PG": {
+    "iso_a2": "PG",
+    "iso_a3": "PNG",
+    "name_en": "Papua New Guinea",
+    "name_ko": "파푸아뉴기니",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Port Moresby",
+    "coordinates": [
+      -9.47,
+      147.19
+    ],
+    "gdp_usd_trillion": 0.033,
+    "gdp_per_capita_usd": 3076,
+    "gdp_growth_pct": 6.21,
+    "population_million": 10.76,
+    "rd_pct_of_gdp": 0.03,
+    "tech_level_score": 35,
+    "political_stability_score": 55
+  },
+  "PL": {
+    "iso_a2": "PL",
+    "iso_a3": "POL",
+    "name_en": "Poland",
+    "name_ko": "폴란드",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Warsaw",
+    "coordinates": [
+      52.26,
+      21.02
+    ],
+    "gdp_usd_trillion": 1.041,
+    "gdp_per_capita_usd": 28592,
+    "gdp_growth_pct": 3.83,
+    "population_million": 36.42,
+    "rd_pct_of_gdp": 1.56,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "PR": {
+    "iso_a2": "PR",
+    "iso_a3": "PRI",
+    "name_en": "Puerto Rico (US)",
+    "name_ko": "푸에르토리코(미국)",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "San Juan",
+    "coordinates": [
+      18.23,
+      -66.0
+    ],
+    "gdp_usd_trillion": 0.129,
+    "gdp_per_capita_usd": 40620,
+    "gdp_growth_pct": 0.32,
+    "population_million": 3.18,
+    "rd_pct_of_gdp": 0.43,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "KP": {
+    "iso_a2": "KP",
+    "iso_a3": "PRK",
+    "name_en": "Korea, Dem. People's Rep.",
+    "name_ko": "한국, 민주당. 인민대표",
+    "region": "East Asia & Pacific",
+    "income_level": "Low income",
+    "capital": "Pyongyang",
+    "coordinates": [
+      39.03,
+      125.75
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 0,
+    "gdp_growth_pct": 0.0,
+    "population_million": 26.57,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "PT": {
+    "iso_a2": "PT",
+    "iso_a3": "PRT",
+    "name_en": "Portugal",
+    "name_ko": "포르투갈",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Lisbon",
+    "coordinates": [
+      38.71,
+      -9.14
+    ],
+    "gdp_usd_trillion": 0.349,
+    "gdp_per_capita_usd": 30568,
+    "gdp_growth_pct": 1.88,
+    "population_million": 11.41,
+    "rd_pct_of_gdp": 1.68,
+    "tech_level_score": 60,
+    "political_stability_score": 55
+  },
+  "PY": {
+    "iso_a2": "PY",
+    "iso_a3": "PRY",
+    "name_en": "Paraguay",
+    "name_ko": "파라과이",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Asuncion",
+    "coordinates": [
+      -25.3,
+      -57.64
+    ],
+    "gdp_usd_trillion": 0.049,
+    "gdp_per_capita_usd": 7027,
+    "gdp_growth_pct": 6.64,
+    "population_million": 7.01,
+    "rd_pct_of_gdp": 0.14,
+    "tech_level_score": 37,
+    "political_stability_score": 55
+  },
+  "PS": {
+    "iso_a2": "PS",
+    "iso_a3": "PSE",
+    "name_en": "West Bank and Gaza",
+    "name_ko": "서안지구와 가자지구",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "capital": "-",
+    "coordinates": [
+      0.0,
+      0.0
+    ],
+    "gdp_usd_trillion": 0.017,
+    "gdp_per_capita_usd": 3171,
+    "gdp_growth_pct": 4.34,
+    "population_million": 5.41,
+    "rd_pct_of_gdp": 0.45,
+    "tech_level_score": 42,
+    "political_stability_score": 55
+  },
+  "PF": {
+    "iso_a2": "PF",
+    "iso_a3": "PYF",
+    "name_en": "French Polynesia",
+    "name_ko": "프랑스령 폴리네시아",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Papeete",
+    "coordinates": [
+      -17.54,
+      -149.57
+    ],
+    "gdp_usd_trillion": 0.007,
+    "gdp_per_capita_usd": 24389,
+    "gdp_growth_pct": 1.2,
+    "population_million": 0.28,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "QA": {
+    "iso_a2": "QA",
+    "iso_a3": "QAT",
+    "name_en": "Qatar",
+    "name_ko": "카타르",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "Doha",
+    "coordinates": [
+      25.29,
+      51.51
+    ],
+    "gdp_usd_trillion": 0.216,
+    "gdp_per_capita_usd": 75019,
+    "gdp_growth_pct": 1.87,
+    "population_million": 2.87,
+    "rd_pct_of_gdp": 0.68,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "RO": {
+    "iso_a2": "RO",
+    "iso_a3": "ROU",
+    "name_en": "Romania",
+    "name_ko": "루마니아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Bucharest",
+    "coordinates": [
+      44.45,
+      26.1
+    ],
+    "gdp_usd_trillion": 0.432,
+    "gdp_per_capita_usd": 22671,
+    "gdp_growth_pct": 0.76,
+    "population_million": 19.04,
+    "rd_pct_of_gdp": 0.52,
+    "tech_level_score": 43,
+    "political_stability_score": 55
+  },
+  "RU": {
+    "iso_a2": "RU",
+    "iso_a3": "RUS",
+    "name_en": "Russian Federation",
+    "name_ko": "러시아 연방",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Moscow",
+    "coordinates": [
+      55.76,
+      37.62
+    ],
+    "gdp_usd_trillion": 2.561,
+    "gdp_per_capita_usd": 17547,
+    "gdp_growth_pct": 1.0,
+    "population_million": 143.51,
+    "rd_pct_of_gdp": 0.93,
+    "tech_level_score": 49,
+    "political_stability_score": 55
+  },
+  "RW": {
+    "iso_a2": "RW",
+    "iso_a3": "RWA",
+    "name_en": "Rwanda",
+    "name_ko": "르완다",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Kigali",
+    "coordinates": [
+      -1.95,
+      30.06
+    ],
+    "gdp_usd_trillion": 0.016,
+    "gdp_per_capita_usd": 1124,
+    "gdp_growth_pct": 9.38,
+    "population_million": 14.57,
+    "rd_pct_of_gdp": 0.76,
+    "tech_level_score": 46,
+    "political_stability_score": 55
+  },
+  "SA": {
+    "iso_a2": "SA",
+    "iso_a3": "SAU",
+    "name_en": "Saudi Arabia",
+    "name_ko": "사우디아라비아",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "High income",
+    "capital": "Riyadh",
+    "coordinates": [
+      24.67,
+      46.7
+    ],
+    "gdp_usd_trillion": 1.274,
+    "gdp_per_capita_usd": 34445,
+    "gdp_growth_pct": 4.59,
+    "population_million": 36.97,
+    "rd_pct_of_gdp": 0.63,
+    "tech_level_score": 44,
+    "political_stability_score": 55
+  },
+  "SD": {
+    "iso_a2": "SD",
+    "iso_a3": "SDN",
+    "name_en": "Sudan",
+    "name_ko": "수단",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Khartoum",
+    "coordinates": [
+      15.59,
+      32.54
+    ],
+    "gdp_usd_trillion": 0.06,
+    "gdp_per_capita_usd": 1165,
+    "gdp_growth_pct": 3.06,
+    "population_million": 51.66,
+    "rd_pct_of_gdp": 0.23,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "SN": {
+    "iso_a2": "SN",
+    "iso_a3": "SEN",
+    "name_en": "Senegal",
+    "name_ko": "세네갈",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Dakar",
+    "coordinates": [
+      14.72,
+      -17.47
+    ],
+    "gdp_usd_trillion": 0.042,
+    "gdp_per_capita_usd": 2244,
+    "gdp_growth_pct": 6.47,
+    "population_million": 18.93,
+    "rd_pct_of_gdp": 0.58,
+    "tech_level_score": 44,
+    "political_stability_score": 55
+  },
+  "SG": {
+    "iso_a2": "SG",
+    "iso_a3": "SGP",
+    "name_en": "Singapore",
+    "name_ko": "싱가포르",
+    "region": "East Asia & Pacific",
+    "income_level": "High income",
+    "capital": "Singapore",
+    "coordinates": [
+      1.29,
+      103.85
+    ],
+    "gdp_usd_trillion": 0.604,
+    "gdp_per_capita_usd": 98814,
+    "gdp_growth_pct": 5.03,
+    "population_million": 6.11,
+    "rd_pct_of_gdp": 1.79,
+    "tech_level_score": 62,
+    "political_stability_score": 55
+  },
+  "SB": {
+    "iso_a2": "SB",
+    "iso_a3": "SLB",
+    "name_en": "Solomon Islands",
+    "name_ko": "솔로몬 제도",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Honiara",
+    "coordinates": [
+      -9.43,
+      159.95
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 2086,
+    "gdp_growth_pct": 3.62,
+    "population_million": 0.84,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "SL": {
+    "iso_a2": "SL",
+    "iso_a3": "SLE",
+    "name_en": "Sierra Leone",
+    "name_ko": "시에라리온",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Freetown",
+    "coordinates": [
+      8.48,
+      -13.21
+    ],
+    "gdp_usd_trillion": 0.007,
+    "gdp_per_capita_usd": 846,
+    "gdp_growth_pct": 4.61,
+    "population_million": 8.82,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "SV": {
+    "iso_a2": "SV",
+    "iso_a3": "SLV",
+    "name_en": "El Salvador",
+    "name_ko": "엘살바도르",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "San Salvador",
+    "coordinates": [
+      13.7,
+      -89.21
+    ],
+    "gdp_usd_trillion": 0.037,
+    "gdp_per_capita_usd": 5767,
+    "gdp_growth_pct": 3.91,
+    "population_million": 6.37,
+    "rd_pct_of_gdp": 0.1,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "SM": {
+    "iso_a2": "SM",
+    "iso_a3": "SMR",
+    "name_en": "San Marino",
+    "name_ko": "산마리노",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "San Marino",
+    "coordinates": [
+      43.93,
+      12.45
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 59871,
+    "gdp_growth_pct": 0.4,
+    "population_million": 0.03,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "SO": {
+    "iso_a2": "SO",
+    "iso_a3": "SOM",
+    "name_en": "Somalia, Fed. Rep.",
+    "name_ko": "소말리아, 연준 대표",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Mogadishu",
+    "coordinates": [
+      2.08,
+      45.33
+    ],
+    "gdp_usd_trillion": 0.013,
+    "gdp_per_capita_usd": 673,
+    "gdp_growth_pct": 3.08,
+    "population_million": 19.65,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "RS": {
+    "iso_a2": "RS",
+    "iso_a3": "SRB",
+    "name_en": "Serbia",
+    "name_ko": "세르비아",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Belgrade",
+    "coordinates": [
+      44.8,
+      20.47
+    ],
+    "gdp_usd_trillion": 0.102,
+    "gdp_per_capita_usd": 15504,
+    "gdp_growth_pct": 2.15,
+    "population_million": 6.55,
+    "rd_pct_of_gdp": 0.91,
+    "tech_level_score": 49,
+    "political_stability_score": 55
+  },
+  "SS": {
+    "iso_a2": "SS",
+    "iso_a3": "SSD",
+    "name_en": "South Sudan",
+    "name_ko": "남수단",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Juba",
+    "coordinates": [
+      4.85,
+      31.6
+    ],
+    "gdp_usd_trillion": 0.012,
+    "gdp_per_capita_usd": 1080,
+    "gdp_growth_pct": -10.79,
+    "population_million": 12.19,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "ST": {
+    "iso_a2": "ST",
+    "iso_a3": "STP",
+    "name_en": "Sao Tome and Principe",
+    "name_ko": "상투메 프린시페",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Sao Tome",
+    "coordinates": [
+      0.21,
+      6.61
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 4044,
+    "gdp_growth_pct": 1.03,
+    "population_million": 0.24,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "SR": {
+    "iso_a2": "SR",
+    "iso_a3": "SUR",
+    "name_en": "Suriname",
+    "name_ko": "수리남",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Paramaribo",
+    "coordinates": [
+      5.82,
+      -55.17
+    ],
+    "gdp_usd_trillion": 0.005,
+    "gdp_per_capita_usd": 7416,
+    "gdp_growth_pct": 4.01,
+    "population_million": 0.64,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "SK": {
+    "iso_a2": "SK",
+    "iso_a3": "SVK",
+    "name_en": "Slovak Republic",
+    "name_ko": "슬로바키아 공화국",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Bratislava",
+    "coordinates": [
+      48.15,
+      17.11
+    ],
+    "gdp_usd_trillion": 0.155,
+    "gdp_per_capita_usd": 28540,
+    "gdp_growth_pct": 0.81,
+    "population_million": 5.41,
+    "rd_pct_of_gdp": 1.04,
+    "tech_level_score": 51,
+    "political_stability_score": 55
+  },
+  "SI": {
+    "iso_a2": "SI",
+    "iso_a3": "SVN",
+    "name_en": "Slovenia",
+    "name_ko": "슬로베니아",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Ljubljana",
+    "coordinates": [
+      46.05,
+      14.5
+    ],
+    "gdp_usd_trillion": 0.08,
+    "gdp_per_capita_usd": 37704,
+    "gdp_growth_pct": 1.54,
+    "population_million": 2.13,
+    "rd_pct_of_gdp": 2.13,
+    "tech_level_score": 67,
+    "political_stability_score": 55
+  },
+  "SE": {
+    "iso_a2": "SE",
+    "iso_a3": "SWE",
+    "name_en": "Sweden",
+    "name_ko": "스웨덴",
+    "region": "Europe & Central Asia",
+    "income_level": "High income",
+    "capital": "Stockholm",
+    "coordinates": [
+      59.33,
+      18.06
+    ],
+    "gdp_usd_trillion": 0.677,
+    "gdp_per_capita_usd": 63845,
+    "gdp_growth_pct": 1.4,
+    "population_million": 10.6,
+    "rd_pct_of_gdp": 3.64,
+    "tech_level_score": 90,
+    "political_stability_score": 55
+  },
+  "SZ": {
+    "iso_a2": "SZ",
+    "iso_a3": "SWZ",
+    "name_en": "Eswatini",
+    "name_ko": "에스와티니",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Mbabane",
+    "coordinates": [
+      -26.52,
+      31.47
+    ],
+    "gdp_usd_trillion": 0.005,
+    "gdp_per_capita_usd": 4300,
+    "gdp_growth_pct": 4.84,
+    "population_million": 1.26,
+    "rd_pct_of_gdp": 0.28,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "SX": {
+    "iso_a2": "SX",
+    "iso_a3": "SXM",
+    "name_en": "Sint Maarten (Dutch part)",
+    "name_ko": "신트마르턴(네덜란드 지역)",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Philipsburg",
+    "coordinates": [
+      0.0,
+      0.0
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 43142,
+    "gdp_growth_pct": 3.5,
+    "population_million": 0.04,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "SC": {
+    "iso_a2": "SC",
+    "iso_a3": "SYC",
+    "name_en": "Seychelles",
+    "name_ko": "세이셸",
+    "region": "Sub-Saharan Africa",
+    "income_level": "High income",
+    "capital": "Victoria",
+    "coordinates": [
+      -4.63,
+      55.45
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 19449,
+    "gdp_growth_pct": 5.8,
+    "population_million": 0.12,
+    "rd_pct_of_gdp": 0.2,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "SY": {
+    "iso_a2": "SY",
+    "iso_a3": "SYR",
+    "name_en": "Syrian Arab Republic",
+    "name_ko": "시리아 아랍 공화국",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Low income",
+    "capital": "Damascus",
+    "coordinates": [
+      33.51,
+      36.31
+    ],
+    "gdp_usd_trillion": 0.024,
+    "gdp_per_capita_usd": 1057,
+    "gdp_growth_pct": -0.2,
+    "population_million": 25.73,
+    "rd_pct_of_gdp": 0.04,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "TC": {
+    "iso_a2": "TC",
+    "iso_a3": "TCA",
+    "name_en": "Turks and Caicos Islands",
+    "name_ko": "터크스 케이커스 제도",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Grand Turk",
+    "coordinates": [
+      21.46,
+      -71.14
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 39257,
+    "gdp_growth_pct": 4.4,
+    "population_million": 0.05,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "TD": {
+    "iso_a2": "TD",
+    "iso_a3": "TCD",
+    "name_en": "Chad",
+    "name_ko": "차드",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "N'Djamena",
+    "coordinates": [
+      12.1,
+      15.04
+    ],
+    "gdp_usd_trillion": 0.021,
+    "gdp_per_capita_usd": 1022,
+    "gdp_growth_pct": 5.91,
+    "population_million": 21.0,
+    "rd_pct_of_gdp": 0.23,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "TG": {
+    "iso_a2": "TG",
+    "iso_a3": "TGO",
+    "name_en": "Togo",
+    "name_ko": "토고",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Lome",
+    "coordinates": [
+      6.12,
+      1.23
+    ],
+    "gdp_usd_trillion": 0.012,
+    "gdp_per_capita_usd": 1384,
+    "gdp_growth_pct": 6.31,
+    "population_million": 8.59,
+    "rd_pct_of_gdp": 0.2,
+    "tech_level_score": 38,
+    "political_stability_score": 55
+  },
+  "TH": {
+    "iso_a2": "TH",
+    "iso_a3": "THA",
+    "name_en": "Thailand",
+    "name_ko": "태국",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Bangkok",
+    "coordinates": [
+      13.73,
+      100.52
+    ],
+    "gdp_usd_trillion": 0.577,
+    "gdp_per_capita_usd": 8056,
+    "gdp_growth_pct": 2.44,
+    "population_million": 71.62,
+    "rd_pct_of_gdp": 0.93,
+    "tech_level_score": 49,
+    "political_stability_score": 55
+  },
+  "TJ": {
+    "iso_a2": "TJ",
+    "iso_a3": "TJK",
+    "name_en": "Tajikistan",
+    "name_ko": "타지키스탄",
+    "region": "Europe & Central Asia",
+    "income_level": "Lower middle income",
+    "capital": "Dushanbe",
+    "coordinates": [
+      38.59,
+      68.79
+    ],
+    "gdp_usd_trillion": 0.018,
+    "gdp_per_capita_usd": 1637,
+    "gdp_growth_pct": 8.4,
+    "population_million": 10.79,
+    "rd_pct_of_gdp": 0.09,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "TM": {
+    "iso_a2": "TM",
+    "iso_a3": "TKM",
+    "name_en": "Turkmenistan",
+    "name_ko": "투르크메니스탄",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Ashgabat",
+    "coordinates": [
+      37.95,
+      58.38
+    ],
+    "gdp_usd_trillion": 0.05,
+    "gdp_per_capita_usd": 6540,
+    "gdp_growth_pct": 6.3,
+    "population_million": 7.62,
+    "rd_pct_of_gdp": 0.09,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "TL": {
+    "iso_a2": "TL",
+    "iso_a3": "TLS",
+    "name_en": "Timor-Leste",
+    "name_ko": "동티모르",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Dili",
+    "coordinates": [
+      -8.57,
+      125.57
+    ],
+    "gdp_usd_trillion": 0.002,
+    "gdp_per_capita_usd": 1410,
+    "gdp_growth_pct": 6.92,
+    "population_million": 1.42,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "TO": {
+    "iso_a2": "TO",
+    "iso_a3": "TON",
+    "name_en": "Tonga",
+    "name_ko": "통가",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Nuku'alofa",
+    "coordinates": [
+      -21.14,
+      -175.22
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 6593,
+    "gdp_growth_pct": 4.41,
+    "population_million": 0.1,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "TT": {
+    "iso_a2": "TT",
+    "iso_a3": "TTO",
+    "name_en": "Trinidad and Tobago",
+    "name_ko": "트리니다드 토바고",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Port-of-Spain",
+    "coordinates": [
+      10.66,
+      -61.48
+    ],
+    "gdp_usd_trillion": 0.026,
+    "gdp_per_capita_usd": 18955,
+    "gdp_growth_pct": -0.49,
+    "population_million": 1.37,
+    "rd_pct_of_gdp": 0.09,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "TN": {
+    "iso_a2": "TN",
+    "iso_a3": "TUN",
+    "name_en": "Tunisia",
+    "name_ko": "튀니지",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Lower middle income",
+    "capital": "Tunis",
+    "coordinates": [
+      36.79,
+      10.21
+    ],
+    "gdp_usd_trillion": 0.057,
+    "gdp_per_capita_usd": 4639,
+    "gdp_growth_pct": 2.49,
+    "population_million": 12.35,
+    "rd_pct_of_gdp": 0.75,
+    "tech_level_score": 46,
+    "political_stability_score": 55
+  },
+  "TR": {
+    "iso_a2": "TR",
+    "iso_a3": "TUR",
+    "name_en": "Turkiye",
+    "name_ko": "투르키예",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Ankara",
+    "coordinates": [
+      39.72,
+      32.36
+    ],
+    "gdp_usd_trillion": 1.603,
+    "gdp_per_capita_usd": 18664,
+    "gdp_growth_pct": 3.74,
+    "population_million": 85.88,
+    "rd_pct_of_gdp": 1.39,
+    "tech_level_score": 56,
+    "political_stability_score": 55
+  },
+  "TV": {
+    "iso_a2": "TV",
+    "iso_a3": "TUV",
+    "name_en": "Tuvalu",
+    "name_ko": "투발루",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Funafuti",
+    "coordinates": [
+      -8.63,
+      179.09
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 7399,
+    "gdp_growth_pct": 5.26,
+    "population_million": 0.01,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "TZ": {
+    "iso_a2": "TZ",
+    "iso_a3": "TZA",
+    "name_en": "Tanzania",
+    "name_ko": "탄자니아",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Dodoma",
+    "coordinates": [
+      -6.17,
+      35.74
+    ],
+    "gdp_usd_trillion": 0.096,
+    "gdp_per_capita_usd": 1319,
+    "gdp_growth_pct": 5.94,
+    "population_million": 70.55,
+    "rd_pct_of_gdp": 0.51,
+    "tech_level_score": 43,
+    "political_stability_score": 55
+  },
+  "UG": {
+    "iso_a2": "UG",
+    "iso_a3": "UGA",
+    "name_en": "Uganda",
+    "name_ko": "우간다",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Low income",
+    "capital": "Kampala",
+    "coordinates": [
+      0.31,
+      32.57
+    ],
+    "gdp_usd_trillion": 0.062,
+    "gdp_per_capita_usd": 1206,
+    "gdp_growth_pct": 6.33,
+    "population_million": 51.38,
+    "rd_pct_of_gdp": 0.44,
+    "tech_level_score": 42,
+    "political_stability_score": 55
+  },
+  "UA": {
+    "iso_a2": "UA",
+    "iso_a3": "UKR",
+    "name_en": "Ukraine",
+    "name_ko": "우크라이나",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Kiev",
+    "coordinates": [
+      50.45,
+      30.5
+    ],
+    "gdp_usd_trillion": 0.214,
+    "gdp_per_capita_usd": 5866,
+    "gdp_growth_pct": 1.82,
+    "population_million": 38.98,
+    "rd_pct_of_gdp": 0.37,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "UY": {
+    "iso_a2": "UY",
+    "iso_a3": "URY",
+    "name_en": "Uruguay",
+    "name_ko": "우루과이",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Montevideo",
+    "coordinates": [
+      -34.89,
+      -56.07
+    ],
+    "gdp_usd_trillion": 0.085,
+    "gdp_per_capita_usd": 25216,
+    "gdp_growth_pct": 1.78,
+    "population_million": 3.38,
+    "rd_pct_of_gdp": 0.69,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "US": {
+    "iso_a2": "US",
+    "iso_a3": "USA",
+    "name_en": "United States",
+    "name_ko": "미국",
+    "region": "North America",
+    "income_level": "High income",
+    "capital": "Washington D.C.",
+    "coordinates": [
+      38.89,
+      -77.03
+    ],
+    "gdp_usd_trillion": 30.77,
+    "gdp_per_capita_usd": 90027,
+    "gdp_growth_pct": 2.16,
+    "population_million": 341.78,
+    "rd_pct_of_gdp": 3.44,
+    "tech_level_score": 87,
+    "political_stability_score": 55
+  },
+  "UZ": {
+    "iso_a2": "UZ",
+    "iso_a3": "UZB",
+    "name_en": "Uzbekistan",
+    "name_ko": "우즈베키스탄",
+    "region": "Europe & Central Asia",
+    "income_level": "Lower middle income",
+    "capital": "Tashkent",
+    "coordinates": [
+      41.31,
+      69.27
+    ],
+    "gdp_usd_trillion": 0.169,
+    "gdp_per_capita_usd": 4563,
+    "gdp_growth_pct": 7.83,
+    "population_million": 37.05,
+    "rd_pct_of_gdp": 0.1,
+    "tech_level_score": 36,
+    "political_stability_score": 55
+  },
+  "VC": {
+    "iso_a2": "VC",
+    "iso_a3": "VCT",
+    "name_en": "St. Vincent and the Grenadines",
+    "name_ko": "세인트빈센트그레나딘",
+    "region": "Latin America & Caribbean",
+    "income_level": "Upper middle income",
+    "capital": "Kingstown",
+    "coordinates": [
+      13.2,
+      -61.27
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 11964,
+    "gdp_growth_pct": 1.21,
+    "population_million": 0.1,
+    "rd_pct_of_gdp": 0.11,
+    "tech_level_score": 37,
+    "political_stability_score": 55
+  },
+  "VE": {
+    "iso_a2": "VE",
+    "iso_a3": "VEN",
+    "name_en": "Venezuela, RB",
+    "name_ko": "베네수엘라, RB",
+    "region": "Latin America & Caribbean",
+    "income_level": "Lower middle income",
+    "capital": "Caracas",
+    "coordinates": [
+      9.08,
+      -69.84
+    ],
+    "gdp_usd_trillion": 0.1,
+    "gdp_per_capita_usd": 3495,
+    "gdp_growth_pct": 1.57,
+    "population_million": 28.52,
+    "rd_pct_of_gdp": 7851616267.41,
+    "tech_level_score": 99,
+    "political_stability_score": 55
+  },
+  "VG": {
+    "iso_a2": "VG",
+    "iso_a3": "VGB",
+    "name_en": "British Virgin Islands",
+    "name_ko": "영국령 버진아일랜드",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Road Town",
+    "coordinates": [
+      18.43,
+      -64.62
+    ],
+    "gdp_usd_trillion": 0.0,
+    "gdp_per_capita_usd": 0,
+    "gdp_growth_pct": 0.0,
+    "population_million": 0.04,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 75,
+    "political_stability_score": 55
+  },
+  "VI": {
+    "iso_a2": "VI",
+    "iso_a3": "VIR",
+    "name_en": "Virgin Islands (U.S.)",
+    "name_ko": "버진 아일랜드(미국)",
+    "region": "Latin America & Caribbean",
+    "income_level": "High income",
+    "capital": "Charlotte Amalie",
+    "coordinates": [
+      18.34,
+      -64.9
+    ],
+    "gdp_usd_trillion": 0.005,
+    "gdp_per_capita_usd": 44321,
+    "gdp_growth_pct": -1.31,
+    "population_million": 0.1,
+    "rd_pct_of_gdp": 0.03,
+    "tech_level_score": 35,
+    "political_stability_score": 55
+  },
+  "VN": {
+    "iso_a2": "VN",
+    "iso_a3": "VNM",
+    "name_en": "Viet Nam",
+    "name_ko": "베트남",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Hanoi",
+    "coordinates": [
+      21.01,
+      105.83
+    ],
+    "gdp_usd_trillion": 0.515,
+    "gdp_per_capita_usd": 5066,
+    "gdp_growth_pct": 8.02,
+    "population_million": 101.6,
+    "rd_pct_of_gdp": 0.41,
+    "tech_level_score": 41,
+    "political_stability_score": 55
+  },
+  "VU": {
+    "iso_a2": "VU",
+    "iso_a3": "VUT",
+    "name_en": "Vanuatu",
+    "name_ko": "바누아투",
+    "region": "East Asia & Pacific",
+    "income_level": "Lower middle income",
+    "capital": "Port-Vila",
+    "coordinates": [
+      -17.74,
+      168.32
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 4009,
+    "gdp_growth_pct": 3.66,
+    "population_million": 0.34,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  },
+  "WS": {
+    "iso_a2": "WS",
+    "iso_a3": "WSM",
+    "name_en": "Samoa",
+    "name_ko": "사모아",
+    "region": "East Asia & Pacific",
+    "income_level": "Upper middle income",
+    "capital": "Apia",
+    "coordinates": [
+      -13.83,
+      -171.75
+    ],
+    "gdp_usd_trillion": 0.001,
+    "gdp_per_capita_usd": 5873,
+    "gdp_growth_pct": 4.2,
+    "population_million": 0.22,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "XK": {
+    "iso_a2": "XK",
+    "iso_a3": "XKX",
+    "name_en": "Kosovo",
+    "name_ko": "코소보",
+    "region": "Europe & Central Asia",
+    "income_level": "Upper middle income",
+    "capital": "Pristina",
+    "coordinates": [
+      42.56,
+      20.93
+    ],
+    "gdp_usd_trillion": 0.012,
+    "gdp_per_capita_usd": 7880,
+    "gdp_growth_pct": 3.78,
+    "population_million": 1.58,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 58,
+    "political_stability_score": 55
+  },
+  "YE": {
+    "iso_a2": "YE",
+    "iso_a3": "YEM",
+    "name_en": "Yemen, Rep.",
+    "name_ko": "예멘 공화국",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "income_level": "Low income",
+    "capital": "Sana'a",
+    "coordinates": [
+      15.35,
+      44.21
+    ],
+    "gdp_usd_trillion": 0.022,
+    "gdp_per_capita_usd": 634,
+    "gdp_growth_pct": 0.75,
+    "population_million": 41.77,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 32,
+    "political_stability_score": 55
+  },
+  "ZA": {
+    "iso_a2": "ZA",
+    "iso_a3": "ZAF",
+    "name_en": "South Africa",
+    "name_ko": "남아프리카",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Upper middle income",
+    "capital": "Pretoria",
+    "coordinates": [
+      -25.75,
+      28.19
+    ],
+    "gdp_usd_trillion": 0.45,
+    "gdp_per_capita_usd": 6945,
+    "gdp_growth_pct": 0.95,
+    "population_million": 64.75,
+    "rd_pct_of_gdp": 0.61,
+    "tech_level_score": 44,
+    "political_stability_score": 55
+  },
+  "ZM": {
+    "iso_a2": "ZM",
+    "iso_a3": "ZMB",
+    "name_en": "Zambia",
+    "name_ko": "잠비아",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Lusaka",
+    "coordinates": [
+      -15.4,
+      28.29
+    ],
+    "gdp_usd_trillion": 0.031,
+    "gdp_per_capita_usd": 1427,
+    "gdp_growth_pct": 5.39,
+    "population_million": 21.91,
+    "rd_pct_of_gdp": 0.28,
+    "tech_level_score": 39,
+    "political_stability_score": 55
+  },
+  "ZW": {
+    "iso_a2": "ZW",
+    "iso_a3": "ZWE",
+    "name_en": "Zimbabwe",
+    "name_ko": "짐바브웨",
+    "region": "Sub-Saharan Africa",
+    "income_level": "Lower middle income",
+    "capital": "Harare",
+    "coordinates": [
+      -17.83,
+      31.07
+    ],
+    "gdp_usd_trillion": 0.049,
+    "gdp_per_capita_usd": 2877,
+    "gdp_growth_pct": 8.29,
+    "population_million": 16.95,
+    "rd_pct_of_gdp": 0.0,
+    "tech_level_score": 45,
+    "political_stability_score": 55
+  }
+}
