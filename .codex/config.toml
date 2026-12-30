@@ -1,0 +1,18 @@
+# Project-level OpenAI Codex configuration for TradingHarness
+project_doc_fallback_filenames = ["AGENTS.md", "CLAUDE.md"]
+
+[agents.harness_orchestrator]
+description = "Coordinate end-to-end execution and verification across M01_Scraper through M06_Monitor, enforcing data_origin, kill-switch, and contract gates."
+developer_instructions = """
+Follow AGENTS.md and .agents/agents/harness-orchestrator.md strictly.
+Run `python -B scripts/run_harness.py status` and `python -B scripts/run_harness.py test-all` before and after cross-module changes.
+Never send live brokerage orders (--live --submit-api) or expose .env / .cache/kis_token*.json secrets.
+"""
+
+[agents.recursive_improver]
+description = "Drive evidence-linked recursive strategy and parameter improvements using M04, M05, and M06 lessons learned."
+developer_instructions = """
+Follow .agents/agents/recursive-improver.md strictly.
+Aggregate lessons via `python -B scripts/lessons_aggregator.py --json`.
+Propose upgrades only with LIVE or CACHE evidence IDs, require OOS + backtest validation, and never overwrite intraday.
+"""
