@@ -5,7 +5,12 @@
     "max_interval_business_days": 1,
     "max_interval_minutes": 1440,
     "default_market": "KRX",
-    "supported_markets": ["KRX", "US", "JPX", "LSE"],
+    "supported_markets": [
+      "KRX",
+      "US",
+      "JPX",
+      "LSE"
+    ],
     "regimes": {
       "normal": {
         "description": "평시 (일봉 마감 기준 점검, 거래소별 휴장일 건너뛰기)",
@@ -39,32 +44,49 @@
   "cycle_runner": {
     "enabled": true,
     "cron_expression": "*/15 * * * *",
-    "default_markets": ["KRX", "US"],
+    "default_markets": [
+      "KRX",
+      "US"
+    ],
     "state_file": "memory/cycle_state.json",
     "cycles_dir": "evaluations/cycles",
     "dispatch_timeout_seconds": 120,
     "dispatch_max_retries": 1,
     "dispatch_backoff_seconds": 1.0,
     "lock_stale_seconds": 600,
-    "allow_live_execution": false,
+    "allow_live_execution": true,
     "wake_up_rules": {
       "event_surge": [
         {
           "target_module": "M01_Scraper",
           "cwd": "../M01_Scraper",
-          "command": ["python", "scrapers/macro_snapshot.py"],
+          "command": [
+            "python",
+            "scrapers/macro_snapshot.py"
+          ],
           "reason": "급변·이벤트 구간 시세/매크로 즉시 재수집"
         },
         {
           "target_module": "M03_Strategy",
           "cwd": "../M03_Strategy",
-          "command": ["python", "scripts/run_strategy.py", "--regime", "CRISIS"],
+          "command": [
+            "python",
+            "scripts/run_strategy.py",
+            "--regime",
+            "CRISIS"
+          ],
           "reason": "손절/무효화 조건 및 긴급 전략 시그널 재점검"
         },
         {
           "target_module": "M05_InvestmentExecutor",
           "cwd": "../M05_InvestmentExecutor",
-          "command": ["python", "scripts/run_executor.py", "allocate", "--regime", "CRISIS"],
+          "command": [
+            "python",
+            "scripts/run_executor.py",
+            "allocate",
+            "--regime",
+            "CRISIS"
+          ],
           "reason": "위험 축소 및 자본 배분 재계산(비실거래 안전모드)"
         }
       ],
@@ -72,19 +94,30 @@
         {
           "target_module": "M01_Scraper",
           "cwd": "../M01_Scraper",
-          "command": ["python", "scrapers/macro_snapshot.py"],
+          "command": [
+            "python",
+            "scrapers/macro_snapshot.py"
+          ],
           "reason": "변동성 경계 구간 매크로/변동성 지표 업데이트"
         },
         {
           "target_module": "M03_Strategy",
           "cwd": "../M03_Strategy",
-          "command": ["python", "scripts/run_strategy.py", "--regime", "HIGH_VOL"],
+          "command": [
+            "python",
+            "scripts/run_strategy.py",
+            "--regime",
+            "HIGH_VOL"
+          ],
           "reason": "RESERVE 주문 재평가 및 변동성 기반 포지션 사이징 점검"
         },
         {
           "target_module": "M04_PaperTrading",
           "cwd": "../M04_PaperTrading",
-          "command": ["python", "scripts/run_paper_trading.py"],
+          "command": [
+            "python",
+            "scripts/run_paper_trading.py"
+          ],
           "reason": "변동성 국면 모의투자 스트레스 점검"
         }
       ],
@@ -92,7 +125,10 @@
         {
           "target_module": "M04_PaperTrading",
           "cwd": "../M04_PaperTrading",
-          "command": ["python", "scripts/run_paper_trading.py"],
+          "command": [
+            "python",
+            "scripts/run_paper_trading.py"
+          ],
           "reason": "정규장 마감 후 일일 모의투자 성과 갱신"
         }
       ],
@@ -100,7 +136,10 @@
         {
           "target_module": "M02_Analyzer",
           "cwd": "../M02_Analyzer",
-          "command": ["python", "SM04_Leading_Alternative_Analysis/sm04_leading.py"],
+          "command": [
+            "python",
+            "SM04_Leading_Alternative_Analysis/sm04_leading.py"
+          ],
           "reason": "놓친 급등 종목 선행/대안 지표 역추적 분석"
         }
       ],
@@ -108,7 +147,11 @@
         {
           "target_module": "M06_Monitor",
           "cwd": ".",
-          "command": ["python", "scripts/upgrade_manager.py", "apply"],
+          "command": [
+            "python",
+            "scripts/upgrade_manager.py",
+            "apply"
+          ],
           "reason": "장 마감 후 검증 완료된 재귀 업그레이드 반영"
         }
       ]
@@ -131,6 +174,11 @@
     "require_evidence_ids": true,
     "require_oos_and_backtest": true,
     "allow_intraday_overwrite": false,
-    "target_modules": ["M01_Scraper", "M02_Analyzer", "M03_Strategy", "M06_Monitor"]
+    "target_modules": [
+      "M01_Scraper",
+      "M02_Analyzer",
+      "M03_Strategy",
+      "M06_Monitor"
+    ]
   }
 }

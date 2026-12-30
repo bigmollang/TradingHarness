@@ -1,0 +1,164 @@
+"""Background scheduled runner for TradingHarness (M06_Monitor + M05_InvestmentExecutor).
+
+Designed to be invoked every 15 minutes by Windows Task Scheduler.
+Runs M06_Monitor dynamic cycle and, when --live-trade is enabled during regular
+market hours (KRX/US) with safety guards clear, dispatches M05 live execution
+and exit-order synchronization.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import subprocess
+import sys
+from datetime import datetime
+from pathlib import Path
+from typing import Any
+
+HARNESS_ROOT = Path(__file__).resolve().parent.parent
+M01_SCRAPERS = HARNESS_ROOT / "M01_Scraper" / "scrapers"
+M05_SCRIPTS = HARNESS_ROOT / "M05_InvestmentExecutor" / "scripts"
+M06_SCRIPTS = HARNESS_ROOT / "M06_Monitor" / "scripts"
+LOG_DIR = HARNESS_ROOT / "logs"
+
+for path_entry in (M01_SCRAPERS, M05_SCRIPTS, M06_SCRIPTS):
+    if str(path_entry) not in sys.path:
+        sys.path.insert(0, str(path_entry))
+
+
+def _setup_logger() -> logging.Logger:
+    LOG_DIR.mkdir(parents=True, exist_ok=True)
+    log_file = LOG_DIR / f"scheduled_cycle_{datetime.now().strftime('%Y%m%d')}.log"
+    logger = logging.getLogger("scheduled_cycle")
+    logger.setLevel(logging.INFO)
+    logger.handlers.clear()
+    formatter = logging.Formatter("%(asctime)s [%(levelname)s] %(message)s")
+
+    file_handler = logging.FileHandler(log_file, encoding="utf-8")
+    file_handler.setFormatter(formatter)
+    logger.addHandler(file_handler)
+
+    stream_handler = logging.StreamHandler(sys.stdout)
+    stream_handler.setFormatter(formatter)
+    logger.addHandler(stream_handler)
+    return logger
+
+
+def _run_subprocess(cmd: list[str], cwd: Path, timeout_seconds: int = 180) -> dict[str, Any]:
+    proc = subprocess.run(
+        cmd,
+        cwd=str(cwd),
+        capture_output=True,
+        text=True,
+        timeout=timeout_seconds,
+        encoding="utf-8",
+        errors="replace",
+    )
+    return {
+        "command": cmd,
+        "cwd": str(cwd),
+        "returncode": proc.returncode,
+        "stdout_tail": proc.stdout[-800:] if proc.stdout else "",
+        "stderr_tail": proc.stderr[-800:] if proc.stderr else "",
+    }
+
+
+def _check_regular_markets_open() -> dict[str, bool]:
+    import market_hours  # type: ignore[import-not-found]
+
+    statuses: dict[str, bool] = {}
+    for market in ("KRX", "US"):
+        info = market_hours.get_market_status(market)
+        statuses[market] = bool(info.get("is_regular_open", False))
+    return statuses
+
+
+def run_scheduled_cycle(
+    regime: str = "normal",
+    live_trade: bool = False,
+    dry_run: bool = False,
+    force_monitor: bool = False,
+) -> dict[str, Any]:
+    """Execute one scheduled M06 monitoring cycle and optional M05 trading pass."""
+    logger = _setup_logger()
+    from m05_core.config import get_kill_switch_state
+    import monitor_cycle  # type: ignore[import-not-found]
+
+    safety = get_kill_switch_state()
+    market_open = _check_regular_markets_open()
+    any_open = any(market_open.values())
+
+    logger.info(
+        "Cycle start | regime=%s live_trade=%s dry_run=%s markets_open=%s kill_switch=%s m06_blocked=%s",
+        regime,
+        live_trade,
+        dry_run,
+        market_open,
+        safety["kill_switch_active"],
+        safety["m06_blocked"],
+    )
+
+    m06_result = monitor_cycle.run_cycle(
+        regime=regime,
+        dry_run=dry_run,
+        force=force_monitor,
+    )
+    logger.info("M06_Monitor result: %s", json.dumps(m06_result, ensure_ascii=False))
+
+    m05_results: list[dict[str, Any]] = []
+    if safety["kill_switch_active"] or safety["m06_blocked"]:
+        logger.warning("M05 execution skipped due to safety block: %s", safety.get("reason", ""))
+    elif not live_trade and not dry_run:
+        logger.info("M05 live execution not requested (--live-trade omitted).")
+    elif any_open or dry_run:
+        m05_cwd = HARNESS_ROOT / "M05_InvestmentExecutor"
+        exec_cmd = [sys.executable, "-B", "scripts/run_executor.py", "execute"]
+        exit_cmd = [sys.executable, "-B", "scripts/run_executor.py", "sync-exits"]
+        if live_trade and not dry_run:
+            exec_cmd.extend(["--live", "--submit-api"])
+            exit_cmd.extend(["--live", "--submit-api"])
+
+        for label, cmd in (("execute", exec_cmd), ("sync-exits", exit_cmd)):
+            res = _run_subprocess(cmd, cwd=m05_cwd)
+            m05_results.append({"step": label, **res})
+            logger.info(
+                "M05 %s rc=%s",
+                label,
+                res["returncode"],
+            )
+            if res["returncode"] != 0:
+                logger.error("M05 %s failed: %s", label, res["stderr_tail"] or res["stdout_tail"])
+    else:
+        logger.info("All target regular markets (KRX/US) are closed; skipping M05 execute/sync-exits.")
+
+    summary = {
+        "timestamp": datetime.now().isoformat(timespec="seconds"),
+        "markets_open": market_open,
+        "safety": safety,
+        "m06_monitor": m06_result,
+        "m05_executor": m05_results,
+    }
+    return summary
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="TradingHarness scheduled background cycle runner")
+    parser.add_argument("--regime", default="normal", choices=["normal", "volatility_alert", "event_surge"])
+    parser.add_argument("--live-trade", action="store_true", help="Enable M05 live order execution during market hours")
+    parser.add_argument("--dry-run", action="store_true", help="Run full cycle in safe dry-run mode (no live orders)")
+    parser.add_argument("--force-monitor", action="store_true", help="Force M06 cycle even before next_check_kst")
+    args = parser.parse_args()
+
+    result = run_scheduled_cycle(
+        regime=args.regime,
+        live_trade=args.live_trade,
+        dry_run=args.dry_run,
+        force_monitor=args.force_monitor,
+    )
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
