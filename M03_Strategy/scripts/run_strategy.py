@@ -119,6 +119,31 @@ def main() -> None:
     except Exception:
         pass
 
+    # Supply M02 global market-open outlook (all 7 markets) when available
+    m02_root = WORKSPACE_ROOT.parent / "M02_Analyzer"
+    if m02_root.exists() and str(m02_root) not in sys.path:
+        sys.path.insert(0, str(m02_root))
+    try:
+        from market_open_outlook import load_latest_outlook  # type: ignore[import-not-found]
+
+        outlook_data = load_latest_outlook(max_age_days=1)
+        if outlook_data:
+            combined["MARKET_OPEN_OUTLOOK"] = {
+                "generated_date": outlook_data.get("generated_date"),
+                "global_recommended_regime": outlook_data.get("global_recommended_regime"),
+                "markets": {
+                    m: {
+                        "outlook": v.get("outlook"),
+                        "expected_range_pct": v.get("expected_range_pct"),
+                        "recommended_regime": v.get("recommended_regime"),
+                        "strategy_guidance": v.get("strategy_guidance"),
+                    }
+                    for m, v in outlook_data.get("markets", {}).items()
+                },
+            }
+    except Exception:
+        pass
+
     print(format_report("M03_Strategy Execution Summary", combined, args.output))
     if not args.no_report:
         rpath = write_strategy_report(

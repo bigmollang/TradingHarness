@@ -50,6 +50,27 @@ def _resolve_discovery_tickers(default_tickers: list[str], use_discovery: bool) 
     return default_tickers
 
 
+def _load_market_open_outlook(use_outlook: bool) -> dict | None:
+    if not use_outlook:
+        return None
+    m02_root = Path(__file__).resolve().parents[2] / "M02_Analyzer"
+    if m02_root.exists() and str(m02_root) not in sys.path:
+        sys.path.insert(0, str(m02_root))
+    try:
+        from market_open_outlook import load_latest_outlook  # type: ignore[import-not-found]
+
+        data = load_latest_outlook(max_age_days=1)
+        if data:
+            return {
+                "generated_date": data.get("generated_date"),
+                "global_recommended_regime": data.get("global_recommended_regime"),
+                "market_regimes": {m: v.get("recommended_regime") for m, v in data.get("markets", {}).items()},
+            }
+    except Exception:
+        pass
+    return None
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="M04_PaperTrading Unified CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -68,6 +89,7 @@ def main() -> None:
     p_trial = sub.add_parser("trial", help="Run periodic market anomaly scan & register new scenarios.")
     p_trial.add_argument("--tickers", default="KRX:005930,NASDAQ:NVDA,SP:SPX")
     p_trial.add_argument("--use-discovery", action="store_true", help="Merge top tickers from M02 daily discovery")
+    p_trial.add_argument("--use-outlook", action="store_true", help="Include M02 global market-open outlook summary")
     p_trial.add_argument("--source", choices=["auto", "live", "cache", "fallback"], default="auto")
 
     p_imp = sub.add_parser("improve", help="Run Walk-Forward IS/OOS optimization for a strategy.")
@@ -137,7 +159,11 @@ def main() -> None:
                 }
             )
         record_trial_run()
-        print(json.dumps({"trial_results": results}, ensure_ascii=False, indent=2))
+        payload = {"trial_results": results}
+        outlook_summary = _load_market_open_outlook(getattr(args, "use_outlook", False))
+        if outlook_summary:
+            payload["market_open_outlook"] = outlook_summary
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
 
     elif args.command == "improve":
         strategies = load_m03_strategies()

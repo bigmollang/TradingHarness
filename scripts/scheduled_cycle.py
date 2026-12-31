@@ -81,18 +81,45 @@ def _run_daily_discovery_supply(logger: logging.Logger, dry_run: bool = False) -
     if str(m02_dir) not in sys.path:
         sys.path.insert(0, str(m02_dir))
     from daily_discovery import load_latest_discovery  # type: ignore[import-not-found]
+    from market_open_outlook import load_latest_outlook  # type: ignore[import-not-found]
 
     today_cached = load_latest_discovery(max_age_days=0)
-    if today_cached:
-        return {"status": "already_discovered_today", "generated_date": today_cached.get("generated_date"), "counts": today_cached.get("counts", {})}
+    today_outlook = load_latest_outlook(max_age_days=0)
+    if today_cached and today_outlook:
+        return {
+            "status": "already_discovered_today",
+            "generated_date": today_cached.get("generated_date"),
+            "counts": today_cached.get("counts", {}),
+            "global_recommended_regime": today_outlook.get("global_recommended_regime"),
+        }
 
     if dry_run:
-        return {"status": "planned_dry_run", "steps": ["M02 daily_discovery.py", "M03 run_strategy.py --source m01-m02", "M04 run_paper_trading.py trial --use-discovery"]}
+        return {
+            "status": "planned_dry_run",
+            "steps": [
+                "M02 daily_discovery.py",
+                "M02 market_open_outlook.py",
+                "M03 run_strategy.py --source m01-m02 --market all",
+                "M04 run_paper_trading.py trial --use-discovery --use-outlook",
+            ],
+        }
 
     steps: list[dict[str, Any]] = []
-    m02_res = _run_subprocess([sys.executable, "-B", "daily_discovery.py"], cwd=m02_dir, timeout_seconds=180)
-    steps.append({"step": "M02_discovery", "returncode": m02_res["returncode"]})
-    logger.info("M02 daily_discovery rc=%s", m02_res["returncode"])
+    if not today_cached:
+        m02_res = _run_subprocess([sys.executable, "-B", "daily_discovery.py"], cwd=m02_dir, timeout_seconds=180)
+        steps.append({"step": "M02_discovery", "returncode": m02_res["returncode"]})
+        logger.info("M02 daily_discovery rc=%s", m02_res["returncode"])
+    else:
+        m02_res = {"returncode": 0}
+
+    if not today_outlook:
+        outlook_res = _run_subprocess([sys.executable, "-B", "market_open_outlook.py"], cwd=m02_dir, timeout_seconds=180)
+        steps.append({"step": "M02_market_open_outlook", "returncode": outlook_res["returncode"]})
+        logger.info("M02 market_open_outlook rc=%s", outlook_res["returncode"])
+
+        eval_res = _run_subprocess([sys.executable, "-B", "outlook_evaluator.py"], cwd=m02_dir, timeout_seconds=180)
+        steps.append({"step": "M02_outlook_evaluator", "returncode": eval_res["returncode"]})
+        logger.info("M02 outlook_evaluator rc=%s", eval_res["returncode"])
 
     if m02_res["returncode"] == 0:
         m03_dir = HARNESS_ROOT / "M03_Strategy"
@@ -106,12 +133,12 @@ def _run_daily_discovery_supply(logger: logging.Logger, dry_run: bool = False) -
 
         m04_dir = HARNESS_ROOT / "M04_PaperTrading"
         m04_res = _run_subprocess(
-            [sys.executable, "-B", "scripts/run_paper_trading.py", "trial", "--use-discovery"],
+            [sys.executable, "-B", "scripts/run_paper_trading.py", "trial", "--use-discovery", "--use-outlook"],
             cwd=m04_dir,
             timeout_seconds=180,
         )
         steps.append({"step": "M04_trial", "returncode": m04_res["returncode"]})
-        logger.info("M04 trial --use-discovery rc=%s", m04_res["returncode"])
+        logger.info("M04 trial --use-discovery --use-outlook rc=%s", m04_res["returncode"])
     else:
         logger.warning("M02 daily_discovery failed: %s", m02_res["stderr_tail"] or m02_res["stdout_tail"])
 

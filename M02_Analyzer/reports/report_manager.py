@@ -373,3 +373,181 @@ def save_daily_discovery_report(payload: dict[str, Any]) -> Path:
     )
     return report_path
 
+
+def save_market_open_outlook_report(payload: dict[str, Any]) -> Path:
+    """Render a global market-open outlook Markdown report and update the repository index."""
+    now_kst = datetime.now(timezone.utc).astimezone()
+    date_str = str(payload.get("generated_date") or now_kst.strftime("%Y-%m-%d"))
+    iso_ts = str(payload.get("generated_at") or now_kst.isoformat(timespec="seconds"))
+
+    day_dir = REPORTS_DIR / date_str
+    day_dir.mkdir(parents=True, exist_ok=True)
+    filename = f"market_open_outlook_{date_str}.md"
+    report_path = day_dir / filename
+    latest_path = REPORTS_DIR / "market_open_outlook_latest.md"
+
+    markets: dict[str, dict[str, Any]] = payload.get("markets", {})
+    macro_ctx = payload.get("macro_context", {})
+    macro_label = macro_ctx.get("regime_label", "-")
+    global_regime = payload.get("global_recommended_regime", "SIDEWAYS")
+
+    rows: list[str] = []
+    details: list[str] = []
+    for mkt, info in markets.items():
+        idx_name = info.get("index_name", "-")
+        idx_stats = info.get("index_stats", {})
+        ret1 = f"{idx_stats['ret_1d_pct']:+.2f}%" if idx_stats.get("ok") else "-"
+        ret5 = f"{idx_stats['ret_5d_pct']:+.2f}%" if idx_stats.get("ok") else "-"
+        rows.append(
+            f"| `{mkt}` | {idx_name} | `{info.get('open_kst')}`~`{info.get('close_kst')}` | "
+            f"**{info.get('outlook_ko', '-')}** | `{info.get('expected_range_pct', '-')}` | "
+            f"`{ret1}` / `{ret5}` | **`{info.get('recommended_regime', '-')}`** | {info.get('strategy_guidance', '-')} |"
+        )
+        drivers_md = "\n".join(f"- {d}" for d in info.get("key_drivers", [])) or "- -"
+        news_md = "\n".join(f"- {h}" for h in info.get("headlines", [])) or "- 최근 주요 헤드라인 없음"
+        details.append(
+            f"### `{mkt}` — {idx_name} (`{info.get('index_symbol')}`, 개장 `{info.get('open_kst')} KST`)\n"
+            f"- **예상 흐름**: **{info.get('outlook_ko', '-')}** (예상 등락폭 `{info.get('expected_range_pct', '-')}`, 권장 레짐 **`{info.get('recommended_regime', '-')}`**)\n"
+            f"- **M03·M04 권장 대응**: {info.get('strategy_guidance', '-')}\n"
+            f"- **핵심 요인**:\n{drivers_md}\n"
+            f"- **참고 뉴스 헤드라인**:\n{news_md}\n"
+        )
+
+    table_md = "\n".join(rows) if rows else "| - | - | - | - | - | - | - | - |"
+    details_md = "\n".join(details)
+
+    content = f"""# 글로벌 전 시장 개장 흐름 예상 보고서 ({date_str})
+
+---
+
+## 1. 개요 (Overview)
+| 항목 | 내용 |
+| :--- | :--- |
+| **작성 일시** | `{iso_ts}` |
+| **데이터 출처** | `{payload.get('data_origin', 'LIVE')}` |
+| **거시 레짐 (`SM05`)** | `{macro_label}` |
+| **글로벌 종합 권장 레짐 (`M03`/`M04` 공급)** | **`{global_regime}`** |
+| **대상 시장** | 총 {len(markets)}개 시장 (`korea`, `america`, `japan`, `hongkong`, `china`, `uk`, `germany`) |
+
+---
+
+## 2. 시장별 오늘 장 예상 흐름 한눈에 보기
+
+| 시장 | 대표 지수 | 정규장 (KST) | 예상 흐름 | 예상 등락폭 | 전일 / 5일 | 권장 레짐 | M03·M04 권장 대응 |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
+{table_md}
+
+---
+
+## 3. 시장별 상세 근거 및 뉴스 요약
+
+{details_md}
+
+---
+
+## 4. 파이프라인 공급 정보
+- **M03_Strategy·M04_PaperTrading 공급 파일**: `M02_Analyzer/reports/market_open_outlook.json`
+- 본 예상치는 전일·5일·20일 지수 모멘텀, 변동성, `SM05` 거시 레짐, `SM01` 국가 지정학 점수 및 당일 발굴 종목 추세 평균을 종합해 산출했습니다.
+"""
+
+    report_path.write_text(content, encoding="utf-8")
+    latest_path.write_text(content, encoding="utf-8")
+    _update_index(
+        timestamp=iso_ts,
+        module="M02_MarketOpenOutlook",
+        target=f"Global {len(markets)} Markets",
+        rating=f"REGIME: {global_regime} ({payload.get('data_origin', 'LIVE')})",
+        rel_path=f"{date_str}/{filename}",
+        bottom_line=f"전 세계 {len(markets)}개 거래 가능 시장 개장 흐름 예상 및 M03/M04 권장 레짐({global_regime}) 공급",
+    )
+    return report_path
+
+
+def save_outlook_evaluation_report(payload: dict[str, Any]) -> Path:
+    """Render post-close outlook evaluation & self-improvement Markdown report."""
+    now_kst = datetime.now(timezone.utc).astimezone()
+    date_str = str(payload.get("target_date") or now_kst.strftime("%Y-%m-%d"))
+    iso_ts = str(payload.get("evaluated_at") or now_kst.isoformat(timespec="seconds"))
+
+    day_dir = REPORTS_DIR / date_str
+    day_dir.mkdir(parents=True, exist_ok=True)
+    filename = f"outlook_evaluation_{date_str}.md"
+    report_path = day_dir / filename
+    latest_path = REPORTS_DIR / "outlook_evaluation_latest.md"
+
+    summary = payload.get("summary", {})
+    hit_rate = summary.get("non_shock_hit_rate_pct")
+    hit_rate_str = f"{hit_rate:.1f}%" if hit_rate is not None else "-"
+    adjustments = payload.get("adjustments", [])
+    adj_md = "\n".join(f"- {a}" for a in adjustments) if adjustments else "- 비급변 정상 장세 오차 없음 (파라미터 유지)"
+
+    rows: list[str] = []
+    cause_details: list[str] = []
+    for mkt, info in payload.get("markets", {}).items():
+        ret = info.get("actual_ret_pct")
+        rng = info.get("actual_range_pct")
+        ret_s = f"{ret:+.2f}%" if ret is not None else "-"
+        rng_s = f"{rng:.2f}%" if rng is not None else "-"
+        status = info.get("status", "-")
+        excl = "제외 (뉴스 급변)" if info.get("excluded_from_improvement") and info.get("is_intraday_shock") else ("-" if status != "DATA_UNAVAILABLE" else "데이터 없음")
+        note = info.get("root_cause_analysis") or "-"
+        rows.append(
+            f"| `{mkt}` | `{info.get('predicted')}` | `±{info.get('expected_range_pct')}%` | `{ret_s}` | `{rng_s}` | **{status}** | {excl} | {note} |"
+        )
+        if info.get("is_intraday_shock") or status == "MISS":
+            news_lines = "\n".join(f"  - [{a.get('title')}]({a.get('link')}) ({', '.join(a.get('categories', []))})" for a in info.get("matched_news", [])) or "  - 매칭된 장중 돌발 뉴스 없음"
+            cause_details.append(
+                f"### `{mkt}` (`{status}`)\n"
+                f"- **원인 분석**: {note}\n"
+                f"- **관련 장중 뉴스**:\n{news_lines}\n"
+            )
+    table_md = "\n".join(rows) if rows else "| - | - | - | - | - | - | - | - |"
+    causes_md = "\n".join(cause_details) if cause_details else "- 원인 분석 대상(뉴스 급변·미적중) 없음"
+    cal = payload.get("calibration_after", {})
+
+    content = f"""# 장 마감 개장 예상 사후평가 및 자가개선 보고서 ({date_str})
+
+---
+
+## 1. 평가 요약
+| 항목 | 결과 |
+| :--- | :--- |
+| **평가 일시** | `{iso_ts}` |
+| **비급변 적중 / 미적중** | **`{summary.get('hits', 0)}` / `{summary.get('misses', 0)}`** (적중률 **`{hit_rate_str}`**) |
+| **장중 뉴스 급변 제외** | **`{summary.get('shocks_excluded', 0)}`개 시장** (임계치 자가개선에서만 제외, 원인 분석 필수 수행) |
+| **자가개선 반영 여부** | `{'반영됨' if payload.get('self_improvement_applied') else '유지'}` |
+
+---
+
+## 2. 시장별 예상 vs 실제 결과
+
+| 시장 | 개장 전 예상 | 예상 등락폭 | 실제 수익률 | 실제 변동폭 | 판정 | 개선 반영 | 원인 분석 / 비고 |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+{table_md}
+
+---
+
+## 3. 원인 분석 상세 (장중 뉴스 급변 포함 필수 수행)
+{causes_md}
+
+---
+
+## 4. 자가개선 내역 (`memory/outlook_calibration.json`)
+{adj_md}
+
+- **현재 캘리브레이션**: `bull_threshold={cal.get('bull_threshold')}`, `bear_threshold={cal.get('bear_threshold')}`, `vol_multiplier={cal.get('vol_multiplier')}`
+- **급변 기준**: 단순 변동폭 확대가 아닌 **장중 발생 뉴스/이벤트 촉매에 의한 변동**일 때만 파라미터 자가개선에서 제외하며, 원인 분석은 예외 없이 수행합니다.
+"""
+
+    report_path.write_text(content, encoding="utf-8")
+    latest_path.write_text(content, encoding="utf-8")
+    _update_index(
+        timestamp=iso_ts,
+        module="M02_OutlookEvaluator",
+        target=f"Post-Close Eval ({date_str})",
+        rating=f"HIT {hit_rate_str} (SHOCK EXCL: {summary.get('shocks_excluded', 0)})",
+        rel_path=f"{date_str}/{filename}",
+        bottom_line=f"적중 {summary.get('hits', 0)} / 미적중 {summary.get('misses', 0)} / 급변 제외 {summary.get('shocks_excluded', 0)}",
+    )
+    return report_path
+
