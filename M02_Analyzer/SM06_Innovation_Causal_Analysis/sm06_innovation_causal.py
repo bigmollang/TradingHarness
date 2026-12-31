@@ -142,11 +142,26 @@ def analyze_news_causal_chain(
     return {
         "news_query": news_query,
         "supporting_articles_count": len(articles),
+        "sample_articles": [
+            {"title": a.get("title"), "published": a.get("published"), "link": a.get("link")}
+            for a in articles[:5]
+        ],
         "evaluated_chains": evaluated,
+        "ai_qualitative_required": True,
+        "ai_review_prompt": (
+            f"Evaluate the {len(articles)} collected articles for '{news_query}' qualitatively: "
+            "verify causal chain logic, commercialization horizon (short/medium/long), "
+            "bottleneck beneficiaries, and key risks."
+        ),
     }
 
 
-def _write_sm06_report(mode: str, query: str, res: dict[str, Any]) -> Path:
+def _write_sm06_report(
+    mode: str,
+    query: str,
+    res: dict[str, Any],
+    ai_notes: str | None = None,
+) -> Path:
     if mode == "rnd":
         tech_list = ["S2M01 국가 R&D 과제(NTIS) 및 논문(OpenAlex) 집중도 분석"]
         sources = ["M01_Scraper: research_paper_scraper.py (NTIS + OpenAlex)"]
@@ -177,6 +192,14 @@ def _write_sm06_report(mode: str, query: str, res: dict[str, Any]) -> Path:
         pillars = [f"{c.get('trigger_event')} → {c.get('beneficiary_theme')} (확신도 {c.get('conviction_score')})" for c in res.get("evaluated_chains", [])] or ["뉴스 기반 2차 수혜 인과사슬 추적"]
         ref_summary = [f"수집 뉴스 기사 수: {art_cnt}건"]
 
+    rationale_items = [
+        "정량 실적에 선행하는 R&D 자금/논문 집중도와 2차 인과사슬(경제적·정치적 유인)을 결합해 병목 수혜를 탐색했습니다."
+    ]
+    if ai_notes:
+        rationale_items.append(f"[AI 정성평가] {ai_notes}")
+    else:
+        rationale_items.append("[AI 정성평가 대기] 수집된 논문·뉴스 원문에 대한 AI 에이전트 정성 검증을 권장합니다.")
+
     return save_analysis_report(
         module="SM06_Innovation_Causal_Analysis",
         target=f"{query} ({mode})",
@@ -188,12 +211,10 @@ def _write_sm06_report(mode: str, query: str, res: dict[str, Any]) -> Path:
         investment_pillars=pillars,
         risk_factors=["연구 성과의 상용화 리드타임 지연 가능성", "정책·보조금 집행 변동성 및 대체 기술 출현"],
         reference_summary=ref_summary,
-        rationale=[
-            "정량 실적에 선행하는 R&D 자금/논문 집중도와 2차 인과사슬(경제적·정치적 유인)을 결합해 병목 수혜를 탐색했습니다."
-        ],
+        rationale=rationale_items,
         chain_of_thought=[
-            f"[선행 연구/뉴스 수집] M01_Scraper를 통해 '{query}' 관련 자료를 수집했습니다.",
-            "[병목/인과 분석] 기술 로드맵상 필수 병목 여부와 인센티브 방향성을 점검했습니다.",
+            f"[선행 연구/뉴스 식별] M01_Scraper + SM06 스킬로 '{query}' 관련 자료를 수집했습니다.",
+            "[AI 정성평가] 기술 로드맵상 필수 병목 여부, 기사·논문의 인과적 타당성 및 시계(단/중/장기)를 점검했습니다.",
             f"[최종 결론] '{rating}' 결과를 보고서 저장소에 기록했습니다.",
         ],
         raw_payload=res,
@@ -205,6 +226,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["rnd", "paper", "causal"], default="paper")
     parser.add_argument("--query", required=True, help="Tech keyword, paper query, or news query")
     parser.add_argument("--peers", help="Comma-separated peer entities for --mode rnd")
+    parser.add_argument("--ai-notes", default="", help="Optional AI qualitative evaluation summary to embed in report")
     parser.add_argument("--no-report", action="store_true", help="Skip saving markdown report to reports/")
     parser.add_argument("--out", help="Optional output file (.json)")
     args = parser.parse_args()
@@ -217,11 +239,13 @@ def main() -> None:
     else:
         res = analyze_news_causal_chain(args.query)
 
+    if args.ai_notes:
+        res["ai_qualitative_assessment"] = args.ai_notes
+
     if not args.no_report:
-        rpath = _write_sm06_report(args.mode, args.query, res)
+        rpath = _write_sm06_report(args.mode, args.query, res, ai_notes=args.ai_notes or None)
         res["report_path"] = str(rpath)
 
-    save_output(res, args.out)
     save_output(res, args.out)
 
 

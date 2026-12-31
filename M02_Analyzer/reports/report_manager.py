@@ -193,3 +193,142 @@ def _update_index(
 {rows}
 """
     INDEX_MD_PATH.write_text(index_md, encoding="utf-8")
+
+
+def save_daily_discovery_report(payload: dict[str, Any]) -> Path:
+    """Render a user-friendly daily global stock discovery Markdown report and update index."""
+    now_kst = datetime.now(timezone.utc).astimezone()
+    date_str = str(payload.get("generated_date") or now_kst.strftime("%Y-%m-%d"))
+    iso_ts = str(payload.get("generated_at") or now_kst.isoformat(timespec="seconds"))
+
+    day_dir = REPORTS_DIR / date_str
+    day_dir.mkdir(parents=True, exist_ok=True)
+    filename = f"daily_discovery_{date_str}.md"
+    report_path = day_dir / filename
+    latest_path = REPORTS_DIR / "daily_discovery_latest.md"
+
+    horizons: dict[str, list[dict[str, Any]]] = payload.get("horizons", {})
+    counts: dict[str, int] = payload.get("counts", {})
+    total_scanned = sum(counts.values())
+    top_tickers: list[str] = payload.get("top_tickers", [])
+
+    horizon_meta = [
+        ("long", "장기 유망종목 (1년 이상)", "성장 모멘텀 · 글로벌 공급망 재편 수혜 · 구조적 병목(SM06) 중심"),
+        ("medium", "중기 유망종목 (3개월 ~ 1년 미만)", "실적 성장 가속도(Stat Trend) · 분기 리레이팅 · 공급망/해자 중심"),
+        ("short", "단기 유망종목 (~3개월 미만)", "단기 가격 추세 정합성(Price Trend) · 변동성 · 단기 촉매 중심"),
+    ]
+
+    summary_rows: list[str] = []
+    detail_sections: list[str] = []
+
+    for h_key, h_title, h_desc in horizon_meta:
+        items = horizons.get(h_key, [])
+        detail_sections.append(f"### {h_title}\n> {h_desc}\n")
+        if not items:
+            detail_sections.append("- 금일 해당 시계 기준 충족 종목 없음\n")
+            continue
+
+        for rank, c in enumerate(items, 1):
+            ticker = c.get("ticker", "-")
+            name = c.get("name") or ticker
+            mkt = c.get("market", "-")
+            price_str = _fmt_num(c.get("price"))
+            target_str = _fmt_num(c.get("target_price"))
+            ret_pct = c.get("expected_return_pct")
+            ret_str = f"+{float(ret_pct):.1f}%" if ret_pct is not None else "-"
+            h_label = c.get("expected_horizon_label", "-")
+            t_date = c.get("target_date", "-")
+            reason = c.get("selection_reason", "-")
+            h_tag = {"long": "장기", "medium": "중기", "short": "단기"}[h_key]
+            dyn_w = c.get("dynamic_weights", {})
+            w_str = (
+                f"밸류 `{dyn_w.get('static_val', 0):.0%}` · 실적 `{dyn_w.get('stat_trend', 0):.0%}` · "
+                f"추세 `{dyn_w.get('price_trend', 0):.0%}` · SM03 `{dyn_w.get('sm03_qual', 0):.0%}` · "
+                f"SM06 `{dyn_w.get('sm06_causal', 0):.0%}`"
+                if dyn_w else "-"
+            )
+            drivers_str = ", ".join(c.get("weight_drivers", [])) or "-"
+            long_dw = c.get("long_dynamic_weights", {}) if h_key == "long" else {}
+            long_w_line = (
+                f"- **장기 전용 다이나믹 가중치**: 성장 `{long_dw.get('growth_momentum', 0):.0%}` · "
+                f"공급망 `{long_dw.get('supply_chain', 0):.0%}` · SM06 `{long_dw.get('sm06_causal', 0):.0%}` · "
+                f"SM03 `{long_dw.get('sm03_qual', 0):.0%}` · 밸류 `{long_dw.get('static_val', 0):.0%}`\n"
+                if long_dw else ""
+            )
+
+            summary_rows.append(
+                f"| **{h_tag}** | `{ticker}` | {name} | {mkt} | {price_str} | {target_str} | **{ret_str}** | {h_label} (`~{t_date}`) | {reason} |"
+            )
+
+            detail_sections.append(
+                f"#### {rank}. `{ticker}` — {name} ({mkt})\n"
+                f"- **현재가 / 목표가**: `{price_str}` → **`{target_str}`** (예상 상승 여력: **`{ret_str}`**)\n"
+                f"- **예상 도달 시점**: **{h_label}** (목표 기준일: `{t_date}`)\n"
+                f"- **핵심 지표**: PER `{_fmt_num(c.get('per'))}` · PBR `{_fmt_num(c.get('pbr'))}` · "
+                f"ROE `{_fmt_num(c.get('roe_pct'), '%')}` · ROIC `{_fmt_num(c.get('roic_pct'), '%')}` · "
+                f"내재가치 `{_fmt_num(c.get('intrinsic_value'))}`\n"
+                f"- **트렌드·알파 점수**: Stat `{_fmt_num(c.get('stat_trend_score'), '', 1)}` · "
+                f"Price `{_fmt_num(c.get('price_trend_score'), '', 1)}` · "
+                f"SM03 `{_fmt_num(c.get('sm03_score'), '', 1)}` · "
+                f"SM06 `{_fmt_num(c.get('sm06_score'), '', 1)}` · "
+                f"공급망재편 `{_fmt_num(c.get('supply_chain_score'), '', 1)}` · "
+                f"지정학 `{_fmt_num(c.get('geo_score'), '', 1)}`\n"
+                f"- **다이나믹 가중치**: {w_str} (요인: {drivers_str})\n"
+                f"{long_w_line}"
+                f"- **선정 사유**: {reason}\n"
+                f"- **예상치 산출 근거**: {c.get('forecast_basis', '-')}\n"
+            )
+
+    summary_table = "\n".join(summary_rows) if summary_rows else "| - | - | - | - | - | - | - | - | 발굴 종목 없음 |"
+    details_md = "\n".join(detail_sections)
+    scan_summary = ", ".join(f"`{m}`: {cnt}개" for m, cnt in counts.items())
+    macro_label = payload.get("macro_context", {}).get("regime_label", "-")
+    ai_applied = "반영됨 (`ai_qualitative_overrides.json`)" if payload.get("ai_overrides_applied") else "대기 중 (1차 정량+매크로+지정학 산출)"
+
+    content = f"""# 글로벌 일일 유망종목 발굴 보고서 ({date_str})
+
+---
+
+## 1. 개요 (Overview)
+| 항목 | 내용 |
+| :--- | :--- |
+| **생성 일시** | `{iso_ts}` |
+| **데이터 출처** | `{payload.get('data_origin', 'LIVE')}` |
+| **거시 레짐 (SM05)** | `{macro_label}` |
+| **AI 정성평가 상태** | {ai_applied} |
+| **스캔 시장 (총 {total_scanned}개 후보 스크리닝)** | {scan_summary} |
+| **최종 엄선 공급 (M03·M04 전달)** | **총 {len(top_tickers)}종목** (장기 {len(horizons.get('long', []))} · 중기 {len(horizons.get('medium', []))} · 단기 {len(horizons.get('short', []))}) |
+
+---
+
+## 2. 투자 시계별 유망종목 한눈에 보기
+
+| 분류 | 티커 | 종목명 | 시장 | 현재가 | 예상 목표가 | 예상 상승률 | 목표 기간 (도달 예상일) | 핵심 선정 사유 |
+| :--- | :--- | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
+{summary_table}
+
+---
+
+## 3. 시계별 상세 분석 및 목표치 근거
+
+{details_md}
+
+---
+
+## 4. 유의사항 및 SM06 AI 정성평가 연동 안내
+- 위 목표가와 도달 예상일은 **정량 밸류에이션(내재가치 괴리율)·실적 가속도·추세 강도** 기반의 모델 추정치이며, 실제 시장 변동성 및 거시 레짐(`M03_Strategy` / `M05_InvestmentExecutor` 리스크 한도)에 따라 조정될 수 있습니다.
+- **SM06 정성평가**: 뉴스 기사 및 논문·R&D 과제에 대한 인과적 타당성·병목 여부는 `sm06-innovation-causal-analysis` 스킬을 통해 AI 에이전트가 원문을 직접 검토해 보완합니다.
+"""
+
+    report_path.write_text(content, encoding="utf-8")
+    latest_path.write_text(content, encoding="utf-8")
+    _update_index(
+        timestamp=iso_ts,
+        module="M02_DailyDiscovery",
+        target=f"Global Top {len(top_tickers)} (Long/Med/Short)",
+        rating=f"{len(top_tickers)} PICKED ({payload.get('data_origin', 'LIVE')})",
+        rel_path=f"{date_str}/{filename}",
+        bottom_line=f"전 세계 {len(counts)}개 시장 {total_scanned}개 후보 중 장기·중기·단기 각 3종목(총 {len(top_tickers)}종목) 엄선",
+    )
+    return report_path
+

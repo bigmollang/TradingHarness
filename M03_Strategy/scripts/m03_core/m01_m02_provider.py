@@ -42,6 +42,7 @@ def build_sm01_input(
     cap_tier: str = "mid-small",
     market: str = "korea",
     limit: int = 15,
+    use_cached_discovery: bool = False,
 ) -> dict[str, Any]:
     """Supply SM01 inputs from M02_Analyzer (SM02/SM03/SM04) & M01_Scraper.
 
@@ -56,10 +57,41 @@ def build_sm01_input(
     from SM02_Quantitative_Analysis.sm02_quant import run_analysis, screen_mid_small_cap_candidates
     from SM03_Qualitative_Analysis.sm03_qual import run_qualitative_analysis
     from SM04_Leading_Alternative_Analysis.sm04_leading import analyze_consensus_revision
+    from daily_discovery import load_latest_discovery
     from scrapers.global_market_scraper import fetch_tradingview_fundamentals
 
     if tickers is None and cap_tier == "mid-small":
-        disc = screen_mid_small_cap_candidates(market=market, limit=limit)
+        cached_disc = load_latest_discovery(max_age_days=1) if use_cached_discovery else None
+        if market == "all":
+            if cached_disc and cached_disc.get("horizons"):
+                merged_cands: list[dict[str, Any]] = []
+                for h_key in ("long", "medium", "short"):
+                    merged_cands.extend(cached_disc["horizons"].get(h_key, []))
+                disc = {"candidates": merged_cands[:limit]}
+                disc_source = "M02_Analyzer (daily_discovery:horizons_top9)"
+            elif cached_disc and cached_disc.get("markets"):
+                merged_cands = []
+                for mkt_cands in cached_disc["markets"].values():
+                    merged_cands.extend(mkt_cands[: max(2, limit // max(1, len(cached_disc["markets"])))])
+                disc = {"candidates": merged_cands[:limit]}
+                disc_source = "M02_Analyzer (daily_discovery:all)"
+            else:
+                from daily_discovery import DEFAULT_MARKETS
+
+                merged_cands = []
+                per_mkt = max(2, limit // len(DEFAULT_MARKETS))
+                for mkt in DEFAULT_MARKETS:
+                    merged_cands.extend(screen_mid_small_cap_candidates(market=mkt, limit=per_mkt).get("candidates", []))
+                disc = {"candidates": merged_cands[:limit]}
+                disc_source = "M01_Scraper (mid_small_cap_screener:all) + M02_Analyzer (SM02)"
+        else:
+            cached_candidates = (cached_disc or {}).get("markets", {}).get(market, [])
+            if cached_candidates:
+                disc = {"candidates": cached_candidates[:limit]}
+                disc_source = f"M02_Analyzer (daily_discovery:{market})"
+            else:
+                disc = screen_mid_small_cap_candidates(market=market, limit=limit)
+                disc_source = f"M01_Scraper (mid_small_cap_screener:{market}) + M02_Analyzer (SM02)"
         s2m01_universe = [
             {
                 "ticker": c["ticker"],
@@ -97,7 +129,7 @@ def build_sm01_input(
             for c in disc.get("candidates", [])
         ]
         return {
-            "source": f"M01_Scraper (mid_small_cap_screener:{market}) + M02_Analyzer (SM02)",
+            "source": disc_source,
             "cap_tier": cap_tier,
             "nav": nav,
             "s2m01_universe": s2m01_universe,

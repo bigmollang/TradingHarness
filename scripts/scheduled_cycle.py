@@ -75,6 +75,49 @@ def _check_regular_markets_open() -> dict[str, bool]:
     return statuses
 
 
+def _run_daily_discovery_supply(logger: logging.Logger, dry_run: bool = False) -> dict[str, Any]:
+    """Run M02 daily discovery once per day and supply candidates to M03 and M04."""
+    m02_dir = HARNESS_ROOT / "M02_Analyzer"
+    if str(m02_dir) not in sys.path:
+        sys.path.insert(0, str(m02_dir))
+    from daily_discovery import load_latest_discovery  # type: ignore[import-not-found]
+
+    today_cached = load_latest_discovery(max_age_days=0)
+    if today_cached:
+        return {"status": "already_discovered_today", "generated_date": today_cached.get("generated_date"), "counts": today_cached.get("counts", {})}
+
+    if dry_run:
+        return {"status": "planned_dry_run", "steps": ["M02 daily_discovery.py", "M03 run_strategy.py --source m01-m02", "M04 run_paper_trading.py trial --use-discovery"]}
+
+    steps: list[dict[str, Any]] = []
+    m02_res = _run_subprocess([sys.executable, "-B", "daily_discovery.py"], cwd=m02_dir, timeout_seconds=180)
+    steps.append({"step": "M02_discovery", "returncode": m02_res["returncode"]})
+    logger.info("M02 daily_discovery rc=%s", m02_res["returncode"])
+
+    if m02_res["returncode"] == 0:
+        m03_dir = HARNESS_ROOT / "M03_Strategy"
+        m03_res = _run_subprocess(
+            [sys.executable, "-B", "scripts/run_strategy.py", "--source", "m01-m02", "--market", "all", "--output", "json"],
+            cwd=m03_dir,
+            timeout_seconds=180,
+        )
+        steps.append({"step": "M03_all", "returncode": m03_res["returncode"]})
+        logger.info("M03 strategy (all) rc=%s", m03_res["returncode"])
+
+        m04_dir = HARNESS_ROOT / "M04_PaperTrading"
+        m04_res = _run_subprocess(
+            [sys.executable, "-B", "scripts/run_paper_trading.py", "trial", "--use-discovery"],
+            cwd=m04_dir,
+            timeout_seconds=180,
+        )
+        steps.append({"step": "M04_trial", "returncode": m04_res["returncode"]})
+        logger.info("M04 trial --use-discovery rc=%s", m04_res["returncode"])
+    else:
+        logger.warning("M02 daily_discovery failed: %s", m02_res["stderr_tail"] or m02_res["stdout_tail"])
+
+    return {"status": "completed", "steps": steps}
+
+
 def run_scheduled_cycle(
     regime: str = "normal",
     live_trade: bool = False,
@@ -107,6 +150,9 @@ def run_scheduled_cycle(
     )
     logger.info("M06_Monitor result: %s", json.dumps(m06_result, ensure_ascii=False))
 
+    discovery_result = _run_daily_discovery_supply(logger, dry_run=dry_run)
+    logger.info("Daily discovery supply: %s", json.dumps(discovery_result, ensure_ascii=False))
+
     m05_results: list[dict[str, Any]] = []
     if safety["kill_switch_active"] or safety["m06_blocked"]:
         logger.warning("M05 execution skipped due to safety block: %s", safety.get("reason", ""))
@@ -138,6 +184,7 @@ def run_scheduled_cycle(
         "markets_open": market_open,
         "safety": safety,
         "m06_monitor": m06_result,
+        "daily_discovery_supply": discovery_result,
         "m05_executor": m05_results,
     }
     return summary

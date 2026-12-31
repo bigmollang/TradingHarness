@@ -72,7 +72,44 @@ MARKET_DEFAULTS = {
         "min_adtv": 1_000_000.0,  # $1M/day
         "min_price": 2.0,
     },
+    "japan": {
+        "exchanges": ["TSE"],
+        "min_cap": 15_000_000_000.0,  # 150억 JPY
+        "max_cap": 700_000_000_000.0,  # 7,000억 JPY
+        "min_adtv": 150_000_000.0,  # 1.5억 JPY/day
+        "min_price": 200.0,
+    },
+    "hongkong": {
+        "exchanges": ["HKEX"],
+        "min_cap": 800_000_000.0,  # 8억 HKD
+        "max_cap": 40_000_000_000.0,  # 400억 HKD
+        "min_adtv": 5_000_000.0,  # 500만 HKD/day
+        "min_price": 1.0,
+    },
+    "china": {
+        "exchanges": ["SSE", "SZSE"],
+        "min_cap": 1_000_000_000.0,  # 10억 CNY
+        "max_cap": 40_000_000_000.0,  # 400억 CNY
+        "min_adtv": 10_000_000.0,  # 1,000만 CNY/day
+        "min_price": 2.0,
+    },
+    "uk": {
+        "exchanges": ["LSE"],
+        "min_cap": 80_000_000.0,  # £80M
+        "max_cap": 4_000_000_000.0,  # £4B
+        "min_adtv": 500_000.0,
+        "min_price": 50.0,
+    },
+    "germany": {
+        "exchanges": ["XETR", "FWB"],
+        "min_cap": 100_000_000.0,  # €100M
+        "max_cap": 5_000_000_000.0,  # €5B
+        "min_adtv": 500_000.0,  # €500K/day
+        "min_price": 2.0,
+    },
 }
+
+SUPPORTED_MARKETS: tuple[str, ...] = tuple(MARKET_DEFAULTS.keys())
 
 
 def scan_mid_small_caps(
@@ -85,7 +122,7 @@ def scan_mid_small_caps(
     """Discover mid/small-cap stocks within [min_market_cap, max_market_cap] and liquidity floor."""
     mkt = market.lower()
     if mkt not in MARKET_DEFAULTS:
-        raise ValueError(f"Unsupported market '{market}'. Choose 'korea' or 'america'.")
+        raise ValueError(f"Unsupported market '{market}'. Choose one of: {list(SUPPORTED_MARKETS)}")
 
     cfg = MARKET_DEFAULTS[mkt]
     min_cap = min_market_cap if min_market_cap is not None else cfg["min_cap"]
@@ -128,7 +165,7 @@ def scan_mid_small_caps(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="M01 Mid/Small-Cap Discovery Screener")
-    parser.add_argument("--market", choices=["korea", "america"], default="korea")
+    parser.add_argument("--market", choices=list(SUPPORTED_MARKETS), default="korea")
     parser.add_argument("--min-cap", type=float, default=None)
     parser.add_argument("--max-cap", type=float, default=None)
     parser.add_argument("--min-adtv", type=float, default=None)

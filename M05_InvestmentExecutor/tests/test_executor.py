@@ -265,6 +265,51 @@ class TestEndToEndExecutorWorkflow(unittest.TestCase):
         with self.assertRaises(m05_config.ReconciliationError):
             brokerage_client.execute_trades(live=False, dry_run=True)
 
+    def test_market_hours_defer_and_no_reserve_orders(self) -> None:
+        from unittest.mock import MagicMock, patch
+
+        capital_allocator.confirm_deposit(confirmed=True, actual_amount_krw=5_000_000, note="Market hours test")
+        capital_allocator.allocate_capital(regime_override="SIDEWAYS")
+
+        mock_client = MagicMock()
+        mock_client.is_ready.return_value = True
+        mock_client.fetch_domestic_holdings.return_value = []
+        mock_client.fetch_overseas_holdings.return_value = []
+        mock_client.fetch_overseas_current_price.return_value = 140.5
+        mock_client.place_overseas_cash_order.return_value = {"rt_cd": "0", "msg_cd": "APBK0013", "msg1": "OK"}
+        mock_client.place_domestic_cash_order.return_value = {"rt_cd": "0", "msg_cd": "APBK0013", "msg1": "OK"}
+
+        with patch.object(brokerage_client, "KISOrderClient", return_value=mock_client), \
+             patch.object(brokerage_client, "check_brokerage_env", return_value={"brokers": {"KIS": {"ready_for_live": True}}, "missing_for_live_kis": []}):
+            # 1. Outside regular market hours: defer all live orders, never call reserve APIs
+            with patch.object(brokerage_client, "_is_market_regular_open", return_value=False):
+                closed_res = brokerage_client.execute_trades(live=True, dry_run=False)
+                self.assertEqual(closed_res["executed_count"], 0)
+                self.assertGreater(closed_res["deferred_market_closed_count"], 0)
+                mock_client.place_overseas_cash_order.assert_not_called()
+                mock_client.place_overseas_reserve_order.assert_not_called()
+                mock_client.place_domestic_cash_order.assert_not_called()
+                mock_client.place_domestic_reserve_sell.assert_not_called()
+
+            # 2. Inside regular market hours: execute live orders with live overseas price
+            with patch.object(brokerage_client, "_is_market_regular_open", return_value=True):
+                open_res = brokerage_client.execute_trades(live=True, dry_run=False)
+                self.assertGreater(open_res["executed_count"], 0)
+                self.assertEqual(open_res["deferred_market_closed_count"], 0)
+                nvda_orders = [o for o in open_res["orders"] if o["symbol"] == "NVDA"]
+                self.assertEqual(len(nvda_orders), 1)
+                self.assertEqual(nvda_orders[0]["price_local"], 140.5)
+                mock_client.place_overseas_reserve_order.assert_not_called()
+                mock_client.place_domestic_reserve_sell.assert_not_called()
+
+            # 3. sync_exit_orders outside KRX market hours defers without calling reserve sell API
+            with patch.object(brokerage_client, "_is_market_regular_open", return_value=False):
+                sync_res = brokerage_client.sync_exit_orders(live=True, dry_run=False, refresh=True)
+                kr_positions = [p for p in sync_res["positions"] if not p["market"].startswith("US")]
+                self.assertGreater(len(kr_positions), 0)
+                self.assertTrue(all(p["take_profit_order_status"] == "AWAITING_MARKET_OPEN" for p in kr_positions))
+                mock_client.place_domestic_reserve_sell.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

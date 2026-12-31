@@ -75,7 +75,12 @@ def main() -> None:
     )
     parser.add_argument("--source", choices=["demo", "file", "m01-m02"], default="demo")
     parser.add_argument("--cap-tier", choices=["mid-small", "all"], default="mid-small", help="Cap tier for SM01/SM04 m01-m02 discovery.")
-    parser.add_argument("--market", choices=["korea", "america"], default="korea", help="Market for mid-small discovery.")
+    parser.add_argument(
+        "--market",
+        choices=["korea", "america", "japan", "hongkong", "china", "uk", "germany", "all"],
+        default="korea",
+        help="Market for mid-small discovery.",
+    )
     parser.add_argument("--input", help="Optional JSON input file (used when target != all).")
     parser.add_argument("--demo", action="store_true", help="Run with built-in demo data.")
     parser.add_argument("--output", choices=["table", "json"], default="table")
@@ -88,7 +93,9 @@ def main() -> None:
     for t in targets:
         mod = _load_module(f"m03_{t}", SKILL_SCRIPTS[t])
         if args.source == "m01-m02" and not args.demo and t in PROVIDER_BUILDERS:
-            if t in ("sm01", "sm04"):
+            if t == "sm01":
+                data = PROVIDER_BUILDERS[t](cap_tier=args.cap_tier, market=args.market, use_cached_discovery=True)
+            elif t == "sm04":
                 data = PROVIDER_BUILDERS[t](cap_tier=args.cap_tier, market=args.market)
             else:
                 data = PROVIDER_BUILDERS[t]()

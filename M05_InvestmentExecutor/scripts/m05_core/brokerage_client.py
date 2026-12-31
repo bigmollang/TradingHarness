@@ -54,6 +54,21 @@ def _fetch_m03_signals() -> dict[str, Any]:
         return {}
 
 
+def _is_market_regular_open(is_us: bool, now: datetime | None = None) -> bool:
+    """Return True only when the target exchange (US or KRX) is in regular trading hours."""
+    m01_scrapers = M01_ROOT / "scrapers"
+    if m01_scrapers.exists() and str(m01_scrapers) not in sys.path:
+        sys.path.insert(0, str(m01_scrapers))
+    try:
+        import market_hours  # type: ignore[import-not-found]
+
+        status = market_hours.get_market_status("US" if is_us else "KRX", now=now)
+        return bool(status.get("is_regular_open", False))
+    except Exception as exc:
+        logger.warning("Market-hours check failed (fail-close): %s", exc)
+        return False
+
+
 def _default_symbol_for_group(group: str, small_cap: bool = False) -> tuple[str, str, float, str]:
     """Return (symbol, market, reference_price_krw_or_usd, exchange_code) for strategy group.
 
@@ -260,9 +275,9 @@ class KISOrderClient:
         qty: int,
         price_usd: float,
         exchange_code: str = "NASD",
-        fallback_reserve: bool = True,
+        fallback_reserve: bool = False,
     ) -> dict[str, Any]:
-        """Submit US overseas stock/ETF cash order, auto-falling back to reserve order on APBK0918."""
+        """Submit US overseas stock/ETF cash order during regular market hours (no auto-reserve fallback)."""
         if not self.is_ready():
             raise RuntimeError("KIS account credentials incomplete in M01_Scraper/.env")
         token = self._get_token()
@@ -454,6 +469,8 @@ def execute_trades(
     strategy_filter: str | None = None,
     skip_filled_today: bool = True,
     data_origin: str = "LIVE",
+    enforce_market_hours: bool = True,
+    now: datetime | None = None,
 ) -> dict[str, Any]:
     """Execute domestic & overseas trades for allocated strategies, enforcing risk guardrails."""
     normalized_origin = guard_execution_data_origin(data_origin, context="M05.execute_trades")
@@ -504,6 +521,7 @@ def execute_trades(
         if pos.get("take_profit_order_status") == "PENDING_ENTRY_FILL"
     }
     skipped_idempotent: list[str] = []
+    deferred_market_closed: list[dict[str, str]] = []
 
     for alloc in plan.get("allocations", [])[:max_strategies]:
         if strategy_filter and alloc.get("strategy_id") != strategy_filter:
@@ -517,6 +535,22 @@ def execute_trades(
         group = alloc.get("parent_group", "SM01")
         symbol, market, ref_price, exch = _default_symbol_for_group(group, small_cap=(allocated_krw < 2_000_000))
         is_us = market.startswith("US")
+
+        if not dry_run and enforce_market_hours and not _is_market_regular_open(is_us=is_us, now=now):
+            logger.info("Market closed for %s (%s); deferring order until regular market hours.", symbol, market)
+            deferred_market_closed.append({
+                "strategy_id": alloc["strategy_id"],
+                "symbol": symbol,
+                "market": market,
+                "reason": "MARKET_CLOSED_AWAITING_OPEN",
+            })
+            continue
+
+        if not dry_run and is_us and client.is_ready():
+            live_px = client.fetch_overseas_current_price(symbol, exchange_code=exch)
+            if live_px and live_px > 0:
+                ref_price = live_px
+
         ref_price_krw = ref_price * fx_rate if is_us else ref_price
 
         # Guardrail: max 35% of strategy capital in a single initial order
@@ -599,10 +633,12 @@ def execute_trades(
     ledger["last_updated"] = datetime.now().isoformat(timespec="seconds")
     ledger_path.write_text(json.dumps(ledger, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    exit_sync = sync_exit_orders(live=live, dry_run=dry_run)
+    exit_sync = sync_exit_orders(live=live, dry_run=dry_run, now=now)
     return {
         "executed_count": len(executed_orders),
         "skipped_idempotent_count": len(skipped_idempotent),
+        "deferred_market_closed_count": len(deferred_market_closed),
+        "deferred_market_closed": deferred_market_closed,
         "mode": "LIVE" if (live and not dry_run) else ("PAPER" if not dry_run else "DRY_RUN"),
         "orders": executed_orders,
         "exit_sync": exit_sync,
@@ -616,6 +652,7 @@ def sync_exit_orders(
     refresh: bool = False,
     latest_prices: dict[str, float] | None = None,
     data_origin: str = "LIVE",
+    now: datetime | None = None,
 ) -> dict[str, Any]:
     """Automatically register M02+M03+M04 exit/stop/pyramiding levels and place sell reservations."""
     guard_execution_data_origin(data_origin, context="M05.sync_exit_orders")
@@ -761,43 +798,42 @@ def sync_exit_orders(
                 {"leg": "TP2", "qty": partial["tp2_qty"], "price": partial["tp2_price"], "status": "DRY_RUN"},
             ]
         elif live and client.is_ready() and not market.startswith("US"):
-            # Domestic KRX: submit split TP1 + TP2 reservation sell orders
-            now_hm = datetime.now().hour * 100 + datetime.now().minute
-            legs = []
-            if partial["tp1_qty"] > 0:
-                legs.append(("TP1", partial["tp1_qty"], int(partial["tp1_price"])))
-            if partial["tp2_qty"] > 0:
-                legs.append(("TP2", partial["tp2_qty"], int(partial["tp2_price"])))
+            # Domestic KRX: submit split TP1 + TP2 cash sell orders only during regular market hours
+            if not _is_market_regular_open(is_us=False, now=now):
+                tp_status = "AWAITING_MARKET_OPEN"
+                tp_msg1 = "KRX market closed; deferred exit order until regular market hours."
+                split_orders = prev.get("split_tp_orders", [])
+            else:
+                legs = []
+                if partial["tp1_qty"] > 0:
+                    legs.append(("TP1", partial["tp1_qty"], int(partial["tp1_price"])))
+                if partial["tp2_qty"] > 0:
+                    legs.append(("TP2", partial["tp2_qty"], int(partial["tp2_price"])))
 
-            split_orders = []
-            all_ok = True
-            for leg_name, leg_qty, leg_price in legs:
-                if 900 <= now_hm < 1530:
+                split_orders = []
+                all_ok = True
+                for leg_name, leg_qty, leg_price in legs:
                     res = client.place_domestic_cash_order(
                         symbol=sym, side="SELL", qty=leg_qty, price=leg_price
                     )
-                else:
-                    res = client.place_domestic_reserve_sell(
-                        symbol=sym, qty=leg_qty, price_krw=leg_price
+                    leg_rt = str(res.get("rt_cd", "ERR"))
+                    if leg_rt != "0":
+                        all_ok = False
+                    split_orders.append(
+                        {
+                            "leg": leg_name,
+                            "qty": leg_qty,
+                            "price": leg_price,
+                            "status": leg_rt,
+                            "msg_cd": str(res.get("msg_cd", "")),
+                            "msg1": str(res.get("msg1", "")).strip(),
+                        }
                     )
-                leg_rt = str(res.get("rt_cd", "ERR"))
-                if leg_rt != "0":
-                    all_ok = False
-                split_orders.append(
-                    {
-                        "leg": leg_name,
-                        "qty": leg_qty,
-                        "price": leg_price,
-                        "status": leg_rt,
-                        "msg_cd": str(res.get("msg_cd", "")),
-                        "msg1": str(res.get("msg1", "")).strip(),
-                    }
+                tp_status = "0" if all_ok else "ERR"
+                tp_msg_cd = split_orders[-1]["msg_cd"] if split_orders else ""
+                tp_msg1 = f"Split TP ({len(split_orders)} legs): " + ", ".join(
+                    f"{o['leg']} {o['qty']}@{o['price']}={o['status']}" for o in split_orders
                 )
-            tp_status = "0" if all_ok else "ERR"
-            tp_msg_cd = split_orders[-1]["msg_cd"] if split_orders else ""
-            tp_msg1 = f"Split TP ({len(split_orders)} legs): " + ", ".join(
-                f"{o['leg']} {o['qty']}@{o['price']}={o['status']}" for o in split_orders
-            )
 
         pos_record = {
             "symbol": sym,

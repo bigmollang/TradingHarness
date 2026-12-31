@@ -29,6 +29,27 @@ from m04_core import (
 )
 
 
+def _resolve_discovery_tickers(default_tickers: list[str], use_discovery: bool) -> list[str]:
+    if not use_discovery:
+        return default_tickers
+    m02_root = Path(__file__).resolve().parents[2] / "M02_Analyzer"
+    if m02_root.exists() and str(m02_root) not in sys.path:
+        sys.path.insert(0, str(m02_root))
+    try:
+        from daily_discovery import get_discovery_tickers  # type: ignore[import-not-found]
+
+        discovered = get_discovery_tickers(top_n_per_market=3, max_age_days=1)
+        if discovered:
+            merged: list[str] = []
+            for sym in discovered + default_tickers:
+                if sym not in merged:
+                    merged.append(sym)
+            return merged
+    except Exception:
+        pass
+    return default_tickers
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="M04_PaperTrading Unified CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -40,11 +61,13 @@ def main() -> None:
     p_val = sub.add_parser("validate", help="Validate all M03 strategies across scenarios.")
     p_val.add_argument("--ticker", default="KRX:005930")
     p_val.add_argument("--source", choices=["auto", "live", "cache", "fallback"], default="auto")
+    p_val.add_argument("--use-discovery", action="store_true", help="Use top ticker from M02 daily discovery if available")
     p_val.add_argument("--save-report", action="store_true")
     p_val.add_argument("--output", choices=["markdown", "json"], default="markdown")
 
     p_trial = sub.add_parser("trial", help="Run periodic market anomaly scan & register new scenarios.")
     p_trial.add_argument("--tickers", default="KRX:005930,NASDAQ:NVDA,SP:SPX")
+    p_trial.add_argument("--use-discovery", action="store_true", help="Merge top tickers from M02 daily discovery")
     p_trial.add_argument("--source", choices=["auto", "live", "cache", "fallback"], default="auto")
 
     p_imp = sub.add_parser("improve", help="Run Walk-Forward IS/OOS optimization for a strategy.")
@@ -85,7 +108,8 @@ def main() -> None:
         )
 
     elif args.command == "validate":
-        scenarios = build_all_scenarios(ticker=args.ticker, source=args.source)
+        target_ticker = _resolve_discovery_tickers([args.ticker], getattr(args, "use_discovery", False))[0]
+        scenarios = build_all_scenarios(ticker=target_ticker, source=args.source)
         report = evaluate_all_strategies(scenarios)
         detect_m03_changes(update_cache=True)
         record_trial_run()
@@ -98,8 +122,10 @@ def main() -> None:
             print(render_evaluation_markdown(report))
 
     elif args.command == "trial":
+        base_tickers = [x.strip() for x in args.tickers.split(",") if x.strip()]
+        target_tickers = _resolve_discovery_tickers(base_tickers, getattr(args, "use_discovery", False))
         results = []
-        for t in [x.strip() for x in args.tickers.split(",") if x.strip()]:
+        for t in target_tickers:
             snap, spec, saved = identify_and_register_new_scenario(ticker=t, source=args.source)
             results.append(
                 {
