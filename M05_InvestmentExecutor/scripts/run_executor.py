@@ -44,6 +44,7 @@ def main() -> None:
     p_exec.add_argument("--submit-api", action="store_true", help="Actually call KIS order API (otherwise dry-run ledger)")
     p_exec.add_argument("--max-strategies", type=int, default=5)
     p_exec.add_argument("--strategy", help="Optional single strategy_id to execute/retry")
+    p_exec.add_argument("--use-discovery", action="store_true", help="Select KIS-tradable picks from M02 daily_discovery.json")
 
     p_exit = sub.add_parser("sync-exits", help="Sync M02+M03+M04 stop-loss/take-profit/pyramiding rules and place sell reservations")
     p_exit.add_argument("--live", action="store_true", help="Submit live reservation sell orders to KIS")
@@ -70,6 +71,7 @@ def main() -> None:
             dry_run=not args.submit_api,
             max_strategies=args.max_strategies,
             strategy_filter=args.strategy,
+            use_discovery=args.use_discovery,
         )
     elif args.command == "sync-exits":
         result = sync_exit_orders(live=args.live, dry_run=not args.submit_api, refresh=args.refresh)

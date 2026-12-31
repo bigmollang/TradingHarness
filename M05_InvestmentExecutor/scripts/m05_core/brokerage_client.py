@@ -69,6 +69,53 @@ def _is_market_regular_open(is_us: bool, now: datetime | None = None) -> bool:
         return False
 
 
+def _resolve_symbol_from_discovery(
+    group: str,
+    default_tuple: tuple[str, str, float, str],
+    allocated_krw: float,
+    fx_rate: float,
+    used_symbols: set[str],
+) -> tuple[str, str, float, str]:
+    """Select an eligible KIS-tradable pick from M02 daily_discovery.json horizons."""
+    m02_root = M01_ROOT.parent / "M02_Analyzer"
+    if m02_root.exists() and str(m02_root) not in sys.path:
+        sys.path.insert(0, str(m02_root))
+    try:
+        from daily_discovery import load_latest_discovery  # type: ignore[import-not-found]
+
+        disc = load_latest_discovery(max_age_days=1)
+        if not disc or str(disc.get("data_origin", "")).upper() not in ("LIVE", "CACHE"):
+            return default_tuple
+        horizons = disc.get("horizons", {})
+        preferred_order = ("long", "medium", "short") if group in ("SM01", "SM02", "SM06") else ("short", "medium", "long")
+        candidates: list[dict[str, Any]] = []
+        for h_key in preferred_order:
+            candidates.extend(horizons.get(h_key, []))
+
+        budget_krw = allocated_krw * 0.35
+        for cand in candidates:
+            raw_ticker = str(cand.get("ticker", "")).strip()
+            if ":" not in raw_ticker:
+                continue
+            exch_raw, sym = raw_ticker.split(":", 1)
+            exch_up = exch_raw.upper()
+            if sym in used_symbols:
+                continue
+            price = float(cand.get("price") or 0.0)
+            if price <= 0:
+                continue
+            if exch_up in ("KRX", "KOSDAQ"):
+                if budget_krw >= price:
+                    return (sym, "KOSPI" if exch_up == "KRX" else "KOSDAQ", price, "KRX")
+            elif exch_up in ("NASDAQ", "NYSE", "AMEX"):
+                exch_kis = "NASD" if exch_up == "NASDAQ" else exch_up
+                if budget_krw >= price * fx_rate:
+                    return (sym, "US_STOCK", price, exch_kis)
+    except Exception:
+        pass
+    return default_tuple
+
+
 def _default_symbol_for_group(group: str, small_cap: bool = False) -> tuple[str, str, float, str]:
     """Return (symbol, market, reference_price_krw_or_usd, exchange_code) for strategy group.
 
@@ -470,6 +517,7 @@ def execute_trades(
     skip_filled_today: bool = True,
     data_origin: str = "LIVE",
     enforce_market_hours: bool = True,
+    use_discovery: bool = False,
     now: datetime | None = None,
 ) -> dict[str, Any]:
     """Execute domestic & overseas trades for allocated strategies, enforcing risk guardrails."""
@@ -486,6 +534,26 @@ def execute_trades(
     exits_path = STATE_DIR / "exit_orders.json"
     exits_state = json.loads(exits_path.read_text(encoding="utf-8")) if exits_path.exists() else {"positions": {}}
     reconcile_exit_state(exits_state.get("positions", {}))
+
+    # Always consult M02 + M06; during intraday M06 event_surge (CRISIS), pause new BUY entries
+    if not dry_run:
+        from .capital_allocator import detect_current_regime
+
+        directive = detect_current_regime(now=now)
+        if directive.get("priority_authority") == "M06_MONITOR_INTRADAY" and directive.get("regime") == "CRISIS":
+            logger.warning("Intraday M06 event_surge (CRISIS) active; pausing new BUY orders, syncing exits only.")
+            exit_sync = sync_exit_orders(live=live, dry_run=dry_run, now=now)
+            return {
+                "executed_count": 0,
+                "skipped_idempotent_count": 0,
+                "deferred_market_closed_count": 0,
+                "deferred_market_closed": [],
+                "paused_by_m06_crisis": True,
+                "directive": directive,
+                "mode": "LIVE" if (live and not dry_run) else ("PAPER" if not dry_run else "DRY_RUN"),
+                "orders": [],
+                "exit_sync": exit_sync,
+            }
 
     env_status = check_brokerage_env()
     if live and not env_status["brokers"]["KIS"]["ready_for_live"]:
@@ -522,6 +590,7 @@ def execute_trades(
     }
     skipped_idempotent: list[str] = []
     deferred_market_closed: list[dict[str, str]] = []
+    used_discovery_symbols: set[str] = set()
 
     for alloc in plan.get("allocations", [])[:max_strategies]:
         if strategy_filter and alloc.get("strategy_id") != strategy_filter:
@@ -533,7 +602,18 @@ def execute_trades(
         if allocated_krw <= 0:
             continue
         group = alloc.get("parent_group", "SM01")
-        symbol, market, ref_price, exch = _default_symbol_for_group(group, small_cap=(allocated_krw < 2_000_000))
+        default_sym = _default_symbol_for_group(group, small_cap=(allocated_krw < 2_000_000))
+        if use_discovery:
+            symbol, market, ref_price, exch = _resolve_symbol_from_discovery(
+                group=group,
+                default_tuple=default_sym,
+                allocated_krw=allocated_krw,
+                fx_rate=fx_rate,
+                used_symbols=used_discovery_symbols,
+            )
+            used_discovery_symbols.add(symbol)
+        else:
+            symbol, market, ref_price, exch = default_sym
         is_us = market.startswith("US")
 
         if not dry_run and enforce_market_hours and not _is_market_regular_open(is_us=is_us, now=now):

@@ -45,6 +45,36 @@ STRATEGY_WEIGHTS = {
     "sm06": 0.25,
 }
 
+
+def compute_regime_adjusted_weights(regime: str | None) -> dict[str, float]:
+    """Dynamically adjust M03 strategy weights from M02 market-open recommended regime."""
+    w = dict(STRATEGY_WEIGHTS)
+    reg = str(regime or "SIDEWAYS").upper()
+    if reg == "BULL":
+        w["sm01"] += 0.06
+        w["sm04"] += 0.05
+        w["sm06"] += 0.04
+        w["sm02"] -= 0.04
+        w["sm05"] -= 0.05
+        w["sm03"] -= 0.06
+    elif reg == "HIGH_VOL":
+        w["sm05"] += 0.09
+        w["sm02"] += 0.06
+        w["sm03"] += 0.03
+        w["sm01"] -= 0.08
+        w["sm04"] -= 0.05
+        w["sm06"] -= 0.05
+    elif reg == "BEAR":
+        w["sm02"] += 0.10
+        w["sm05"] += 0.08
+        w["sm03"] += 0.02
+        w["sm01"] -= 0.09
+        w["sm04"] -= 0.06
+        w["sm06"] -= 0.05
+    clamped = {k: max(0.04, v) for k, v in w.items()}
+    total = sum(clamped.values())
+    return {k: round(v / total, 4) for k, v in clamped.items()}
+
 SKILL_SCRIPTS = {
     "universal": SKILLS_ROOT / "m03-universal-rules" / "scripts" / "check_trade_rules.py",
     "sm01": SKILLS_ROOT / "sm01-directional-equity" / "scripts" / "run_sm01.py",
@@ -128,9 +158,13 @@ def main() -> None:
 
         outlook_data = load_latest_outlook(max_age_days=1)
         if outlook_data:
+            global_reg = outlook_data.get("global_recommended_regime", "SIDEWAYS")
+            adjusted_weights = compute_regime_adjusted_weights(global_reg)
+            combined["strategy_weights"] = adjusted_weights
             combined["MARKET_OPEN_OUTLOOK"] = {
                 "generated_date": outlook_data.get("generated_date"),
-                "global_recommended_regime": outlook_data.get("global_recommended_regime"),
+                "global_recommended_regime": global_reg,
+                "weights_adjusted_for_regime": global_reg,
                 "markets": {
                     m: {
                         "outlook": v.get("outlook"),

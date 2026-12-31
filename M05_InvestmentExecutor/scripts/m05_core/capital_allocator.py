@@ -51,10 +51,204 @@ def _load_live_overrides() -> dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def detect_current_regime(regime_override: str | None = None) -> dict[str, Any]:
-    """Detect current market regime using M04 regime_detector when available, or fallback."""
+_M02_MKT_TO_CANONICAL: dict[str, str] = {
+    "korea": "KRX",
+    "krx": "KRX",
+    "kospi": "KRX",
+    "kosdaq": "KRX",
+    "kr_etf_equity": "KRX",
+    "kr_etf_overseas": "KRX",
+    "america": "US",
+    "us": "US",
+    "us_stock": "US",
+    "us_etf": "US",
+    "nasd": "US",
+    "nasdaq": "US",
+    "nyse": "US",
+    "amex": "US",
+    "japan": "JPX",
+    "jpx": "JPX",
+    "tse": "JPX",
+    "uk": "LSE",
+    "lse": "LSE",
+    "hongkong": "HKEX",
+    "hkex": "HKEX",
+    "china": "SSE",
+    "sse": "SSE",
+    "szse": "SSE",
+    "germany": "XETR",
+    "xetr": "XETR",
+    "fwb": "XETR",
+}
+
+_M06_REGIME_MAP: dict[str, str] = {
+    "event_surge": "CRISIS",
+    "volatility_alert": "HIGH_VOL",
+    "normal": "SIDEWAYS",
+}
+
+
+def resolve_adaptive_markets(
+    now: datetime | None = None,
+) -> dict[str, Any]:
+    """Adaptively derive target markets from held positions, allocations, and M02 discovery."""
+    markets: set[str] = set()
+
+    # 1. Held positions (exit_orders.json)
+    exits_path = STATE_DIR / "exit_orders.json"
+    if exits_path.exists():
+        try:
+            exits = json.loads(exits_path.read_text(encoding="utf-8"))
+            for pos in exits.get("positions", {}).values():
+                raw_m = str(pos.get("market", "")).lower()
+                if raw_m in _M02_MKT_TO_CANONICAL:
+                    markets.add(_M02_MKT_TO_CANONICAL[raw_m])
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    # 2. Recent/active discovery picks (M02 daily_discovery.json)
+    m02_root = M04_ROOT.parent / "M02_Analyzer"
+    if m02_root.exists() and str(m02_root) not in sys.path:
+        sys.path.insert(0, str(m02_root))
+    try:
+        from daily_discovery import load_latest_discovery  # type: ignore[import-not-found]
+
+        disc = load_latest_discovery(max_age_days=1) or {}
+        for h_items in disc.get("horizons", {}).values():
+            for cand in h_items:
+                raw_m = str(cand.get("market", "")).lower()
+                if raw_m in _M02_MKT_TO_CANONICAL:
+                    markets.add(_M02_MKT_TO_CANONICAL[raw_m])
+    except Exception:
+        pass
+
+    # Default baseline only if zero positions and zero discovery exist
+    if not markets:
+        markets = {"KRX", "US"}
+
+    # Check open status via M01 market_hours where supported
+    m01_scrapers = M04_ROOT.parent / "M01_Scraper" / "scrapers"
+    if m01_scrapers.exists() and str(m01_scrapers) not in sys.path:
+        sys.path.insert(0, str(m01_scrapers))
+
+    open_markets: list[str] = []
+    market_status: dict[str, bool] = {}
+    try:
+        import market_hours  # type: ignore[import-not-found]
+
+        for mkt in sorted(markets):
+            if mkt in ("KRX", "US", "JPX", "LSE"):
+                st = market_hours.get_market_status(mkt, now=now)
+                is_open = bool(st.get("is_regular_open", False))
+            else:
+                is_open = False
+            market_status[mkt] = is_open
+            if is_open:
+                open_markets.append(mkt)
+    except Exception:
+        market_status = {m: False for m in sorted(markets)}
+
+    return {
+        "active_markets": sorted(markets),
+        "open_markets": open_markets,
+        "any_market_open": bool(open_markets),
+        "market_status": market_status,
+    }
+
+
+def resolve_m02_m06_directive(
+    m02_regime: str | None = None,
+    m06_regime_raw: str | None = None,
+    any_market_open: bool | None = None,
+    now: datetime | None = None,
+) -> dict[str, Any]:
+    """Always consult BOTH M02 and M06; on conflict, prefer M02 after-hours and M06 intraday."""
+    market_ctx = resolve_adaptive_markets(now=now)
+    is_intraday = market_ctx["any_market_open"] if any_market_open is None else bool(any_market_open)
+
+    # Read M02 market-open outlook if not overridden
+    m02_val = m02_regime
+    if m02_val is None:
+        m02_root = M04_ROOT.parent / "M02_Analyzer"
+        if m02_root.exists() and str(m02_root) not in sys.path:
+            sys.path.insert(0, str(m02_root))
+        try:
+            from market_open_outlook import load_latest_outlook  # type: ignore[import-not-found]
+
+            outlook = load_latest_outlook(max_age_days=1)
+            if outlook and str(outlook.get("data_origin", "")).upper() == "LIVE":
+                rec = str(outlook.get("global_recommended_regime", "")).upper()
+                if rec in ("BULL", "BEAR", "SIDEWAYS", "HIGH_VOL", "STAGFLATION", "CRISIS"):
+                    m02_val = rec
+        except Exception:
+            pass
+
+    # Read M06 Monitor cycle_state.json if not overridden
+    m06_raw = m06_regime_raw
+    if m06_raw is None:
+        m06_state_path = M04_ROOT.parent / "M06_Monitor" / "memory" / "cycle_state.json"
+        if m06_state_path.exists():
+            try:
+                m06_state = json.loads(m06_state_path.read_text(encoding="utf-8"))
+                m06_raw = str(m06_state.get("last_regime", "")).strip().lower() or None
+            except (OSError, json.JSONDecodeError):
+                pass
+
+    m06_mapped = _M06_REGIME_MAP.get(str(m06_raw or "").lower()) if m06_raw else None
+
+    conflict = bool(m02_val and m06_mapped and m02_val != m06_mapped)
+    if m02_val and m06_mapped:
+        if conflict:
+            if is_intraday:
+                chosen = m06_mapped
+                authority = "M06_MONITOR_INTRADAY"
+            else:
+                chosen = m02_val
+                authority = "M02_ANALYZER_AFTER_HOURS"
+        else:
+            chosen = m06_mapped if is_intraday else m02_val
+            authority = "M02_M06_ALIGNED"
+    elif m06_mapped and is_intraday:
+        chosen = m06_mapped
+        authority = "M06_MONITOR_INTRADAY"
+    elif m02_val:
+        chosen = m02_val
+        authority = "M02_ANALYZER_AFTER_HOURS"
+    elif m06_mapped:
+        chosen = m06_mapped
+        authority = "M06_MONITOR_FALLBACK"
+    else:
+        return {
+            "found": False,
+            "m02_directive": m02_val,
+            "m06_directive_raw": m06_raw,
+            "m06_directive": m06_mapped,
+            "conflict_detected": False,
+            "priority_authority": "NONE",
+            **market_ctx,
+        }
+
+    return {
+        "found": True,
+        "regime": chosen,
+        "source": authority,
+        "data_origin": "LIVE",
+        "m02_directive": m02_val,
+        "m06_directive_raw": m06_raw,
+        "m06_directive": m06_mapped,
+        "conflict_detected": conflict,
+        "priority_authority": authority,
+        **market_ctx,
+    }
+
+
+def detect_current_regime(regime_override: str | None = None, now: datetime | None = None) -> dict[str, Any]:
+    """Always consult M02 + M06 simultaneously (after-hours: M02 wins; intraday: M06 wins)."""
     if regime_override:
         return {"regime": regime_override.upper(), "source": "user_override", "data_origin": "LIVE"}
+    dual = resolve_m02_m06_directive(now=now)
+    if dual.get("found"):
+        return dual
 
     m04_scripts = M04_ROOT / "scripts"
     if m04_scripts.exists() and str(m04_scripts) not in sys.path:
@@ -313,6 +507,12 @@ def allocate_capital(regime_override: str | None = None, data_origin: str | None
         "total_confirmed_krw": int(total_capital),
         "current_regime": current_regime,
         "regime_source": regime_info["source"],
+        "m02_directive": regime_info.get("m02_directive"),
+        "m06_directive": regime_info.get("m06_directive"),
+        "conflict_detected": bool(regime_info.get("conflict_detected", False)),
+        "priority_authority": regime_info.get("priority_authority", regime_info["source"]),
+        "active_markets": regime_info.get("active_markets", []),
+        "open_markets": regime_info.get("open_markets", []),
         "cash_reserve_krw": int(unallocated_to_cash),
         "cash_reserve_pct": round((unallocated_to_cash / total_capital) * 100, 2),
         "allocated_total_krw": int(allocated_sum),

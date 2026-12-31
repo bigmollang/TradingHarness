@@ -187,7 +187,7 @@ def run_scheduled_cycle(
         logger.info("M05 live execution not requested (--live-trade omitted).")
     elif any_open or dry_run:
         m05_cwd = HARNESS_ROOT / "M05_InvestmentExecutor"
-        exec_cmd = [sys.executable, "-B", "scripts/run_executor.py", "execute"]
+        exec_cmd = [sys.executable, "-B", "scripts/run_executor.py", "execute", "--use-discovery"]
         exit_cmd = [sys.executable, "-B", "scripts/run_executor.py", "sync-exits"]
         if live_trade and not dry_run:
             exec_cmd.extend(["--live", "--submit-api"])
