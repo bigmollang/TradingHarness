@@ -670,6 +670,12 @@ def select_horizon_top_picks(
                     enriched["sm06_score"] = _safe_float(t_ov["sm06_score"], enriched.get("sm06_score", 50.0))
                 if t_ov.get("note"):
                     enriched["ai_qualitative_note"] = str(t_ov["note"])
+                if t_ov.get("intro"):
+                    enriched["company_intro"] = str(t_ov["intro"])
+
+            if not enriched.get("company_intro"):
+                sec_disp = str(c.get("sector") or "기타 산업")
+                enriched["company_intro"] = f"{mkt} 시장 {sec_disp} 업계 소속 기업 ({c.get('name') or sym})"
 
             enriched["supply_chain_score"] = _compute_supply_chain_score(enriched, mkt, geo_ctx, t_ov)
 

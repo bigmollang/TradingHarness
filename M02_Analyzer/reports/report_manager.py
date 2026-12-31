@@ -260,8 +260,10 @@ def save_daily_discovery_report(payload: dict[str, Any]) -> Path:
                 f"| **{h_tag}** | `{ticker}` | {name} | {mkt} | {price_str} | {target_str} | **{ret_str}** | {h_label} (`~{t_date}`) | {reason} |"
             )
 
+            intro_str = str(c.get("company_intro") or f"{mkt} 시장 {c.get('sector') or '기타 산업'} 업계 소속 기업")
             detail_sections.append(
                 f"#### {rank}. `{ticker}` — {name} ({mkt})\n"
+                f"- **기업 소개**: {intro_str}\n"
                 f"- **현재가 / 목표가**: `{price_str}` → **`{target_str}`** (예상 상승 여력: **`{ret_str}`**)\n"
                 f"- **예상 도달 시점**: **{h_label}** (목표 기준일: `{t_date}`)\n"
                 f"- **핵심 지표**: PER `{_fmt_num(c.get('per'))}` · PBR `{_fmt_num(c.get('pbr'))}` · "
@@ -283,6 +285,16 @@ def save_daily_discovery_report(payload: dict[str, Any]) -> Path:
     details_md = "\n".join(detail_sections)
     scan_summary = ", ".join(f"`{m}`: {cnt}개" for m, cnt in counts.items())
     macro_label = payload.get("macro_context", {}).get("regime_label", "-")
+    macro_raw = payload.get("macro_context", {}).get("macro_regime", {})
+    fx_raw = payload.get("macro_context", {}).get("fx_tactical", {})
+    geo_map = payload.get("geopolitical_context", {})
+    geo_rows = "\n".join(
+        f"| `{m}` | {g.get('country_name', m)} (`{g.get('iso', '-')}`) | `{g.get('political_stability_score', '-')}` | "
+        f"`{g.get('tension_relations', 0)}` | **`{g.get('geopolitical_score', '-')}`** | `{g.get('geo_multiplier', 1.0)}` |"
+        for m, g in geo_map.items()
+    )
+    lf_notes = payload.get("lessons_weight_feedback", {}).get("notes", [])
+    lf_md = "\n".join(f"- {n}" for n in lf_notes) if lf_notes else "- 누적된 추가 레슨런 보정 없음"
     ai_applied = "반영됨 (`ai_qualitative_overrides.json`)" if payload.get("ai_overrides_applied") else "대기 중 (1차 정량+매크로+지정학 산출)"
 
     content = f"""# 글로벌 일일 유망종목 발굴 보고서 ({date_str})
@@ -316,8 +328,37 @@ def save_daily_discovery_report(payload: dict[str, Any]) -> Path:
 ---
 
 ## 4. 유의사항 및 SM06 AI 정성평가 연동 안내
-- 위 목표가와 도달 예상일은 **정량 밸류에이션(내재가치 괴리율)·실적 가속도·추세 강도** 기반의 모델 추정치이며, 실제 시장 변동성 및 거시 레짐(`M03_Strategy` / `M05_InvestmentExecutor` 리스크 한도)에 따라 조정될 수 있습니다.
+- 위 목표가와 도달 예상일은 **성장 모멘텀·내재가치 괴리율·추세 속도·변동성·공급망 재편** 기반의 종목별 독립 추정치이며, 실제 시장 변동성 및 거시 레짐(`M03_Strategy` / `M05_InvestmentExecutor` 리스크 한도)에 따라 조정될 수 있습니다.
 - **SM06 정성평가**: 뉴스 기사 및 논문·R&D 과제에 대한 인과적 타당성·병목 여부는 `sm06-innovation-causal-analysis` 스킬을 통해 AI 에이전트가 원문을 직접 검토해 보완합니다.
+
+---
+
+## 5. 트렌드·알파 점수 산출 근거 및 참조자료
+
+### 5.1 트렌드·알파 점수 산출 공식 (0~100점)
+| 점수 항목 | 산출 근거 및 공식 |
+| :--- | :--- |
+| **`Stat Trend` (실적 가속)** | 기본 `50` + `(EPS 최근분기 성장률 - TTM 성장률) × 1.2` + `(매출 최근분기 성장률 - TTM 성장률) × 1.0` + 영업레버리지 보너스(`+12`, EPS 성장 > 매출 성장 > 0 시) |
+| **`Price Trend` (가격 추세)** | 기본 `50` + 이동평균 정배열(`+20` / `>SMA200` `+10` / 하회 `-15`) + 단기·중기 수익률(`1M×0.8 + 3M×0.4`, `-15~+20`) + 과열 패널티(`6M > 80%` 시 `-15`) |
+| **`SM03` (해자·거버넌스)** | 산업구조·경제적 해자·밸류체인 병목·거버넌스 정성 점수 (미평가 시 기본 `50.0`, AI 정성평가 오버라이드 반영) |
+| **`SM06` (R&D·논문·뉴스 인과)** | NTIS 국책과제/OpenAlex 프론티어 논문 집중도 및 뉴스 2차 인과사슬 검증 점수 (미평가 시 기본 `50.0`, AI 정성평가 반영) |
+| **`공급망 재편` (Supply Chain)** | 기본 `45` + 공급망 핵심 섹터(`+18` / 금융·서비스 `-10`) + 우방/안정국 가산(`+10` / 경계국 `-10`) + 매출 성장 가산(`+5~+10`) + `(SM06-50)×0.4` (AI 오버라이드 우선) |
+| **`지정학` (Geopolitical Score)** | `SM01_Geographic` 정치 안정성 점수 - 갈등/제재 관계 패널티(`×4.5`, 최대 `-18`) + 동맹 가산(`×1.5`, 최대 `+6`) → 승수 `0.90~1.06` |
+| **다이나믹 가중치** | 시장 상황(`SM05` 거시 레짐) × 지정학(`SM01`) × 업계 현황(`SM04`·섹터 추세) × 환율(`USD/KRW`) × 개별 리스크(변동성·부채·과열) × 자기학습 피드백(`M05`/`M06`) |
+
+### 5.2 당일 거시·레슨런·지정학 스냅샷
+- **거시 레짐 (`SM05`)**: `{macro_label}` (성장 `{macro_raw.get('growth_trend', '-')}` · 인플레 `{macro_raw.get('inflation_trend', '-')}` · 실질금리 `{macro_raw.get('real_rate_pct', '-')}%` · 장단기차 `{macro_raw.get('yield_curve_10y_2y_bps', '-')}bp` · USD/KRW `{fx_raw.get('usd_krw', '-')}` / 백분위 `{fx_raw.get('usd_krw_percentile', '-')}%`)
+- **자기학습 피드백 (`M05`/`M06`)**:
+{lf_md}
+
+| 시장 | 국가 (ISO) | 정치안정성 | 갈등관계 수 | 지정학 점수 | 승수 |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+{geo_rows}
+
+### 5.3 참조자료 및 데이터 출처
+- **원시 시세·재무·스크리닝 (`M01_Scraper`)**: TradingView 글로벌 7개 시장 스캐너 (`scrapers/mid_small_cap_screener.py`), Google News RSS (`scrapers/google_news_rss_scraper.py`), OpenAlex/NTIS 연구·과제 (`scrapers/research_paper_scraper.py`), FRED/ECOS/Frankfurter 거시 지표 (`scrapers/macro_snapshot.py`)
+- **분석 엔진 (`M02_Analyzer`)**: `SM01_Geographic/data/world_data.json`, `SM02_Quantitative_Analysis/sm02_quant.py`, `SM04_Leading_Alternative_Analysis/sm04_leading.py`, `SM05_Macro_Analysis/sm05_macro.py`, `SM06_Innovation_Causal_Analysis/sm06_innovation_causal.py`, `daily_discovery.py`
+- **AI 정성평가 및 피드백 메모리**: `M02_Analyzer/reports/ai_qualitative_overrides.json`, `M05_InvestmentExecutor/state/executor_lessons.json`, `M06_Monitor/memory/lessons_learned.json`
 """
 
     report_path.write_text(content, encoding="utf-8")
