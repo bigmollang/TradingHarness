@@ -310,6 +310,41 @@ class TestEndToEndExecutorWorkflow(unittest.TestCase):
                 self.assertTrue(all(p["take_profit_order_status"] == "AWAITING_MARKET_OPEN" for p in kr_positions))
                 mock_client.place_domestic_reserve_sell.assert_not_called()
 
+    def test_reconcile_blocks_exit_price_inversion_and_dryrun_preserves_live(self) -> None:
+        # 1. Price inversion (stop_loss >= take_profit) must raise ReconciliationError
+        inverted = {
+            "360750": {
+                "qty": 23,
+                "stop_loss_price": 23110.0,
+                "take_profit_price": 21090.0,
+                "split_tp_orders": [],
+            }
+        }
+        with self.assertRaises(m05_config.ReconciliationError):
+            brokerage_client.reconcile_exit_state(inverted)
+
+        # 2. DRY_RUN sync_exit_orders must preserve live-rebased entry_price & status
+        capital_allocator.confirm_deposit(confirmed=True, actual_amount_krw=5_000_000, note="Preserve live test")
+        capital_allocator.allocate_capital(regime_override="SIDEWAYS")
+        brokerage_client.execute_trades(live=False, dry_run=True)
+
+        exits_path = m05_config.STATE_DIR / "exit_orders.json"
+        exits_data = json.loads(exits_path.read_text(encoding="utf-8"))
+        exits_data["positions"]["360750"]["entry_price"] = 24545.0
+        exits_data["positions"]["360750"]["stop_loss_price"] = 23110.0
+        exits_data["positions"]["360750"]["take_profit_price"] = 27245.0
+        exits_data["positions"]["360750"]["partial_exit_plan"]["tp1_price"] = 25895.0
+        exits_data["positions"]["360750"]["partial_exit_plan"]["tp2_price"] = 27245.0
+        exits_data["positions"]["360750"]["partial_exit_plan"]["final_sl_price"] = 23110.0
+        exits_data["positions"]["360750"]["take_profit_order_status"] = "AWAITING_MARKET_OPEN"
+        exits_path.write_text(json.dumps(exits_data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+        res = brokerage_client.sync_exit_orders(live=False, dry_run=True)
+        pos = next(p for p in res["positions"] if p["symbol"] == "360750")
+        self.assertEqual(pos["entry_price"], 24545.0)
+        self.assertEqual(pos["take_profit_order_status"], "AWAITING_MARKET_OPEN")
+        self.assertGreater(pos["take_profit_price"], pos["stop_loss_price"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -489,7 +489,7 @@ def reconcile_exit_state(
     exits_positions: dict[str, Any],
     held_map: dict[str, dict[str, Any]] | None = None,
 ) -> None:
-    """Verify consistency between held quantities, split TP orders, and PENDING_ENTRY_FILL states."""
+    """Verify consistency between held quantities, split TP orders, price ordering, and PENDING_ENTRY_FILL states."""
     for sym, pos in exits_positions.items():
         pos_qty = int(pos.get("qty", 0))
         split_orders = pos.get("split_tp_orders", [])
@@ -499,6 +499,22 @@ def reconcile_exit_state(
                 raise ReconciliationError(
                     f"Split TP quantity mismatch for {sym}: sum(split_tp_orders)={split_sum} != qty={pos_qty}"
                 )
+        sl_px = float(pos.get("stop_loss_price") or 0.0)
+        tp_px = float(pos.get("take_profit_price") or 0.0)
+        partial = pos.get("partial_exit_plan") or {}
+        entry_px = float(pos.get("entry_price") or 0.0)
+        high_px = float(partial.get("high_since_entry") or 0.0)
+        ratchet_active = bool(partial.get("ratchet_moved")) or (entry_px > 0 and high_px > entry_px * 1.05)
+        if sl_px > 0 and tp_px > 0 and not ratchet_active and sl_px >= tp_px:
+            raise ReconciliationError(
+                f"Exit price inversion for {sym}: stop_loss_price={sl_px} >= take_profit_price={tp_px}"
+            )
+        tp1_px = float(partial.get("tp1_price") or 0.0)
+        final_sl_px = float(partial.get("final_sl_price") or 0.0)
+        if tp1_px > 0 and final_sl_px > 0 and not ratchet_active and tp1_px <= final_sl_px:
+            raise ReconciliationError(
+                f"Partial exit price inversion for {sym}: tp1_price={tp1_px} <= final_sl_price={final_sl_px}"
+            )
         if held_map is not None and sym in held_map:
             held_qty = int(held_map[sym].get("qty", 0))
             if pos.get("take_profit_order_status") == "PENDING_ENTRY_FILL" and held_qty > 0 and not held_map[sym].get("pending_entry"):
@@ -787,11 +803,32 @@ def sync_exit_orders(
             except Exception as exc:
                 raise ReconciliationError(f"Live overseas holdings reconciliation failed ({exch}): {exc}") from exc
 
-    # 2. Merge with trade_ledger entries (covers pending US reservations like NVDA and dry-run trades)
+    # 2. Merge with trade_ledger entries:
+    #    - In LIVE mode, never merge DRY_RUN / PAPER_API ledger prices (only real LIVE orders).
+    #    - In DRY_RUN mode, never overwrite an existing live-rebased position in exit_orders.json.
     for t in ledger.get("trades", []):
-        if t.get("side") != "BUY" or str(t.get("api_status")) not in ("0", "DRY_RUN"):
+        if t.get("side") != "BUY":
             continue
+        if live and not dry_run:
+            if t.get("execution_mode") != "LIVE" or str(t.get("api_status")) != "0":
+                continue
+        else:
+            if str(t.get("api_status")) not in ("0", "DRY_RUN"):
+                continue
         sym = t["symbol"]
+        existing_pos = positions.get(sym, {})
+        if dry_run and existing_pos.get("take_profit_order_status") in ("0", "AWAITING_MARKET_OPEN", "PENDING_ENTRY_FILL"):
+            # Preserve live-synced entry/exit prices against DRY_RUN default-price overwrite
+            held_map[sym] = {
+                "qty": int(existing_pos.get("qty", t.get("qty", 0))),
+                "avg_price": float(existing_pos.get("entry_price", t.get("price_local", 0))),
+                "latest_close": float((existing_pos.get("partial_exit_plan") or {}).get("last_close") or existing_pos.get("entry_price", 0)),
+                "market": str(existing_pos.get("market", t.get("market", "KOSPI"))),
+                "strategy_id": t.get("strategy_id", "SM01_S2M01_Value_Quality_Long"),
+                "pending_entry": existing_pos.get("take_profit_order_status") == "PENDING_ENTRY_FILL",
+                "preserve_live_status": True,
+            }
+            continue
         if sym not in held_map:
             held_map[sym] = {
                 "qty": int(t.get("qty", 0)),
@@ -868,6 +905,11 @@ def sync_exit_orders(
         if info.get("pending_entry"):
             tp_status = "PENDING_ENTRY_FILL"
             tp_msg1 = "Awaiting entry fill before placing overseas take-profit reservation."
+        elif info.get("preserve_live_status"):
+            tp_status = prev.get("take_profit_order_status", "AWAITING_MARKET_OPEN")
+            tp_msg_cd = prev.get("take_profit_msg_cd", "")
+            tp_msg1 = prev.get("take_profit_msg1", "")
+            split_orders = prev.get("split_tp_orders", [])
         elif already_reserved:
             tp_status = "0"
         elif dry_run:
